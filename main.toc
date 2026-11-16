@@ -1,0 +1,38 @@
+\xpg@aux {}{vietnamese}
+\contentsline {chapter}{LỜI NÓI ĐẦU}{v}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}XÁC ĐỊNH PHỤ TẢI TÍNH TOÁN CỦA PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ VÀ TOÀN NHÀ MÁY}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Khái quát về nhà máy cơ khí công nghiệp địa phương}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Yêu cầu đề ra}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Cơ sở lý thuyết các phương pháp xác định phụ tải tính toán}{6}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Xác định phụ tải tính toán theo công suất đặt và hệ số nhu cầu}{6}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Xác định phụ tải tính toán theo hệ số hình dáng và công suất trung bình}{7}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Xác định phụ tải tính toán theo công suất trung bình và độ lệch khỏi giá trị trung bình}{7}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Xác định phụ tải tính toán theo hệ số cực đại và công suất trung bình}{8}{subsection.1.3.4}%
+\contentsline {subsection}{\numberline {1.3.5}Xác định phụ tải tính toán theo suất chi phí điện năng cho một đơn vị sản phẩm}{9}{subsection.1.3.5}%
+\contentsline {subsection}{\numberline {1.3.6}Xác định phụ tải tính toán theo suất trang bị điện trên một đơn vị diện tích}{9}{subsection.1.3.6}%
+\contentsline {section}{\numberline {1.4}Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí (PXSCCK)}{9}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Lựa chọn phương pháp tính toán phụ tải}{9}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Phân nhóm phụ tải cho PXSCCK}{10}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Tính toán phụ tải động lực của PXSCCK}{13}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK}{13}{subsection.1.4.4}%
+\contentsline {section}{\numberline {1.5}Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}{13}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy}{14}{section.1.6}%
+\contentsline {chapter}{\numberline {2}THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ MÁY}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Chọn vị trí, số lượng và dung lượng trạm biến áp phân xưởng}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Đề xuất và lựa chọn phương án cung cấp điện}{15}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Các phương án cấp điện từ nguồn 35 kV}{15}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}So sánh kinh tế -- kỹ thuật và chọn phương án tối ưu}{15}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Tính toán dây dẫn, ngắn mạch và lựa chọn thiết bị điện cao áp}{15}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Chọn dây dẫn đường dây trên không 35 kV}{15}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Chọn cáp cao áp trong nhà máy}{16}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động}{16}{subsection.2.3.3}%
+\contentsline {section}{\numberline {2.4}Tính toán bù công suất phản kháng}{16}{section.2.4}%
+\contentsline {chapter}{\numberline {3}THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Lựa chọn sơ đồ nối dây mạng điện hạ áp}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ}{17}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Chọn aptomat (MCCB/MCB) cho các lộ}{17}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Chọn cáp từ TBAPX đến TPP, TĐL và tới từng thiết bị}{17}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị}{17}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Tính toán nối đất an toàn và chiếu sáng (nếu có)}{17}{section.3.4}%
+\contentsline {chapter}{KẾT LUẬN}{18}{chapter*.6}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{19}{chapter*.7}%
