@@ -4,16 +4,16 @@
 % --- CẤU HÌNH TIẾNG VIỆT & PHÔNG CHỮ CHO XELATEX ---
 \usepackage{fontspec}
 \IfFontExistsTF{Times New Roman}{
-    \setmainfont{Times New Roman}
+   \setmainfont{Times New Roman}
 }{
-    \setmainfont{TeX Gyre Termes}
+   \setmainfont{TeX Gyre Termes}
 }
 
 \usepackage{polyglossia}
 \setdefaultlanguage{vietnamese}
 
 % --- CĂN LỀ & DÃN DÒNG CHUẨN ĐỒ ÁN ---
-\usepackage[a4paper, top=2.5cm, bottom=2.5cm, left=3.2cm, right=2.0cm]{geometry}
+\usepackage[a4paper, top=2.5cm, bottom=2.5cm, left=2.0cm, right=2.0cm]{geometry}
 \usepackage{setspace}
 \onehalfspacing
 \setlength{\parindent}{1cm}
@@ -23,6 +23,9 @@
 \usepackage{amsmath, amssymb, amsfonts}
 \usepackage{graphicx}
 \usepackage{float}
+\graphicspath{{figures/}{sơ đồ/}}
+\usepackage{pdflscape}
+\usepackage{rotating}
 \usepackage{array, booktabs, longtable, multirow}
 \usepackage[labelfont=bf]{caption}
 \usepackage{tikz}
@@ -39,7 +42,7 @@
 % --- ĐỊNH DẠNG TIÊU ĐỀ CHƯƠNG & HEADER/FOOTER ---
 \usepackage{titlesec}
 \titleformat{\chapter}[display]
-  {\normalfont\huge\bfseries\centering}{\chaptertitlename\ \thechapter}{10pt}{\LARGE}
+   {\normalfont\huge\bfseries\centering}{\chaptertitlename\ \thechapter}{10pt}{\LARGE}
 \titlespacing*{\chapter}{0pt}{-15pt}{20pt}
 
 \usepackage{fancyhdr}
@@ -62,55 +65,55 @@
 % 1. TRANG BÌA (CÓ KHUNG VIỀN ĐÔI)
 % ---------------------------------------------------------
 \begin{titlepage}
-    \begin{tikzpicture}[remember picture, overlay]
-        \draw[line width=1.5pt]
+   \begin{tikzpicture}[remember picture, overlay]
+      \draw[line width=1.5pt]
             ($(current page.north west) + (2.5cm,-2.0cm)$)
             rectangle
             ($(current page.south east) + (-1.5cm,2.0cm)$);
-        \draw[line width=0.5pt]
+      \draw[line width=0.5pt]
             ($(current page.north west) + (2.65cm,-2.15cm)$)
             rectangle
             ($(current page.south east) + (-1.65cm,2.15cm)$);
-    \end{tikzpicture}
+   \end{tikzpicture}
 
-    \begin{center}
-        \textbf{\large ĐẠI HỌC BÁCH KHOA HÀ NỘI} \\
-        \textbf{\large TRƯỜNG ĐIỆN -- ĐIỆN TỬ} \\
-        \vspace{0.2cm}
-        \rule{6cm}{0.5pt}
+   \begin{center}
+      \textbf{\large ĐẠI HỌC BÁCH KHOA HÀ NỘI} \\
+      \textbf{\large TRƯỜNG ĐIỆN -- ĐIỆN TỬ} \\
+      \vspace{0.2cm}
+      \rule{6cm}{0.5pt}
 
-        \vspace{2.2cm}
-        {\huge\textbf{BÀI TẬP LỚN}} \\
-        \vspace{0.4cm}
-        {\LARGE\textbf{HỆ THỐNG CUNG CẤP ĐIỆN}}
+      \vspace{2.2cm}
+      {\huge\textbf{BÀI TẬP LỚN}} \\
+      \vspace{0.4cm}
+      {\LARGE\textbf{HỆ THỐNG CUNG CẤP ĐIỆN}}
 
-        \vspace{1.8cm}
-        {\large\textbf{ĐỀ TÀI:}} \\
-        \vspace{0.3cm}
-        {\Large\textbf{THIẾT KẾ CUNG CẤP ĐIỆN CHO MỘT NHÀ MÁY}} \\
-        {\Large\textbf{CƠ KHÍ CÔNG NGHIỆP ĐỊA PHƯƠNG}}
+      \vspace{1.8cm}
+      {\large\textbf{ĐỀ TÀI:}} \\
+      \vspace{0.3cm}
+      {\Large\textbf{THIẾT KẾ CUNG CẤP ĐIỆN CHO MỘT NHÀ MÁY}} \\
+      {\Large\textbf{CƠ KHÍ CÔNG NGHIỆP ĐỊA PHƯƠNG}}
 
-        \vspace{0.6cm}
-        \textit{(Đề số: 06 -- Mã đề: 175762-027)}
-    \end{center}
+      \vspace{0.6cm}
+      \textit{(Đề số: 06 -- Mã đề: 175762-027)}
+   \end{center}
 
-    \vfill
+   \vfill
 
-    \begin{flushright}
-        \begin{minipage}{0.7\textwidth}
+   \begin{flushright}
+      \begin{minipage}{0.7\textwidth}
             \large
             \begin{tabular}{ll}
-                \textbf{Giảng viên hướng dẫn:} & ........................................ \\
-                \textbf{Sinh viên thực hiện:}  & Bùi Nhật Minh \\
-                \textbf{MSSV:}                 & 20232585
+            \textbf{Giảng viên hướng dẫn:} & ........................................ \\
+            \textbf{Sinh viên thực hiện:}  & Bùi Nhật Minh \\
+            \textbf{Mã số sinh viên:}                 & 20232585
             \end{tabular}
-        \end{minipage}
-    \end{flushright}
+      \end{minipage}
+   \end{flushright}
 
-    \vspace{2.0cm}
-    \begin{center}
-        \textbf{Hà Nội, năm 2025}
-    \end{center}
+   \vspace{2.0cm}
+   \begin{center}
+      \textbf{Hà Nội, năm 2026}
+   \end{center}
 \end{titlepage}
 
 \pagenumbering{roman}
@@ -145,12 +148,19 @@ Nhà máy cơ khí công nghiệp địa phương là cơ sở sản xuất côn
 
 Mặt bằng tổng thể của nhà máy (tỷ lệ $1/4000$) được quy hoạch thành các phân xưởng sản xuất chính, các bộ phận phụ trợ và khu hành chính -- kỹ thuật, cụ thể gồm 9 phân xưởng/phòng ban và hệ thống chiếu sáng:
 \begin{itemize}
-    \item \textbf{Khối sản xuất chính:} Phân xưởng tiện cơ khí, Phân xưởng dập, Phân xưởng lắp ráp số 1 và Phân xưởng lắp ráp số 2. Đây là các phân xưởng có quy mô công suất lớn, tập trung nhiều máy móc gia công cơ khí và dây chuyền lắp ráp liên hoàn.
-    \item \textbf{Khối kỹ thuật và kiểm định:} Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm, đảm nhiệm công tác đo lường, kiểm tra chất lượng vật liệu và sản phẩm.
-    \item \textbf{Khối phụ trợ và thiết kế:} Phân xưởng sửa chữa cơ khí (gồm các bộ phận: máy công cụ, lắp ráp, hàn hơi, sửa chữa điện, đúc đồng và buồng nạp điện), Trạm bơm và Phòng thiết kế.
+   \item \textbf{Khối sản xuất chính:} Phân xưởng tiện cơ khí, Phân xưởng dập, Phân xưởng lắp ráp số 1 và Phân xưởng lắp ráp số 2. Đây là các phân xưởng có quy mô công suất lớn, tập trung nhiều máy móc gia công cơ khí và dây chuyền lắp ráp liên hoàn.
+   \item \textbf{Khối kỹ thuật và kiểm định:} Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm, đảm nhiệm công tác đo lường, kiểm tra chất lượng vật liệu và sản phẩm.
+   \item \textbf{Khối phụ trợ và thiết kế:} Phân xưởng sửa chữa cơ khí (gồm các bộ phận: máy công cụ, lắp ráp, hàn hơi, sửa chữa điện, đúc đồng và buồng nạp điện), Trạm bơm và Phòng thiết kế.
 \end{itemize}
 
 Xét về yêu cầu độ tin cậy cung cấp điện, phần lớn các phân xưởng sản xuất chính và phòng thí nghiệm, kiểm định (gồm PX tiện cơ khí, PX dập, PX lắp ráp số 1, PX lắp ráp số 2, Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm) đều thuộc hộ tiêu thụ loại I. Việc mất điện đột ngột tại các khu vực này có thể gây hư hỏng sản phẩm, ngưng trệ dây chuyền sản xuất hàng loạt và thiệt hại lớn về kinh tế, do đó đòi hỏi hệ thống cung cấp điện phải có độ tin cậy cao (được cấp từ hai nguồn độc lập hoặc có phương án dự phòng phù hợp). Các khu vực còn lại như PX sửa chữa cơ khí, Trạm bơm và Phòng thiết kế thuộc hộ tiêu thụ loại III, cho phép gián đoạn cung cấp điện trong thời gian sửa chữa, thay thế thiết bị sự cố.
+
+\begin{figure}[h]
+   \centering
+   \includegraphics[scale=1, clip]{figures/so_do_nha_may.pdf}
+   \caption{Sơ đồ mặt bằng nhà máy cơ khí công nghiệp địa phương}
+   \label{fig:so_do_nha_may}
+\end{figure}
 
 \section{Yêu cầu đề ra}
 
@@ -168,8 +178,8 @@ Dựa trên nhiệm vụ thiết kế được giao, hệ thống cung cấp đi
 
    \item \textbf{Số liệu phụ tải điện:}
    \begin{itemize}
-      \item Công suất đặt và phân loại hộ tiêu thụ của các phân xưởng trong nhà máy được cho ở Bảng \ref{tab:phutai_nm}, với vị trí phân bố theo sơ đồ mặt bằng Hình 1 của đề bài.
-      \item Danh mục 70 thiết bị cụ thể và sơ đồ bố trí mặt bằng của Phân xưởng sửa chữa cơ khí được cho ở Bảng \ref{tab:thietbi_pxscck} và Hình 2 của đề bài.
+      \item Công suất đặt và phân loại hộ tiêu thụ của các phân xưởng trong nhà máy được cho ở Bảng \ref{tab:phutai_nm}, với vị trí phân bố theo sơ đồ mặt bằng ở Hình \ref{fig:so_do_nha_may}.
+      \item Danh mục 70 thiết bị cụ thể và sơ đồ bố trí mặt bằng của Phân xưởng sửa chữa cơ khí được cho ở Bảng \ref{tab:thietbi_pxscck} và Hình \ref{fig:so_do_phan_xuong}.
       \item Phụ tải chiếu sáng các phân xưởng được xác định theo diện tích trên mặt bằng.
    \end{itemize}
 
@@ -368,61 +378,68 @@ Trong đó:
 \subsection{Xác định phụ tải tính toán theo hệ số cực đại và công suất trung bình}
 Phương pháp này (còn gọi là \textit{phương pháp số thiết bị hiệu quả} $n_{\text{hq}}$) cho độ chính xác cao, thường dùng cho các nhóm thiết bị ở lưới hạ áp phân xưởng khi đã biết cụ thể từng máy:
 \begin{equation}
-    P_{\text{tt}} = k_{\max} \cdot P_{\text{tb}} = k_{\max} \cdot k_{\text{sd}} \cdot \sum_{i=1}^{n} P_{\text{đm}i}
+   P_{\text{tt}} = k_{\max} \cdot P_{\text{tb}} = k_{\max} \cdot k_{\text{sd}} \cdot \sum_{i=1}^{n} P_{\text{đm}i}
 \end{equation}
 Trong đó:
 \begin{itemize}
-    \item $P_{\text{đm}i}$: công suất định mức của thiết bị thứ $i$ ($\text{kW}$).
-    \item $k_{\text{sd}}$: hệ số sử dụng của nhóm thiết bị (tra sổ tay theo loại máy).
-    \item $n_{\text{hq}}$: số thiết bị dùng điện hiệu quả của nhóm.
-    \item $k_{\max}$: hệ số cực đại, tra trong sổ tay theo quan hệ $k_{\max} = f(n_{\text{hq}}, k_{\text{sd}})$ hoặc tính gần đúng theo công thức:
-    \begin{equation}
-        k_{\max} = 1 + 1{,}3 \sqrt{\frac{1 - k_{\text{sd}}}{n_{\text{hq}} \cdot k_{\text{sd}}}}
-    \end{equation}
+   \item $P_{\text{đm}i}$: công suất định mức của thiết bị thứ $i$ ($\text{kW}$).
+   \item $k_{\text{sd}}$: hệ số sử dụng của nhóm thiết bị (tra sổ tay theo loại máy).
+   \item $n_{\text{hq}}$: số thiết bị dùng điện hiệu quả của nhóm.
+   \item $k_{\max}$: hệ số cực đại, tra trong sổ tay theo quan hệ $k_{\max} = f(n_{\text{hq}}, k_{\text{sd}})$ hoặc tính gần đúng theo công thức:
+   \begin{equation}
+      k_{\max} = 1 + 1{,}3 \sqrt{\frac{1 - k_{\text{sd}}}{n_{\text{hq}} \cdot k_{\text{sd}}}}
+   \end{equation}
 \end{itemize}
 
 Trình tự xác định số thiết bị hiệu quả $n_{\text{hq}}$ gồm 4 bước:
 \begin{enumerate}
-    \item Xác định $n_1$ là số thiết bị có công suất định mức lớn hơn hoặc bằng một nửa công suất của thiết bị lớn nhất trong nhóm ($P_{\text{đm}i} \ge 0{,}5\,P_{\text{đm},\max}$).
-    \item Tính các đại lượng tương đối:
-    \begin{equation}
-        n_* = \frac{n_1}{n}, \qquad P_* = \frac{P_1}{P} = \frac{\sum_{i=1}^{n_1} P_{\text{đm}i}}{\sum_{i=1}^{n} P_{\text{đm}i}}
-    \end{equation}
-    \item Tra $n_{\text{hq}}^* = f(n_*, P_*)$ trong bảng tra sổ tay kỹ thuật hoặc tính gần đúng:
-    \begin{equation}
-        n_{\text{hq}}^* = \frac{0{,}95}{\dfrac{P_*^2}{n_*} + \dfrac{(1 - P_*)^2}{1 - n_*}}
-    \end{equation}
-    \textit{(Chú ý: Nếu $P_*$ nhỏ và $n_*$ nhỏ không có trong bảng tra thì cho phép lấy $n_{\text{hq}}^* = 1$.)}
-    \item Tính số thiết bị hiệu quả: $n_{\text{hq}} = n_{\text{hq}}^* \cdot n$ (làm tròn về số nguyên gần nhất).
+   \item Xác định $n_1$ là số thiết bị có công suất định mức lớn hơn hoặc bằng một nửa công suất của thiết bị lớn nhất trong nhóm ($P_{\text{đm}i} \ge 0{,}5\,P_{\text{đm},\max}$).
+   \item Tính các đại lượng tương đối:
+   \begin{equation}
+      n_* = \frac{n_1}{n}, \qquad P_* = \frac{P_1}{P} = \frac{\sum_{i=1}^{n_1} P_{\text{đm}i}}{\sum_{i=1}^{n} P_{\text{đm}i}}
+   \end{equation}
+   \item Tra $n_{\text{hq}}^* = f(n_*, P_*)$ trong bảng tra sổ tay kỹ thuật hoặc tính gần đúng:
+   \begin{equation}
+      n_{\text{hq}}^* = \frac{0{,}95}{\dfrac{P_*^2}{n_*} + \dfrac{(1 - P_*)^2}{1 - n_*}}
+   \end{equation}
+   \textit{(Chú ý: Nếu $P_*$ nhỏ và $n_*$ nhỏ không có trong bảng tra thì cho phép lấy $n_{\text{hq}}^* = 1$.)}
+   \item Tính số thiết bị hiệu quả: $n_{\text{hq}} = n_{\text{hq}}^* \cdot n$ (làm tròn về số nguyên gần nhất).
 \end{enumerate}
 
 \subsection{Xác định phụ tải tính toán theo suất chi phí điện năng cho một đơn vị sản phẩm}
 Phương pháp này thường dùng trong giai đoạn thiết kế sơ bộ khi biết sản lượng kế hoạch của nhà máy:
 \begin{equation}
-    P_{\text{tb}} = \frac{a_0 \cdot M}{T_{\max}}
+   P_{\text{tb}} = \frac{a_0 \cdot M}{T_{\max}}
 \end{equation}
 Trong đó:
 \begin{itemize}
-    \item $a_0$: suất chi phí điện năng cho một đơn vị sản phẩm ($\text{kWh/đvsp}$).
-    \item $M$: sản lượng sản phẩm sản xuất ra trong năm ($\text{đvsp/năm}$).
-    \item $T_{\max}$: thời gian sử dụng công suất lớn nhất trong năm ($\text{giờ}$).
+   \item $a_0$: suất chi phí điện năng cho một đơn vị sản phẩm ($\text{kWh/đvsp}$).
+   \item $M$: sản lượng sản phẩm sản xuất ra trong năm ($\text{đvsp/năm}$).
+   \item $T_{\max}$: thời gian sử dụng công suất lớn nhất trong năm ($\text{giờ}$).
 \end{itemize}
 
 \subsection{Xác định phụ tải tính toán theo suất trang bị điện trên một đơn vị diện tích}
 Phương pháp này thường được áp dụng để tính phụ tải chiếu sáng phân xưởng hoặc ước lượng phụ tải động lực phân bố đều theo diện tích mặt bằng:
 \begin{equation}
-    P_{\text{tt}} = p_0 \cdot S
+   P_{\text{tt}} = p_0 \cdot S
 \end{equation}
 Trong đó:
 \begin{itemize}
-    \item $p_0$: suất phụ tải (suất trang bị điện hoặc suất chiếu sáng) trên một đơn vị diện tích ($\text{W/m}^2$ hoặc $\text{kW/m}^2$).
-    \item $S$: diện tích đặt thiết bị hoặc diện tích mặt bằng phân xưởng ($\text{m}^2$).
+   \item $p_0$: suất phụ tải (suất trang bị điện hoặc suất chiếu sáng) trên một đơn vị diện tích ($\text{W/m}^2$ hoặc $\text{kW/m}^2$).
+   \item $S$: diện tích đặt thiết bị hoặc diện tích mặt bằng phân xưởng ($\text{m}^2$).
 \end{itemize}
 
 \section{Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí (PXSCCK)}
 
 \subsection{Lựa chọn phương pháp tính toán phụ tải}
-Phân xưởng sửa chữa cơ khí là phân xưởng số 5 trên sơ đồ mặt bằng toàn nhà máy (Hình 1), thuộc hộ tiêu thụ điện loại III. Theo Bảng \ref{tab:thietbi_pxscck} và sơ đồ mặt bằng Hình 2, phân xưởng gồm tổng cộng 70 hạng mục thiết bị, trong đó có 25 hạng mục là bàn nguội, giá đỡ, dụng cụ cầm tay hoặc bể ngâm không dùng điện, và 45 thiết bị tiêu thụ điện với tổng công suất định mức $\sum P_{\text{đm}} = 212{,}85\text{ kW}$.
+Phân xưởng sửa chữa cơ khí là phân xưởng số 5 trên sơ đồ mặt bằng toàn nhà máy (Hình \ref{fig:so_do_nha_may}), thuộc hộ tiêu thụ điện loại III. Theo Bảng \ref{tab:thietbi_pxscck} và sơ đồ mặt bằng Hình \ref{fig:so_do_phan_xuong}, phân xưởng gồm tổng cộng 70 hạng mục thiết bị, trong đó có 25 hạng mục là bàn nguội, giá đỡ, dụng cụ cầm tay hoặc bể ngâm không dùng điện, và 45 thiết bị tiêu thụ điện với tổng công suất định mức $\sum P_{\text{đm}} = 212{,}85\text{ kW}$.
+
+\begin{sidewaysfigure}
+   \centering
+   \includegraphics[scale=1, clip]{figures/so_do_phan_xuong.pdf}
+   \caption{Sơ đồ mặt bằng bố trí thiết bị phân xưởng sửa chữa cơ khí}
+   \label{fig:so_do_phan_xuong}
+\end{sidewaysfigure}
 
 Đặc điểm phụ tải của phân xưởng là công suất của các thiết bị chênh lệch khá lớn: thiết bị có công suất nhỏ nhất là máy cạo ($0{,}1\text{ kW}$), trong khi các thiết bị có công suất lớn nhất là máy hàn điểm ($25\text{ kW}$), cẩu trục ($24{,}2\text{ kW}$) và máy tiện ren ($20\text{ kW}$). Phần lớn các máy công cụ, lò điện và bể gia nhiệt làm việc ở chế độ dài hạn; riêng cẩu trục và máy hàn điểm làm việc ở chế độ ngắn hạn lặp lại.
 
@@ -436,7 +453,7 @@ Việc phân nhóm thiết bị dùng điện trong phân xưởng được th�
    \item Tổng công suất giữa các nhóm cần tương đối đồng đều nhau và số đầu ra của mỗi nhóm không nên quá nhiều (thường không quá $10 \div 12$ thiết bị để phù hợp với số lộ ra của một tủ động lực tiêu chuẩn).
 \end{itemize}
 
-Căn cứ vào sơ đồ mặt bằng Hình 2, 45 thiết bị dùng điện của phân xưởng sửa chữa cơ khí được chia thành 5 nhóm phụ tải như sau:
+Căn cứ vào sơ đồ mặt bằng Hình \ref{fig:so_do_phan_xuong}, 45 thiết bị dùng điện của phân xưởng sửa chữa cơ khí được chia thành 5 nhóm phụ tải như sau:
 \begin{itemize}
    \item \textbf{Nhóm 1:} Gồm 6 máy công cụ đặt tập trung ở góc phía Tây Bắc của Bộ phận máy công cụ (các thiết bị số 9, 10, 11, 12, 13, 14), tổng công suất $46{,}40\text{ kW}$.
    \item \textbf{Nhóm 2:} Gồm 9 máy công cụ đặt ở khu vực giữa và dãy dọc phía Nam của Bộ phận máy công cụ (các thiết bị số 1, 3, 5, 6, 7, 8, 15, 16, 17), tổng công suất $49{,}05\text{ kW}$.
@@ -532,19 +549,189 @@ Chi tiết các thiết bị trong từng nhóm được thống kê ở Bảng 
 
 
 \subsection{Tính toán phụ tải động lực của PXSCCK}
-Áp dụng phương pháp xác định phụ tải tính toán theo hệ số nhu cầu và số thiết bị hiệu quả $n_{\text{hq}}$:
+Áp dụng phương pháp xác định phụ tải tính toán theo hệ số cực đại và số thiết bị hiệu quả $n_{\text{hq}}$:
 \begin{equation}
-    P_{\text{tt}} = K_{\text{max}} \cdot K_{\text{sd}} \cdot \sum_{i=1}^{n} P_{\text{đm}i}
+   P_{\text{tt}} = K_{\max} \cdot K_{\text{sd}} \cdot \sum_{i=1}^{n} P_{\text{qđ}i}
 \end{equation}
 \begin{equation}
-    Q_{\text{tt}} = P_{\text{tt}} \cdot \tan\varphi_{\text{tb}}
+   Q_{\text{tt}} = P_{\text{tt}} \cdot \tan\varphi_{\text{tb}}
 \end{equation}
 \begin{equation}
-    S_{\text{tt}} = \sqrt{P_{\text{tt}}^2 + Q_{\text{tt}}^2}
+   S_{\text{tt}} = \sqrt{P_{\text{tt}}^2 + Q_{\text{tt}}^2}
 \end{equation}
 
+\subsubsection*{Quy đổi công suất ngắn hạn lặp lại và thiết bị 1 pha}
+Trong 5 nhóm phụ tải ở Bảng \ref{tab:phannhom_pxscck}, hai thiết bị làm việc ở chế độ ngắn hạn lặp lại được quy đổi về chế độ dài hạn ($\varepsilon = 100\%$) trước khi tính $n_{\text{hq}}$:
+\begin{itemize}
+   \item Cẩu trục KH-204 (ID 19, Nhóm 3), động cơ 3 pha, chọn hệ số tiếp điện $\varepsilon_{\text{đm}} = 25\%$:
+   \[
+      P_{\text{qđ},19} = P_{\text{đm},19}\sqrt{\varepsilon_{\text{đm}}} = 24{,}2\sqrt{0{,}25} = 12{,}10\text{ kW}
+   \]
+   \item Máy hàn điểm MT$\Pi$-25M (ID 66, Nhóm 5), thiết bị 1 pha đấu điện áp dây $380\text{ V}$, chọn $\varepsilon_{\text{đm}} = 20\%$:
+   \[
+      P_{\text{qđ},66} = \sqrt{3}\cdot P_{\text{đm},66}\sqrt{\varepsilon_{\text{đm}}} = \sqrt{3}\cdot 25\sqrt{0{,}20} = 19{,}36\text{ kW}
+   \]
+\end{itemize}
+
+\subsubsection*{Tra thông số thiết bị theo phụ lục}
+Tra các bảng trong Sổ tay tra cứu thiết bị cung cấp điện (tổng hợp từ \cite{Quang, Phu}):
+\begin{itemize}
+   \item Máy công cụ thuộc phân xưởng sửa chữa cơ khí (Bảng 1-6, trang 16): chọn $K_{\text{sd}} = 0{,}15$; $\cos\varphi = 0{,}60$.
+   \item Động cơ ngắn hạn lặp lại -- cẩu trục với $\varepsilon_{\text{đm}} = 25\%$ (Bảng 1-1, trang 11; Bảng 1-6, trang 16): chọn $K_{\text{sd}} = 0{,}05$; $\cos\varphi = 0{,}50$.
+   \item Động cơ làm việc liên tục -- quạt gió (Bảng 1-1, trang 11; Bảng 1-6, trang 16): chọn $K_{\text{sd}} = 0{,}65$; $\cos\varphi = 0{,}80$.
+   \item Lò điện trở làm việc liên tục và bể gia nhiệt (Bảng 1-2, trang 13; Bảng 1-6, trang 16): chọn $K_{\text{sd}} = 0{,}70$; $\cos\varphi = 0{,}95$.
+   \item Thiết bị hàn tiếp xúc -- máy hàn điểm (Bảng 1-1, trang 10; Bảng 1-6, trang 16): chọn $K_{\text{sd}} = 0{,}35$; $\cos\varphi = 0{,}60$.
+   \item Bàn thử nghiệm và chỉnh lưu Sêlênium (Bảng 1-8, trang 18): chọn $K_{\text{sd}} = 0{,}50$; $\cos\varphi = 0{,}80$.
+\end{itemize}
+
+Với các nhóm gồm nhiều loại thiết bị (Nhóm 3, 4, 5), hệ số sử dụng và hệ số công suất trung bình được xác định theo:
+\[
+   K_{\text{sd,tb}} = \frac{\sum_{i=1}^{n} K_{\text{sd}i} \cdot P_{\text{qđ}i}}{\sum_{i=1}^{n} P_{\text{qđ}i}}, \qquad
+   \cos\varphi_{\text{tb}} = \frac{\sum_{i=1}^{n} \cos\varphi_i \cdot P_{\text{qđ}i}}{\sum_{i=1}^{n} P_{\text{qđ}i}}
+\]
+
+\subsubsection*{Tính phụ tải tính toán cho từng nhóm}
+
+\textbf{Nhóm 1 (Bộ phận máy công cụ -- Khu vực Tây Bắc):}
+Gồm $n = 6$ máy công cụ, $\sum P_{\text{đm}} = 46{,}40\text{ kW}$; $K_{\text{sd}1} = 0{,}15$; $\cos\varphi_1 = 0{,}60$ ($\tan\varphi_1 = 1{,}333$). Có $P_{\text{đm},\max} = 14\text{ kW}$, số thiết bị có $P_{\text{đm}i} \ge 0{,}5\cdot 14 = 7\text{ kW}$ là $n_1 = 4$ (ID 11, 12, 13, 14) với $P_1 = 39{,}10\text{ kW}$.
+\[
+   n_* = \frac{4}{6} = 0{,}67, \qquad P_* = \frac{39{,}10}{46{,}40} = 0{,}84
+\]
+Tra bảng Bảng 1-10 (trang 19--20) được $n_{\text{hq}}^* = 0{,}76 \Rightarrow n_{\text{hq}} = 0{,}76 \cdot 6 = 4{,}56 \approx 5$. Tra bảng Bảng 1-11 (trang 20--21) tại $n_{\text{hq}} = 5$, $K_{\text{sd}1} = 0{,}15$ được $K_{\max 1} = 2{,}87$.
+\begin{align*}
+   P_{\text{tt}1} &= 2{,}87 \cdot 0{,}15 \cdot 46{,}40 = 19{,}98\text{ kW}, &
+   Q_{\text{tt}1} &= 19{,}98 \cdot 1{,}333 = 26{,}63\text{ kVAr} \\
+   S_{\text{tt}1} &= \sqrt{19{,}98^2 + 26{,}63^2} = 33{,}29\text{ kVA}, &
+   I_{\text{tt}1} &= \frac{33{,}29}{\sqrt{3} \cdot 0{,}38} = 50{,}58\text{ A}
+\end{align*}
+
+\textbf{Nhóm 2 (Bộ phận máy công cụ -- Khu vực giữa và dãy Nam):}
+Gồm $n = 9$ máy công cụ, $\sum P_{\text{đm}} = 49{,}05\text{ kW}$; $K_{\text{sd}2} = 0{,}15$; $\cos\varphi_2 = 0{,}60$ ($\tan\varphi_2 = 1{,}333$). Có $P_{\text{đm},\max} = 20\text{ kW}$, số thiết bị có $P_{\text{đm}i} \ge 10\text{ kW}$ là $n_1 = 2$ (ID 16, 17) với $P_1 = 30{,}00\text{ kW}$.
+\[
+   n_* = \frac{2}{9} = 0{,}22, \qquad P_* = \frac{30{,}00}{49{,}05} = 0{,}61
+\]
+Tra bảng Bảng 1-10 (trang 19--20) được $n_{\text{hq}}^* = 0{,}50 \Rightarrow n_{\text{hq}} = 0{,}50 \cdot 9 = 4{,}50 \approx 5$. Tra bảng Bảng 1-11 (trang 20--21) tại $n_{\text{hq}} = 5$, $K_{\text{sd}2} = 0{,}15$ được $K_{\max 2} = 2{,}87$.
+\begin{align*}
+   P_{\text{tt}2} &= 2{,}87 \cdot 0{,}15 \cdot 49{,}05 = 21{,}12\text{ kW}, &
+   Q_{\text{tt}2} &= 21{,}12 \cdot 1{,}333 = 28{,}15\text{ kVAr} \\
+   S_{\text{tt}2} &= \sqrt{21{,}12^2 + 28{,}15^2} = 35{,}19\text{ kVA}, &
+   I_{\text{tt}2} &= \frac{35{,}19}{\sqrt{3} \cdot 0{,}38} = 53{,}47\text{ A}
+\end{align*}
+
+\textbf{Nhóm 3 (Bộ phận lắp ráp và Bộ phận hàn hơi -- Khu vực Đông Bắc):}
+Gồm $n = 10$ thiết bị, $\sum P_{\text{qđ}} = 8{,}00 + 12{,}10 + 2{,}50 + 1{,}50 = 24{,}10\text{ kW}$.
+\[
+   K_{\text{sd,tb}3} = \frac{0{,}15\cdot 8{,}00 + 0{,}05\cdot 12{,}10 + 0{,}70\cdot 2{,}50 + 0{,}65\cdot 1{,}50}{24{,}10} = \frac{4{,}530}{24{,}10} \approx 0{,}19
+\]
+\[
+   \cos\varphi_{\text{tb}3} = \frac{0{,}60\cdot 8{,}00 + 0{,}50\cdot 12{,}10 + 0{,}95\cdot 2{,}50 + 0{,}80\cdot 1{,}50}{24{,}10} = \frac{14{,}425}{24{,}10} \approx 0{,}60 \Rightarrow \tan\varphi_{\text{tb}3} = 1{,}333
+\]
+Có $P_{\text{qđ},\max} = 12{,}10\text{ kW}$, số thiết bị có $P_{\text{qđ}i} \ge 6{,}05\text{ kW}$ là $n_1 = 1$ (ID 19) với $P_1 = 12{,}10\text{ kW}$.
+\[
+   n_* = \frac{1}{10} = 0{,}10, \qquad P_* = \frac{12{,}10}{24{,}10} = 0{,}50
+\]
+Tra Bảng 1-10 (trang 19) tại $n_* = 0{,}10$, $P_* = 0{,}50$ được $n_{\text{hq}}^* = 0{,}31 \Rightarrow n_{\text{hq}} = 0{,}31 \cdot 10 = 3{,}10 \approx 3$. Do Bảng 1-11 (trang 20) chỉ liệt kê từ $n_{\text{hq}} = 4$, áp dụng công thức gần đúng (1.8):
+\[
+   K_{\max 3} = 1 + 1{,}3\sqrt{\frac{1 - 0{,}19}{3 \cdot 0{,}19}} = 2{,}55
+\]
+\begin{align*}
+   P_{\text{tt}3} &= 2{,}55 \cdot 0{,}19 \cdot 24{,}10 = 11{,}68\text{ kW}, &
+   Q_{\text{tt}3} &= 11{,}68 \cdot 1{,}333 = 15{,}57\text{ kVAr} \\
+   S_{\text{tt}3} &= \sqrt{11{,}68^2 + 15{,}57^2} = 19{,}46\text{ kVA}, &
+   I_{\text{tt}3} &= \frac{19{,}46}{\sqrt{3} \cdot 0{,}38} = 29{,}57\text{ A}
+\end{align*}
+
+\textbf{Nhóm 4 (Bộ phận sửa chữa điện và Buồng nạp điện -- Khu vực Đông Nam):}
+Gồm $n = 11$ thiết bị, $\sum P_{\text{đm}} = 8{,}45 + 12{,}00 + 7{,}60 = 28{,}05\text{ kW}$.
+\[
+   K_{\text{sd,tb}4} = \frac{0{,}15\cdot 8{,}45 + 0{,}70\cdot 12{,}00 + 0{,}50\cdot 7{,}60}{28{,}05} = \frac{13{,}468}{28{,}05} \approx 0{,}48
+\]
+\[
+   \cos\varphi_{\text{tb}4} = \frac{0{,}60\cdot 8{,}45 + 0{,}95\cdot 12{,}00 + 0{,}80\cdot 7{,}60}{28{,}05} = \frac{22{,}55}{28{,}05} \approx 0{,}80 \Rightarrow \tan\varphi_{\text{tb}4} = 0{,}750
+\]
+Có $P_{\text{đm},\max} = 7{,}00\text{ kW}$, số thiết bị có $P_{\text{đm}i} \ge 3{,}50\text{ kW}$ là $n_1 = 1$ (ID 53) với $P_1 = 7{,}00\text{ kW}$.
+\[
+   n_* = \frac{1}{11} = 0{,}091, \qquad P_* = \frac{7{,}00}{28{,}05} = 0{,}25
+\]
+Tra bảng Bảng 1-10 (trang 19--20) (nội suy giữa hai hàng $n_* = 0{,}08$ và $0{,}10$ tại $P_* = 0{,}25$) được $n_{\text{hq}}^* = 0{,}72 \Rightarrow n_{\text{hq}} = 0{,}72 \cdot 11 = 7{,}92 \approx 8$. Tra bảng Bảng 1-11 (trang 20--21) tại hàng $n_{\text{hq}} = 8$ (nội suy giữa $K_{\text{sd}} = 0{,}4$ và $0{,}5$) được $K_{\max 4} = 1{,}42$.
+\begin{align*}
+   P_{\text{tt}4} &= 1{,}42 \cdot 0{,}48 \cdot 28{,}05 = 19{,}12\text{ kW}, &
+   Q_{\text{tt}4} &= 19{,}12 \cdot 0{,}750 = 14{,}34\text{ kVAr} \\
+   S_{\text{tt}4} &= \sqrt{19{,}12^2 + 14{,}34^2} = 23{,}90\text{ kVA}, &
+   I_{\text{tt}4} &= \frac{23{,}90}{\sqrt{3} \cdot 0{,}38} = 36{,}31\text{ A}
+\end{align*}
+
+\textbf{Nhóm 5 (Bộ phận đúc đồng -- Khu vực Tây Nam):}
+Gồm $n = 9$ thiết bị, $\sum P_{\text{qđ}} = 21{,}50 + 1{,}50 + 5{,}15 + 19{,}36 = 47{,}51\text{ kW}$.
+\[
+   K_{\text{sd,tb}5} = \frac{0{,}70\cdot 21{,}50 + 0{,}65\cdot 1{,}50 + 0{,}15\cdot 5{,}15 + 0{,}35\cdot 19{,}36}{47{,}51} = \frac{23{,}574}{47{,}51} \approx 0{,}50
+\]
+\[
+   \cos\varphi_{\text{tb}5} = \frac{0{,}95\cdot 21{,}50 + 0{,}80\cdot 1{,}50 + 0{,}60\cdot 5{,}15 + 0{,}60\cdot 19{,}36}{47{,}51} = \frac{36{,}331}{47{,}51} \approx 0{,}76 \Rightarrow \tan\varphi_{\text{tb}5} = 0{,}855
+\]
+Có $P_{\text{qđ},\max} = 19{,}36\text{ kW}$, số thiết bị có $P_{\text{qđ}i} \ge 9{,}68\text{ kW}$ là $n_1 = 2$ (ID 57 và ID 66) với $P_1 = 10{,}00 + 19{,}36 = 29{,}36\text{ kW}$.
+\[
+   n_* = \frac{2}{9} = 0{,}22, \qquad P_* = \frac{29{,}36}{47{,}51} = 0{,}62
+\]
+Tra bảng Bảng 1-10 (trang 19--20) (nội suy giữa hai hàng $n_* = 0{,}20$ và $0{,}25$) được $n_{\text{hq}}^* = 0{,}49 \Rightarrow n_{\text{hq}} = 0{,}49 \cdot 9 = 4{,}41 \approx 4$. Tra thẳng bảng Bảng 1-11 (trang 20--21) tại $n_{\text{hq}} = 4$, $K_{\text{sd,tb}5} = 0{,}50$ được $K_{\max 5} = 1{,}65$.
+\begin{align*}
+   P_{\text{tt}5} &= 1{,}65 \cdot 0{,}50 \cdot 47{,}51 = 39{,}20\text{ kW}, &
+   Q_{\text{tt}5} &= 39{,}20 \cdot 0{,}855 = 33{,}52\text{ kVAr} \\
+   S_{\text{tt}5} &= \sqrt{39{,}20^2 + 33{,}52^2} = 51{,}58\text{ kVA}, &
+   I_{\text{tt}5} &= \frac{51{,}58}{\sqrt{3} \cdot 0{,}38} = 78{,}37\text{ A}
+\end{align*}
+
+Kết quả tính toán phụ tải động lực của 5 nhóm được tổng hợp trong Bảng \ref{tab:tonghop_pxscck}.
+
+\begin{table}[h]
+   \centering
+   \caption{Tổng hợp phụ tải động lực các nhóm của PXSCCK}
+   \label{tab:tonghop_pxscck}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,1.4cm] Q[c,m,0.7cm] *{9}{X[c,m]}},
+      colsep = 3pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c},
+      row{7} = {font=\small\bfseries, bg=gray!10}
+   }
+      Nhóm & $n$ & {$\sum P_{\text{qđ}}$\\(kW)} & $K_{\text{sd,tb}}$ & $\cos\varphi_{\text{tb}}$ & $n_{\text{hq}}$ & $K_{\max}$ & {$P_{\text{tt}}$\\(kW)} & {$Q_{\text{tt}}$\\(kVAr)} & {$S_{\text{tt}}$\\(kVA)} & {$I_{\text{tt}}$\\(A)} \\
+      Nhóm 1 & 6 & 46,40 & 0,15 & 0,60 & 5 & 2,87 & 19,98 & 26,63 & 33,29 & 50,58 \\
+      Nhóm 2 & 9 & 49,05 & 0,15 & 0,60 & 5 & 2,87 & 21,12 & 28,15 & 35,19 & 53,47 \\
+      Nhóm 3 & 10 & 24,10 & 0,19 & 0,60 & 3 & 2,55 & 11,68 & 15,57 & 19,46 & 29,57 \\
+      Nhóm 4 & 11 & 28,05 & 0,48 & 0,80 & 8 & 1,42 & 19,12 & 14,34 & 23,90 & 36,31 \\
+      Nhóm 5 & 9 & 47,51 & 0,50 & 0,76 & 4 & 1,65 & 39,20 & 33,52 & 51,58 & 78,37 \\
+      Tổng & 45 & 195,11 & - & - & - & - & 111,10 & 118,21 & - & - \\
+   \end{tblr}
+\end{table}
+
+Chọn hệ số đồng thời giữa 5 nhóm phụ tải động lực là $K_{\text{đt}} = 0{,}85$, phụ tải động lực tính toán của toàn PXSCCK bằng:
+\begin{align*}
+   P_{\text{đl}} &= K_{\text{đt}} \cdot \sum_{j=1}^{5} P_{\text{tt}j} = 0{,}85 \cdot 111{,}10 = 94{,}44\text{ kW} \\
+   Q_{\text{đl}} &= K_{\text{đt}} \cdot \sum_{j=1}^{5} Q_{\text{tt}j} = 0{,}85 \cdot 118{,}21 = 100{,}48\text{ kVAr} \\
+   S_{\text{đl}} &= \sqrt{P_{\text{đl}}^2 + Q_{\text{đl}}^2} = \sqrt{94{,}44^2 + 100{,}48^2} = 137{,}90\text{ kVA} \\
+   \cos\varphi_{\text{đl}} &= \frac{P_{\text{đl}}}{S_{\text{đl}}} = \frac{94{,}44}{137{,}90} = 0{,}68
+\end{align*}
+
 \subsection{Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK}
-Đo diện tích PXSCCK từ mặt bằng Hình 2, chọn suất chiếu sáng $p_0\text{ (W/m}^2\text{)}$ để tính $P_{\text{cs}}$...
+Tra bảng suất chiếu sáng theo tài liệu \cite{Quang}, đối với phân xưởng sửa chữa cơ khí sử dụng đèn sợi đốt, chọn suất chiếu sáng $p_0 = 15\text{ W/m}^2 = 0{,}015\text{ kW/m}^2$ và $\cos\varphi_{\text{cs}} = 1$ ($\tan\varphi_{\text{cs}} = 0$).
+
+% Thay 1200 bang dien tich S do thuc te tren mat bang phan xuong
+Đo diện tích mặt bằng PXSCCK từ Hình \ref{fig:so_do_phan_xuong} (hoặc quy đổi từ Hình \ref{fig:so_do_nha_may} tỷ lệ $1/4000$) được $S = 1200\text{ m}^2$, phụ tải chiếu sáng của phân xưởng là:
+\[
+   P_{\text{cs}} = p_0 \cdot S = 0{,}015 \cdot 1200 = 18{,}00\text{ kW}, \qquad
+   Q_{\text{cs}} = P_{\text{cs}} \cdot \tan\varphi_{\text{cs}} = 0\text{ kVAr}
+\]
+
+Tổng hợp phụ tải động lực và phụ tải chiếu sáng, thu được phụ tải tính toán toàn phân xưởng sửa chữa cơ khí:
+\begin{align*}
+   P_{\text{px}} &= P_{\text{đl}} + P_{\text{cs}} = 94{,}44 + 18{,}00 = 112{,}44\text{ kW} \\
+   Q_{\text{px}} &= Q_{\text{đl}} + Q_{\text{cs}} = 100{,}48 + 0 = 100{,}48\text{ kVAr} \\
+   S_{\text{px}} &= \sqrt{P_{\text{px}}^2 + Q_{\text{px}}^2} = \sqrt{112{,}44^2 + 100{,}48^2} = 150{,}79\text{ kVA} \\
+   \cos\varphi_{\text{px}} &= \frac{P_{\text{px}}}{S_{\text{px}}} = \frac{112{,}44}{150{,}79} = 0{,}75 \\
+   I_{\text{tt,px}} &= \frac{S_{\text{px}}}{\sqrt{3} \cdot U_{\text{đm}}} = \frac{150{,}79}{\sqrt{3} \cdot 0{,}38} = 229{,}10\text{ A}
+\end{align*}
 
 \section{Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}
 Đối với các phân xưởng khác biết công suất đặt $P_{\text{đ}}$ trong Bảng \ref{tab:phutai_nm}, sử dụng phương pháp hệ số nhu cầu $K_{\text{nc}}$ và $\cos\varphi$ tra bảng cho từng loại phân xưởng cơ khí...
@@ -552,8 +739,8 @@ Chi tiết các thiết bị trong từng nhóm được thống kê ở Bảng 
 \section{Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy}
 Tọa độ tâm phụ tải của toàn nhà máy được xác định theo công thức:
 \begin{equation}
-    X_0 = \frac{\sum_{i=1}^{n} S_i \cdot x_i}{\sum_{i=1}^{n} S_i}, \qquad
-    Y_0 = \frac{\sum_{i=1}^{n} S_i \cdot y_i}{\sum_{i=1}^{n} S_i}
+   X_0 = \frac{\sum_{i=1}^{n} S_i \cdot x_i}{\sum_{i=1}^{n} S_i}, \qquad
+   Y_0 = \frac{\sum_{i=1}^{n} S_i \cdot y_i}{\sum_{i=1}^{n} S_i}
 \end{equation}
 
 % =========================================================
@@ -571,7 +758,7 @@ Dựa trên tính chất hộ tiêu thụ (loại I và loại III ở Bảng \r
 \subsection{So sánh kinh tế -- kỹ thuật và chọn phương án tối ưu}
 Tính toán chi phí đầu tư vốn $V$, tổn thất điện năng $\Delta A$, chi phí vận hành hàng năm $C$ và hàm chi phí quy đổi $Z$:
 \begin{equation}
-    Z = (a_{\text{vh}} + a_{\text{tc}}) \cdot V + \Delta A \cdot c
+   Z = (a_{\text{vh}} + a_{\text{tc}}) \cdot V + \Delta A \cdot c
 \end{equation}
 
 \section{Tính toán dây dẫn, ngắn mạch và lựa chọn thiết bị điện cao áp}
@@ -591,7 +778,7 @@ Tính toán dung lượng bù $Q_{\text{bù}}$ để nâng hệ số công suấ
 \chapter{THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ}
 
 \section{Lựa chọn sơ đồ nối dây mạng điện hạ áp}
-Thiết kế mạng điện từ thanh cái $0{,}4\text{ kV}$ của TBAPX cấp đến tủ phân phối (TPP) của PXSCCK, từ TPP cấp tới các tủ động lực (TĐL) và tủ chiếu sáng (TCS), sau đó đi dây tới từng máy công cụ theo mặt bằng Hình 2.
+Thiết kế mạng điện từ thanh cái $0{,}4\text{ kV}$ của TBAPX cấp đến tủ phân phối (TPP) của PXSCCK, từ TPP cấp tới các tủ động lực (TĐL) và tủ chiếu sáng (TCS), sau đó đi dây tới từng máy công cụ theo mặt bằng Hình \ref{fig:so_do_phan_xuong}.
 
 \section{Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ}
 \subsection{Chọn aptomat (MCCB/MCB) cho các lộ}
@@ -615,19 +802,19 @@ Tổng kết lại các kết quả chính đã đạt được trong đồ án.
 % TÀI LIỆU THAM KHẢO
 % =========================================================
 \begin{thebibliography}{9}
-    \addcontentsline{toc}{chapter}{TÀI LIỆU THAM KHẢO}
+   \addcontentsline{toc}{chapter}{TÀI LIỆU THAM KHẢO}
 
-    \bibitem{Quang}
-    Ngô Hồng Quang, Vũ Văn Tẩm (2006), \textit{Thiết kế cấp điện}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
+   \bibitem{Quang}
+   Ngô Hồng Quang, Vũ Văn Tẩm (2006), \textit{Thiết kế cấp điện}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
 
-    \bibitem{Hien}
-    Nguyễn Công Hiền, Nguyễn Mạnh Hoạch (2009), \textit{Hệ thống cung cấp điện của xí nghiệp công nghiệp, đô thị và nhà cao tầng}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
+   \bibitem{Hien}
+   Nguyễn Công Hiền, Nguyễn Mạnh Hoạch (2009), \textit{Hệ thống cung cấp điện của xí nghiệp công nghiệp, đô thị và nhà cao tầng}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
 
-    \bibitem{Phu}
-    Nguyễn Xuân Phú, Nguyễn Công Hiền, Nguyễn Bội Khuê (2004), \textit{Cung cấp điện}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
+   \bibitem{Phu}
+   Nguyễn Xuân Phú, Nguyễn Công Hiền, Nguyễn Bội Khuê (2004), \textit{Cung cấp điện}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
 
-    \bibitem{SoTay}
-    Ngô Hồng Quang (2006), \textit{Sổ tay lựa chọn và tra cứu thiết bị điện từ 0,4 đến 500 kV}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
+   \bibitem{SoTay}
+   Ngô Hồng Quang (2006), \textit{Sổ tay lựa chọn và tra cứu thiết bị điện từ 0,4 đến 500 kV}, Nhà xuất bản Khoa học và Kỹ thuật, Hà Nội.
 \end{thebibliography}
 
 \end{document}

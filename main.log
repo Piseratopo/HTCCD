@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.7)  16 NOV 2026 10:45
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.7)  25 NOV 2026 12:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -260,15 +260,41 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \@float@everytoks=\toks25
 \@floatcapt=\box56
 )
+(C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nom
+etadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+(C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
+
+))
+(C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/graphics\rotating.sty
+Package: rotating 2026-05-17 v2.16e rotated objects in LaTeX
+
+(C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\c@r@tfl@t=\count314
+\rotFPtop=\skip54
+\rotFPbot=\skip55
+\rot@float@box=\box57
+\rot@mess@toks=\toks26
+)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
 \col@sep=\dimen173
-\ar@mcellbox=\box57
+\ar@mcellbox=\box58
 \extrarowheight=\dimen174
-\NC@list=\toks26
-\extratabsurround=\skip54
-\backup@length=\skip55
-\ar@cellbox=\box58
+\NC@list=\toks27
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box59
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
@@ -282,38 +308,38 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \cmidrulesep=\dimen182
 \cmidrulekern=\dimen183
 \defaultaddspace=\dimen184
-\@cmidla=\count314
-\@cmidlb=\count315
+\@cmidla=\count315
+\@cmidlb=\count316
 \@aboverulesep=\dimen185
 \@belowrulesep=\dimen186
-\@thisruleclass=\count316
-\@lastruleclass=\count317
+\@thisruleclass=\count317
+\@lastruleclass=\count318
 \@thisrulewidth=\dimen187
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
 Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
-\LTleft=\skip56
-\LTright=\skip57
-\LTpre=\skip58
-\LTpost=\skip59
-\LTchunksize=\count318
+\LTleft=\skip58
+\LTright=\skip59
+\LTpre=\skip60
+\LTpost=\skip61
+\LTchunksize=\count319
 \LTcapwidth=\dimen188
-\LT@head=\box59
-\LT@firsthead=\box60
-\LT@foot=\box61
-\LT@lastfoot=\box62
-\LT@gbox=\box63
-\LT@cols=\count319
-\LT@rows=\count320
-\c@LT@tables=\count321
-\c@LT@chunks=\count322
-\LT@p@ftn=\toks27
+\LT@head=\box60
+\LT@firsthead=\box61
+\LT@foot=\box62
+\LT@lastfoot=\box63
+\LT@gbox=\box64
+\LT@cols=\count320
+\LT@rows=\count321
+\c@LT@tables=\count322
+\c@LT@chunks=\count323
+\LT@p@ftn=\toks28
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
-\multirow@colwidth=\skip60
-\multirow@cntb=\count323
-\multirow@dima=\skip61
+\multirow@colwidth=\skip62
+\multirow@cntb=\count324
+\multirow@dima=\skip63
 \bigstrutjot=\dimen189
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
@@ -331,14 +357,16 @@ Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@hangindent=\dimen197
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count324
-\c@continuedfloat=\count325
+\c@caption@flags=\count325
+\c@continuedfloat=\count326
 Package caption Info: float package is loaded.
 Package caption Info: longtable package is loaded.
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
-))
+)
+Package caption Info: rotating package is loaded.
+)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
 sty
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
@@ -346,13 +374,13 @@ sty
 y
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
 -common.tex
-\pgfutil@everybye=\toks28
+\pgfutil@everybye=\toks29
 \pgfutil@tempdima=\dimen198
 \pgfutil@tempdimb=\dimen199
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
 -latex.def
-\pgfutil@abb=\box64
+\pgfutil@abb=\box65
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
 code.tex
@@ -371,12 +399,12 @@ Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
 .code.tex
-\pgfkeys@pathtoks=\toks29
-\pgfkeys@temptoks=\toks30
+\pgfkeys@pathtoks=\toks30
+\pgfkeys@temptoks=\toks31
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
 libraryfiltered.code.tex
-\pgfkeys@tmptoks=\toks31
+\pgfkeys@tmptoks=\toks32
 ))
 \pgf@x=\dimen256
 \pgf@y=\dimen257
@@ -390,14 +418,14 @@ libraryfiltered.code.tex
 \pgf@yd=\dimen265
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count326
-\c@pgf@countb=\count327
-\c@pgf@countc=\count328
-\c@pgf@countd=\count329
-\t@pgf@toka=\toks32
-\t@pgf@tokb=\toks33
-\t@pgf@tokc=\toks34
-\pgf@sys@id@count=\count330
+\c@pgf@counta=\count327
+\c@pgf@countb=\count328
+\c@pgf@countc=\count329
+\c@pgf@countd=\count330
+\t@pgf@toka=\toks33
+\t@pgf@tokb=\toks34
+\t@pgf@tokc=\toks35
+\pgf@sys@id@count=\count331
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
 fg
@@ -417,13 +445,13 @@ File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
 s-common-pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 )
-\pgfsys@objnum=\count331
+\pgfsys@objnum=\count332
 )))
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 ssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count332
-\pgfsyssoftpath@bigbuffer@items=\count333
+\pgfsyssoftpath@smallbuffer@items=\count333
+\pgfsyssoftpath@bigbuffer@items=\count334
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 sprotocol.code.tex
@@ -457,11 +485,11 @@ code.tex)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
 r.code.tex
 \pgfmath@dimen=\dimen266
-\pgfmath@count=\count334
-\pgfmath@box=\box65
-\pgfmath@toks=\toks35
-\pgfmath@stack@operand=\toks36
-\pgfmath@stack@operation=\toks37
+\pgfmath@count=\count335
+\pgfmath@box=\box66
+\pgfmath@toks=\toks36
+\pgfmath@stack@operand=\toks37
+\pgfmath@stack@operation=\toks38
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.code.tex)
@@ -485,7 +513,7 @@ ions.integerarithmetics.code.tex)
 code.tex)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
 .code.tex
-\c@pgfmathroundto@lastzeros=\count335
+\c@pgfmathroundto@lastzeros=\count336
 ))
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
 tex)
@@ -522,10 +550,10 @@ File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 escopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfpic=\box66
-\pgf@hbox=\box67
-\pgf@layerbox@main=\box68
-\pgf@picture@serial@count=\count336
+\pgfpic=\box67
+\pgf@hbox=\box68
+\pgf@layerbox@main=\box69
+\pgf@picture@serial@count=\count337
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 egraphicstate.code.tex
@@ -560,8 +588,8 @@ File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 eshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@max=\dimen290
-\pgf@sys@shading@range@num=\count337
-\pgf@shadingcount=\count338
+\pgf@sys@shading@range@num=\count338
+\pgf@shadingcount=\count339
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eimage.code.tex
@@ -570,7 +598,7 @@ File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfexternal@startupbox=\box69
+\pgfexternal@startupbox=\box70
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 elayers.code.tex
@@ -591,7 +619,7 @@ File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 shapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfnodeparttextbox=\box70
+\pgfnodeparttextbox=\box71
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 plot.code.tex
@@ -621,8 +649,8 @@ code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 \pgffor@iter=\dimen293
 \pgffor@skip=\dimen294
-\pgffor@stack=\toks38
-\pgffor@toks=\toks39
+\pgffor@stack=\toks39
+\pgffor@toks=\toks40
 ))
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z\tikz.code.tex
@@ -631,7 +659,7 @@ Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count339
+\pgf@plot@mark@count=\count340
 \pgfplotmarksize=\dimen295
 )
 \tikz@lastx=\dimen296
@@ -642,23 +670,23 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \tikz@lastmovetoy=\dimen301
 \tikzleveldistance=\dimen302
 \tikzsiblingdistance=\dimen303
-\tikz@figbox=\box71
-\tikz@figbox@bg=\box72
-\tikz@tempbox=\box73
-\tikz@tempbox@bg=\box74
-\tikztreelevel=\count340
-\tikznumberofchildren=\count341
-\tikznumberofcurrentchild=\count342
-\tikz@fig@count=\count343
+\tikz@figbox=\box72
+\tikz@figbox@bg=\box73
+\tikz@tempbox=\box74
+\tikz@tempbox@bg=\box75
+\tikztreelevel=\count341
+\tikznumberofchildren=\count342
+\tikznumberofcurrentchild=\count343
+\tikz@fig@count=\count344
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 matrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count344
-\pgfmatrixcurrentcolumn=\count345
-\pgf@matrix@numberofcolumns=\count346
+\pgfmatrixcurrentrow=\count345
+\pgfmatrixcurrentcolumn=\count346
+\pgf@matrix@numberofcolumns=\count347
 )
-\tikz@expandcount=\count347
+\tikz@expandcount=\count348
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarytopaths.code.tex
@@ -676,10 +704,10 @@ Package: tabularray 2025-11-27 v2025C Typeset tabulars and arrays with LaTeX3
 ty
 Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
 )
-\g__tblr_nohyper_int=\count348
-\l__tblr_a_int=\count349
-\l__tblr_c_int=\count350
-\l__tblr_r_int=\count351
+\g__tblr_nohyper_int=\count349
+\l__tblr_a_int=\count350
+\l__tblr_c_int=\count351
+\l__tblr_r_int=\count352
 \l__tblr_d_dim=\dimen304
 \l__tblr_h_dim=\dimen305
 \l__tblr_o_dim=\dimen306
@@ -690,85 +718,85 @@ Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
 \l__tblr_t_dim=\dimen311
 \l__tblr_v_dim=\dimen312
 \l__tblr_w_dim=\dimen313
-\l__tblr_a_box=\box75
-\l__tblr_b_box=\box76
-\l__tblr_c_box=\box77
-\l__tblr_d_box=\box78
-\c@tblrcount=\count352
-\c@rownum=\count353
-\c@colnum=\count354
-\c@rowcount=\count355
-\c@colcount=\count356
+\l__tblr_a_box=\box76
+\l__tblr_b_box=\box77
+\l__tblr_c_box=\box78
+\l__tblr_d_box=\box79
+\c@tblrcount=\count353
+\c@rownum=\count354
+\c@colnum=\count355
+\c@rowcount=\count356
+\c@colcount=\count357
 \abovesep=\dimen314
 \belowsep=\dimen315
 \leftsep=\dimen316
 \rightsep=\dimen317
-\gTblrLevelInt=\count357
-\g__tblr_data_row_key_count_int=\count358
-\g__tblr_data_column_key_count_int=\count359
-\g__tblr_data_cell_key_count_int=\count360
-\g__tblr_array_int=\count361
-\l__tblr_key_count_int=\count362
-\l__tblr_key_quotient_int=\count363
-\l__tblr_key_quotient_two_int=\count364
-\l__tblr_key_remainder_int=\count365
-\g__tblr_data_str_value_count_int=\count366
-\lTblrChildTotalInt=\count367
-\lTblrChildHtotalInt=\count368
-\lTblrChildVtotalInt=\count369
-\l__child_diff_h_int=\count370
-\l__child_diff_v_int=\count371
-\l__child_sign_h_int=\count372
-\l__child_sign_v_int=\count373
-\l__child_step_int=\count374
+\gTblrLevelInt=\count358
+\g__tblr_data_row_key_count_int=\count359
+\g__tblr_data_column_key_count_int=\count360
+\g__tblr_data_cell_key_count_int=\count361
+\g__tblr_array_int=\count362
+\l__tblr_key_count_int=\count363
+\l__tblr_key_quotient_int=\count364
+\l__tblr_key_quotient_two_int=\count365
+\l__tblr_key_remainder_int=\count366
+\g__tblr_data_str_value_count_int=\count367
+\lTblrChildTotalInt=\count368
+\lTblrChildHtotalInt=\count369
+\lTblrChildVtotalInt=\count370
+\l__child_diff_h_int=\count371
+\l__child_diff_v_int=\count372
+\l__child_sign_h_int=\count373
+\l__child_sign_v_int=\count374
+\l__child_step_int=\count375
 \lTblrDefaultHruleWidthDim=\dimen318
 \lTblrDefaultVruleWidthDim=\dimen319
-\l__tblr_split_balance_int=\count375
+\l__tblr_split_balance_int=\count376
 \l__tblr_strut_dp_dim=\dimen320
 \l__tblr_strut_ht_dim=\dimen321
 \g__tblr_cell_wd_dim=\dimen322
 \g__tblr_cell_ht_dim=\dimen323
 \g__tblr_cell_head_dim=\dimen324
 \g__tblr_cell_foot_dim=\dimen325
-\l__tblr_measured_cell_box=\box79
-\g__tblr_last_box=\box80
-\l__tblr_temp_box=\box81
+\l__tblr_measured_cell_box=\box80
+\g__tblr_last_box=\box81
+\l__tblr_temp_box=\box82
 \l__tblr_column_target_dim=\dimen326
 \l__tblr_hfuzz_dim=\dimen327
-\l__tblr_caption_box=\box82
-\l__tblr_caption_left_box=\box83
-\lTblrRowHeadInt=\count376
-\lTblrRowFootInt=\count377
-\l__tblr_row_head_box=\box84
-\l__tblr_row_foot_box=\box85
+\l__tblr_caption_box=\box83
+\l__tblr_caption_left_box=\box84
+\lTblrRowHeadInt=\count377
+\lTblrRowFootInt=\count378
+\l__tblr_row_head_box=\box85
+\l__tblr_row_foot_box=\box86
 \l__tblr_row_head_foot_dim=\dimen328
 \lTblrTableWidthDim=\dimen329
-\l__tblr_table_firsthead_box=\box86
-\l__tblr_table_middlehead_box=\box87
-\l__tblr_table_lasthead_box=\box88
-\l__tblr_table_firstfoot_box=\box89
-\l__tblr_table_middlefoot_box=\box90
-\l__tblr_table_lastfoot_box=\box91
+\l__tblr_table_firsthead_box=\box87
+\l__tblr_table_middlehead_box=\box88
+\l__tblr_table_lasthead_box=\box89
+\l__tblr_table_firstfoot_box=\box90
+\l__tblr_table_middlefoot_box=\box91
+\l__tblr_table_lastfoot_box=\box92
 \l__tblr_remain_height_dim=\dimen330
 \l__tblr_next_rows_dim=\dimen331
 \l__tblr_page_overfill_dim=\dimen332
-\l__tblr_long_from_int=\count378
-\l__tblr_long_to_int=\count379
-\l__tblr_curr_i_int=\count380
-\l__tblr_prev_i_int=\count381
-\lTblrTablePageInt=\count382
-\l__tblr_table_head_box=\box92
-\l__tblr_table_foot_box=\box93
+\l__tblr_long_from_int=\count379
+\l__tblr_long_to_int=\count380
+\l__tblr_curr_i_int=\count381
+\l__tblr_prev_i_int=\count382
+\lTblrTablePageInt=\count383
+\l__tblr_table_head_box=\box93
+\l__tblr_table_foot_box=\box94
 \l__tblr_table_head_foot_dim=\dimen333
 \l__tblr_table_head_body_foot_dim=\dimen334
-\l__tblr_table_box=\box94
-\lTblrRowFirstInt=\count383
-\lTblrRowLastInt=\count384
+\l__tblr_table_box=\box95
+\lTblrRowFirstInt=\count384
+\lTblrRowLastInt=\count385
 \l__tblr_cover_box_a_dim=\dimen335
 \l__tblr_cover_box_b_dim=\dimen336
-\l__tblr_table_hlines_box=\box95
-\l__tblr_hline_box=\box96
-\l__tblr_row_box=\box97
+\l__tblr_table_hlines_box=\box96
+\l__tblr_hline_box=\box97
+\l__tblr_row_box=\box98
 \l__tblr_col_o_wd_dim=\dimen337
 \l__tblr_col_b_wd_dim=\dimen338
 \l__tblr_hline_leftskip_dim=\dimen339
@@ -777,39 +805,39 @@ Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
 \l__tblr_row_dp_dim=\dimen342
 \l__tblr_row_abovesep_dim=\dimen343
 \l__tblr_row_belowsep_dim=\dimen344
-\l__tblr_row_vlines_box=\box98
-\l__tblr_vline_box=\box99
-\l__tblr_cell_box=\box100
+\l__tblr_row_vlines_box=\box99
+\l__tblr_vline_box=\box100
+\l__tblr_cell_box=\box101
 \l__tblr_row_upper_dim=\dimen345
 \l__tblr_row_lower_dim=\dimen346
 \l__tblr_row_vpace_dim=\dimen347
 \l__tblr_vline_aboveskip_dim=\dimen348
 \l__tblr_vline_belowskip_dim=\dimen349
-\lTblrCellRowSpanInt=\count385
-\lTblrCellColSpanInt=\count386
+\lTblrCellRowSpanInt=\count386
+\lTblrCellColSpanInt=\count387
 \l__tblr_cell_wd_dim=\dimen350
 \l__tblr_cell_ht_dim=\dimen351
 \lTblrCellAboveBorderWidthDim=\dimen352
 \lTblrCellBelowBorderWidthDim=\dimen353
 \lTblrCellLeftBorderWidthDim=\dimen354
 \lTblrCellRightBorderWidthDim=\dimen355
-\l__tblr_diag_box=\box101
+\l__tblr_diag_box=\box102
 \l__tblr_cell_inner_wd_dim=\dimen356
 \l__tblr_cell_inner_dp_dim=\dimen357
 \l__tblr_cell_hanchor_dim=\dimen358
 \l__tblr_last_cell_table_ht_dim=\dimen359
 \l__tblr_last_cell_table_dp_dim=\dimen360
 \l__tblr_last_vline_wd_dim=\dimen361
-\l__tblr_tikz_node_box=\box102
+\l__tblr_tikz_node_box=\box103
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
-\ttl@box=\box103
-\beforetitleunit=\skip62
-\aftertitleunit=\skip63
+\ttl@box=\box104
+\beforetitleunit=\skip64
+\aftertitleunit=\skip65
 \ttl@plus=\dimen362
 \ttl@minus=\dimen363
-\ttl@toksa=\toks40
+\ttl@toksa=\toks41
 \titlewidth=\dimen364
 \titlewidthlast=\dimen365
 \titlewidthfirst=\dimen366
@@ -817,21 +845,21 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 
-\f@nch@headwidth=\skip64
-\f@nch@offset@elh=\skip65
-\f@nch@offset@erh=\skip66
-\f@nch@offset@olh=\skip67
-\f@nch@offset@orh=\skip68
-\f@nch@offset@elf=\skip69
-\f@nch@offset@erf=\skip70
-\f@nch@offset@olf=\skip71
-\f@nch@offset@orf=\skip72
-\f@nch@height=\skip73
-\f@nch@footalignment=\skip74
-\f@nch@widthL=\skip75
-\f@nch@widthC=\skip76
-\f@nch@widthR=\skip77
-\@temptokenb=\toks41
+\f@nch@headwidth=\skip66
+\f@nch@offset@elh=\skip67
+\f@nch@offset@erh=\skip68
+\f@nch@offset@olh=\skip69
+\f@nch@offset@orh=\skip70
+\f@nch@offset@elf=\skip71
+\f@nch@offset@erf=\skip72
+\f@nch@offset@olf=\skip73
+\f@nch@offset@orf=\skip74
+\f@nch@height=\skip75
+\f@nch@footalignment=\skip76
+\f@nch@widthL=\skip77
+\f@nch@widthC=\skip78
+\f@nch@widthR=\skip79
+\@temptokenb=\toks42
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
@@ -879,7 +907,7 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count387
+\c@section@level=\count388
 )
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
 ty
@@ -887,14 +915,14 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
 \@linkdim=\dimen367
-\Hy@linkcounter=\count388
-\Hy@pagecounter=\count389
+\Hy@linkcounter=\count389
+\Hy@pagecounter=\count390
  (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
 ) (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count390
+\Hy@SavedSpaceFactor=\count391
  (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
 )
@@ -905,7 +933,7 @@ Package hyperref Info: Plain pages OFF on input line 4214.
 Package hyperref Info: Backreferencing OFF on input line 4219.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4466.
-\c@Hy@tempcnt=\count391
+\c@Hy@tempcnt=\count392
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
@@ -922,7 +950,7 @@ Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count392
+\Fld@menulength=\count393
 \Field@Width=\dimen369
 \Fld@charsize=\dimen370
 Package hyperref Info: Hyper figures OFF on input line 6091.
@@ -932,19 +960,19 @@ Package hyperref Info: backreferencing OFF on input line 6106.
 Package hyperref Info: Link coloring OFF on input line 6111.
 Package hyperref Info: Link coloring with OCG OFF on input line 6116.
 Package hyperref Info: PDF/A mode OFF on input line 6121.
-\Hy@abspage=\count393
-\c@Item=\count394
-\c@Hfootnote=\count395
+\Hy@abspage=\count394
+\c@Item=\count395
+\c@Hfootnote=\count396
 )
 Package hyperref Info: Driver (autodetected): hxetex.
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
 File: hxetex.def 2026-06-17 v7.01r Hyperref driver for XeTeX
-\pdfm@box=\box104
-\c@Hy@AnnotLevel=\count396
-\HyField@AnnotCount=\count397
-\Fld@listcount=\count398
-\c@bookmark@seq@number=\count399
+\pdfm@box=\box105
+\c@Hy@AnnotLevel=\count397
+\HyField@AnnotCount=\count398
+\Fld@listcount=\count399
+\c@bookmark@seq@number=\count400
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
 echeck.sty
@@ -957,30 +985,30 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
-\Hy@SectionHShift=\skip78
+\Hy@SectionHShift=\skip80
 ) (main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 59.
-LaTeX Font Info:    ... okay on input line 59.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -988,63 +1016,63 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 59.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 59.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 59.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 59.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 59.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 59.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 59.
-LaTeX Font Info:    Redeclaring math accent \check on input line 59.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 59.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 59.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 59.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 59.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 59.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 62.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 62.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 62.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 62.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 62.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 62.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 62.
+LaTeX Font Info:    Redeclaring math accent \check on input line 62.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 62.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 62.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 62.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 62.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 62.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 59.
+(Font)              `operators' in the math version `normal' on input line 62.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 5
-9.
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 6
+2.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 59.
+(Font)              `operators' in the math version `bold' on input line 62.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
-59.
+62.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
-input line 59.
+input line 62.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
- 59.
+ 62.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
-59.
+62.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 59.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 62.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 59.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 62.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
-input line 59.
+input line 62.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
-e 59.
+e 62.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 59.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 62.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 59.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 62.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1054,14 +1082,14 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(91.04872pt, 449.55365pt, 56.9055pt)
+* h-part:(L,W,R)=(56.9055pt, 483.69687pt, 56.9055pt)
 * v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=449.55365pt
+* \textwidth=483.69687pt
 * \textheight=702.78308pt
-* \oddsidemargin=18.77873pt
-* \evensidemargin=18.77873pt
+* \oddsidemargin=-15.36449pt
+* \evensidemargin=-15.36449pt
 * \topmargin=-38.1381pt
 * \headheight=12.0pt
 * \headsep=25.0pt
@@ -1083,18 +1111,18 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 59.
+Package hyperref Info: Link coloring OFF on input line 62.
 (main.out) (main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 102
+LaTeX Font Info:    Trying to load font information for U+msa on input line 105
 .
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 102
+LaTeX Font Info:    Trying to load font information for U+msb on input line 105
 .
 
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
@@ -1132,12 +1160,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 ]
 Chương 1.
-[1
-
-]
+File: figures/so_do_nha_may.pdf Graphic file (type pdf)
+<use figures/so_do_nha_may.pdf>
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
+[1
+
+]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.83772pt, for example:
@@ -1202,6 +1232,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
 
 [9]
+File: figures/so_do_phan_xuong.pdf Graphic file (type pdf)
+<use figures/so_do_phan_xuong.pdf>
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.83772pt, for example:
@@ -1242,8 +1275,63 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
 
 [14]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.83772pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.83772pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
+
+[15]
+Overfull \hbox (6.53923pt too wide) detected at line 628
+[] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = [] = [] \OMS/cmsy/m/n/12 ^^Y \OT1/cmr
+/m/n/12 0[]60 \OMS/cmsy/m/n/12 ) [] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = 1[]3
+33
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.83772pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.83772pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
+
+[16]
+Overfull \hbox (12.41417pt too wide) detected at line 671
+[] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = [] = [] \OMS/cmsy/m/n/12 ^^Y \OT1/cmr
+/m/n/12 0[]76 \OMS/cmsy/m/n/12 ) [] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = 0[]8
+55
+ []
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.83772pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.83772pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
+
+[17]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.83772pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.83772pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
+
+[18]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.83772pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.83772pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
+
+[19]
 Chương 2.
-[15
+[20
 
 ]
 
@@ -1253,29 +1341,39 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-1.83772pt}.
 
-[16]
+[21]
 Chương 3.
-[17
+[22
 
-] [18
+] [23
 
-] [19
+] [24
 
 ] (main.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
  ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 94030093E1515F316C54981C833F9D9A;13547.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: ABB02A2EF04E954A9A24A546EF38674D;13952
+(rerunfilecheck)             After:  FEC19B11897D9918BBE2F02F367714D9;13548.
  ) 
 Here is how much of TeX's memory you used:
- 33588 strings out of 402629
- 703042 string characters out of 5439128
- 1320087 words of memory out of 5000000
- 62262 multiletter control sequences out of 15000+600000
- 635597 words of font info for 104 fonts, out of 8000000 for 9000
+ 34277 strings out of 402629
+ 717890 string characters out of 5439128
+ 1323168 words of memory out of 5000000
+ 62932 multiletter control sequences out of 15000+600000
+ 637153 words of font info for 111 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  84i,13n,112p,762b,7100s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (25 pages).
+Output written on main.pdf (30 pages).
