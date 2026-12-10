@@ -13,11 +13,11 @@ So sánh [main.tex](main.tex) với `Bài mẫu.pdf` (mục lục, danh sách b�
 - [x] Tổng phụ tải toàn nhà máy (ΣP, ΣQ, S_nm, cosφ_nm), có hệ số đồng thời K_đt
 - [x] 1.6 Tâm phụ tải: bảng tọa độ x_i, y_i đo từ mặt bằng, tính X_0, Y_0
 - [x] Bán kính biểu đồ phụ tải R_i, góc chiếu sáng α_cs (bài mẫu: Bảng 4 "Kết quả xác định R_i") + vẽ biểu đồ phụ tải trên mặt bằng
-- [ ] Phụ tải tính toán PXSCCK: kiểm tra lại số liệu tổng hợp (bảng 35 bài mẫu: bảng tổng hợp thiết bị PXSCCK)
+- [x] Phụ tải tính toán PXSCCK: kiểm tra lại số liệu tổng hợp (bảng 35 bài mẫu: bảng tổng hợp thiết bị PXSCCK)
 
 ## Chương 2 – Mạng cao áp (gần như trống)
-- [ ] Chọn cấp điện áp nguồn (U_kt theo công thức Still, chọn 35 kV)
-- [ ] 2.1 Chọn số lượng, vị trí, dung lượng TBAPX: bảng khoảng cách tới các trạm (Bảng 5), bảng chọn MBA từng phương án (Bảng 6–7), kiểm tra quá tải sự cố cho hộ loại I
+- [x] Chọn cấp điện áp nguồn (U_kt theo công thức Still, chọn 35 kV)
+- [x] 2.1 Chọn số lượng, vị trí, dung lượng TBAPX: bảng khoảng cách tới các trạm (Bảng 5), bảng chọn MBA từng phương án (Bảng 6–7), kiểm tra quá tải sự cố cho hộ loại I
 - [ ] 2.2 Các phương án (bài mẫu 4 phương án: TBA trung gian / trạm phân phối trung tâm): sơ đồ từng phương án, hình vẽ
 - [ ] Chọn tiết diện dây trung áp, hạ áp cho từng phương án (Bảng 8–11)
 - [ ] Chọn máy cắt cao áp cho từng phương án (Bảng 12)
