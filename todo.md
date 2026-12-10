@@ -9,10 +9,10 @@ So sánh [main.tex](main.tex) với `Bài mẫu.pdf` (mục lục, danh sách b�
 - [ ] Đánh số/tên bảng, hình đồng nhất; thêm `\label` + `\ref` cho mọi bảng
 
 ## Chương 1 – Phụ tải tính toán
-- [ ] 1.5 Phụ tải các phân xưởng còn lại: tính P_tt, Q_tt, S_tt (K_nc, cosφ) cho PX 1–4, 6–9 + chiếu sáng theo diện tích → bảng tổng hợp (bài mẫu: Bảng 3)
-- [ ] Tổng phụ tải toàn nhà máy (ΣP, ΣQ, S_nm, cosφ_nm), có hệ số đồng thời K_đt
-- [ ] 1.6 Tâm phụ tải: bảng tọa độ x_i, y_i đo từ mặt bằng, tính X_0, Y_0
-- [ ] Bán kính biểu đồ phụ tải R_i, góc chiếu sáng α_cs (bài mẫu: Bảng 4 "Kết quả xác định R_i") + vẽ biểu đồ phụ tải trên mặt bằng
+- [x] 1.5 Phụ tải các phân xưởng còn lại: tính P_tt, Q_tt, S_tt (K_nc, cosφ) cho PX 1–4, 6–9 + chiếu sáng theo diện tích → bảng tổng hợp (bài mẫu: Bảng 3)
+- [x] Tổng phụ tải toàn nhà máy (ΣP, ΣQ, S_nm, cosφ_nm), có hệ số đồng thời K_đt
+- [x] 1.6 Tâm phụ tải: bảng tọa độ x_i, y_i đo từ mặt bằng, tính X_0, Y_0
+- [x] Bán kính biểu đồ phụ tải R_i, góc chiếu sáng α_cs (bài mẫu: Bảng 4 "Kết quả xác định R_i") + vẽ biểu đồ phụ tải trên mặt bằng
 - [ ] Phụ tải tính toán PXSCCK: kiểm tra lại số liệu tổng hợp (bảng 35 bài mẫu: bảng tổng hợp thiết bị PXSCCK)
 
 ## Chương 2 – Mạng cao áp (gần như trống)

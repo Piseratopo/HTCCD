@@ -29,7 +29,7 @@
 \usepackage{array, booktabs, longtable, multirow}
 \usepackage[labelfont=bf]{caption}
 \usepackage{tikz}
-\usetikzlibrary{calc}
+\usetikzlibrary{calc, patterns, arrows.meta}
 
 \usepackage{xcolor}
 \usepackage{tabularray}
@@ -717,20 +717,19 @@ Chọn hệ số đồng thời giữa 5 nhóm phụ tải động lực là $K_
 \subsection{Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK}
 Tra bảng suất chiếu sáng theo tài liệu \cite{Quang}, đối với phân xưởng sửa chữa cơ khí sử dụng đèn sợi đốt, chọn suất chiếu sáng $p_0 = 15\text{ W/m}^2 = 0{,}015\text{ kW/m}^2$ và $\cos\varphi_{\text{cs}} = 1$ ($\tan\varphi_{\text{cs}} = 0$).
 
-% Thay 1200 bang dien tich S do thuc te tren mat bang phan xuong
-Đo diện tích mặt bằng PXSCCK từ Hình \ref{fig:so_do_phan_xuong} (hoặc quy đổi từ Hình \ref{fig:so_do_nha_may} tỷ lệ $1/4000$) được $S = 1200\text{ m}^2$, phụ tải chiếu sáng của phân xưởng là:
+Đo diện tích mặt bằng PXSCCK (phân xưởng số 5) từ sơ đồ mặt bằng nhà máy Hình \ref{fig:so_do_nha_may} ở tỷ lệ $1/4000$ (làm tròn đến $1\text{ m}^2$) được $S_5 = 1477\text{ m}^2$, phụ tải chiếu sáng của phân xưởng là:
 \[
-   P_{\text{cs}} = p_0 \cdot S = 0{,}015 \cdot 1200 = 18{,}00\text{ kW}, \qquad
+   P_{\text{cs}} = p_0 \cdot S_5 = 0{,}015 \cdot 1477 = 22{,}16\text{ kW}, \qquad
    Q_{\text{cs}} = P_{\text{cs}} \cdot \tan\varphi_{\text{cs}} = 0\text{ kVAr}
 \]
 
 Tổng hợp phụ tải động lực và phụ tải chiếu sáng, thu được phụ tải tính toán toàn phân xưởng sửa chữa cơ khí:
 \begin{align*}
-   P_{\text{px}} &= P_{\text{đl}} + P_{\text{cs}} = 94{,}44 + 18{,}00 = 112{,}44\text{ kW} \\
+   P_{\text{px}} &= P_{\text{đl}} + P_{\text{cs}} = 94{,}44 + 22{,}16 = 116{,}60\text{ kW} \\
    Q_{\text{px}} &= Q_{\text{đl}} + Q_{\text{cs}} = 100{,}48 + 0 = 100{,}48\text{ kVAr} \\
-   S_{\text{px}} &= \sqrt{P_{\text{px}}^2 + Q_{\text{px}}^2} = \sqrt{112{,}44^2 + 100{,}48^2} = 150{,}79\text{ kVA} \\
-   \cos\varphi_{\text{px}} &= \frac{P_{\text{px}}}{S_{\text{px}}} = \frac{112{,}44}{150{,}79} = 0{,}75 \\
-   I_{\text{tt,px}} &= \frac{S_{\text{px}}}{\sqrt{3} \cdot U_{\text{đm}}} = \frac{150{,}79}{\sqrt{3} \cdot 0{,}38} = 229{,}10\text{ A}
+   S_{\text{px}} &= \sqrt{P_{\text{px}}^2 + Q_{\text{px}}^2} = \sqrt{116{,}60^2 + 100{,}48^2} = 153{,}92\text{ kVA} \\
+   \cos\varphi_{\text{px}} &= \frac{P_{\text{px}}}{S_{\text{px}}} = \frac{116{,}60}{153{,}92} = 0{,}76 \\
+   I_{\text{tt,px}} &= \frac{S_{\text{px}}}{\sqrt{3} \cdot U_{\text{đm}}} = \frac{153{,}92}{\sqrt{3} \cdot 0{,}38} = 233{,}86\text{ A}
 \end{align*}
 
 \section{Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}
@@ -754,94 +753,94 @@ Tra các bảng trong Sổ tay tra cứu thiết bị cung cấp điện (tổng
 \end{itemize}
 
 \subsection{Tính toán phụ tải cho từng phân xưởng}
-% Luu y: Thay lai cac dien tich S_1..S_9 bang so do thuc te tu Hinh 1.1 (ty le 1/4000) neu co chenh lech
+Diện tích mặt bằng các phân xưởng được đo trực tiếp từ sơ đồ mặt bằng Hình \ref{fig:so_do_nha_may} theo tỷ lệ $1/4000$ ($1\text{ mm}$ trên bản vẽ ứng với $4\text{ m}$ thực tế) và làm tròn đến $1\text{ m}^2$:
 \begin{enumerate}
-   \item \textbf{PX tiện cơ khí ($P_{\text{đ}1} = 2300\text{ kW}$, $S_1 = 2400\text{ m}^2$):}
+   \item \textbf{PX tiện cơ khí ($P_{\text{đ}1} = 2300\text{ kW}$, $S_1 = 2718\text{ m}^2$):}
    $K_{\text{nc}1} = 0{,}35$, $\cos\varphi_1 = 0{,}60$ ($\tan\varphi_1 = 1{,}333$), $p_{01} = 15\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}1} &= 0{,}35 \cdot 2300 = 805{,}00\text{ kW}, &
       Q_{\text{đl}1} &= 805{,}00 \cdot 1{,}333 = 1073{,}07\text{ kVAr} \\
-      P_{\text{cs}1} &= 15 \cdot 2400 \cdot 10^{-3} = 36{,}00\text{ kW}, &
-      P_{\text{tt}1} &= 805{,}00 + 36{,}00 = 841{,}00\text{ kW} \\
+      P_{\text{cs}1} &= 15 \cdot 2718 \cdot 10^{-3} = 40{,}77\text{ kW}, &
+      P_{\text{tt}1} &= 805{,}00 + 40{,}77 = 845{,}77\text{ kW} \\
       Q_{\text{tt}1} &= 1073{,}07\text{ kVAr}, &
-      S_{\text{tt}1} &= \sqrt{841{,}00^2 + 1073{,}07^2} = 1363{,}36\text{ kVA}
+      S_{\text{tt}1} &= \sqrt{845{,}77^2 + 1073{,}07^2} = 1366{,}31\text{ kVA}
    \end{align*}
 
-   \item \textbf{PX dập ($P_{\text{đ}2} = 1800\text{ kW}$, $S_2 = 2400\text{ m}^2$):}
+   \item \textbf{PX dập ($P_{\text{đ}2} = 1800\text{ kW}$, $S_2 = 2718\text{ m}^2$):}
    $K_{\text{nc}2} = 0{,}55$, $\cos\varphi_2 = 0{,}65$ ($\tan\varphi_2 = 1{,}169$), $p_{02} = 15\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}2} &= 0{,}55 \cdot 1800 = 990{,}00\text{ kW}, &
       Q_{\text{đl}2} &= 990{,}00 \cdot 1{,}169 = 1157{,}31\text{ kVAr} \\
-      P_{\text{cs}2} &= 15 \cdot 2400 \cdot 10^{-3} = 36{,}00\text{ kW}, &
-      P_{\text{tt}2} &= 990{,}00 + 36{,}00 = 1026{,}00\text{ kW} \\
+      P_{\text{cs}2} &= 15 \cdot 2718 \cdot 10^{-3} = 40{,}77\text{ kW}, &
+      P_{\text{tt}2} &= 990{,}00 + 40{,}77 = 1030{,}77\text{ kW} \\
       Q_{\text{tt}2} &= 1157{,}31\text{ kVAr}, &
-      S_{\text{tt}2} &= \sqrt{1026{,}00^2 + 1157{,}31^2} = 1546{,}62\text{ kVA}
+      S_{\text{tt}2} &= \sqrt{1030{,}77^2 + 1157{,}31^2} = 1549{,}79\text{ kVA}
    \end{align*}
 
-   \item \textbf{PX lắp ráp số 1 ($P_{\text{đ}3} = 1000\text{ kW}$, $S_3 = 2200\text{ m}^2$):}
+   \item \textbf{PX lắp ráp số 1 ($P_{\text{đ}3} = 1000\text{ kW}$, $S_3 = 3118\text{ m}^2$):}
    $K_{\text{nc}3} = 0{,}35$, $\cos\varphi_3 = 0{,}60$ ($\tan\varphi_3 = 1{,}333$), $p_{03} = 15\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}3} &= 0{,}35 \cdot 1000 = 350{,}00\text{ kW}, &
       Q_{\text{đl}3} &= 350{,}00 \cdot 1{,}333 = 466{,}55\text{ kVAr} \\
-      P_{\text{cs}3} &= 15 \cdot 2200 \cdot 10^{-3} = 33{,}00\text{ kW}, &
-      P_{\text{tt}3} &= 350{,}00 + 33{,}00 = 383{,}00\text{ kW} \\
+      P_{\text{cs}3} &= 15 \cdot 3118 \cdot 10^{-3} = 46{,}77\text{ kW}, &
+      P_{\text{tt}3} &= 350{,}00 + 46{,}77 = 396{,}77\text{ kW} \\
       Q_{\text{tt}3} &= 466{,}55\text{ kVAr}, &
-      S_{\text{tt}3} &= \sqrt{383{,}00^2 + 466{,}55^2} = 603{,}62\text{ kVA}
+      S_{\text{tt}3} &= \sqrt{396{,}77^2 + 466{,}55^2} = 612{,}45\text{ kVA}
    \end{align*}
 
-   \item \textbf{PX lắp ráp số 2 ($P_{\text{đ}4} = 1300\text{ kW}$, $S_4 = 2100\text{ m}^2$):}
+   \item \textbf{PX lắp ráp số 2 ($P_{\text{đ}4} = 1300\text{ kW}$, $S_4 = 2900\text{ m}^2$):}
    $K_{\text{nc}4} = 0{,}35$, $\cos\varphi_4 = 0{,}60$ ($\tan\varphi_4 = 1{,}333$), $p_{04} = 15\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}4} &= 0{,}35 \cdot 1300 = 455{,}00\text{ kW}, &
       Q_{\text{đl}4} &= 455{,}00 \cdot 1{,}333 = 606{,}52\text{ kVAr} \\
-      P_{\text{cs}4} &= 15 \cdot 2100 \cdot 10^{-3} = 31{,}50\text{ kW}, &
-      P_{\text{tt}4} &= 455{,}00 + 31{,}50 = 486{,}50\text{ kW} \\
+      P_{\text{cs}4} &= 15 \cdot 2900 \cdot 10^{-3} = 43{,}50\text{ kW}, &
+      P_{\text{tt}4} &= 455{,}00 + 43{,}50 = 498{,}50\text{ kW} \\
       Q_{\text{tt}4} &= 606{,}52\text{ kVAr}, &
-      S_{\text{tt}4} &= \sqrt{486{,}50^2 + 606{,}52^2} = 777{,}53\text{ kVA}
+      S_{\text{tt}4} &= \sqrt{498{,}50^2 + 606{,}52^2} = 785{,}09\text{ kVA}
    \end{align*}
 
-   \item \textbf{Phòng thí nghiệm trung tâm ($P_{\text{đ}6} = 500\text{ kW}$, $S_6 = 1200\text{ m}^2$):}
+   \item \textbf{Phòng thí nghiệm trung tâm ($P_{\text{đ}6} = 500\text{ kW}$, $S_6 = 1477\text{ m}^2$):}
    $K_{\text{nc}6} = 0{,}75$, $\cos\varphi_6 = 0{,}75$ ($\tan\varphi_6 = 0{,}882$), $p_{06} = 20\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}6} &= 0{,}75 \cdot 500 = 375{,}00\text{ kW}, &
       Q_{\text{đl}6} &= 375{,}00 \cdot 0{,}882 = 330{,}75\text{ kVAr} \\
-      P_{\text{cs}6} &= 20 \cdot 1200 \cdot 10^{-3} = 24{,}00\text{ kW}, &
-      P_{\text{tt}6} &= 375{,}00 + 24{,}00 = 399{,}00\text{ kW} \\
+      P_{\text{cs}6} &= 20 \cdot 1477 \cdot 10^{-3} = 29{,}54\text{ kW}, &
+      P_{\text{tt}6} &= 375{,}00 + 29{,}54 = 404{,}54\text{ kW} \\
       Q_{\text{tt}6} &= 330{,}75\text{ kVAr}, &
-      S_{\text{tt}6} &= \sqrt{399{,}00^2 + 330{,}75^2} = 518{,}26\text{ kVA}
+      S_{\text{tt}6} &= \sqrt{404{,}54^2 + 330{,}75^2} = 522{,}54\text{ kVA}
    \end{align*}
 
-   \item \textbf{Phòng kiểm định thử nghiệm ($P_{\text{đ}7} = 400\text{ kW}$, $S_7 = 1200\text{ m}^2$):}
+   \item \textbf{Phòng kiểm định thử nghiệm ($P_{\text{đ}7} = 400\text{ kW}$, $S_7 = 1481\text{ m}^2$):}
    $K_{\text{nc}7} = 0{,}75$, $\cos\varphi_7 = 0{,}75$ ($\tan\varphi_7 = 0{,}882$), $p_{07} = 20\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}7} &= 0{,}75 \cdot 400 = 300{,}00\text{ kW}, &
       Q_{\text{đl}7} &= 300{,}00 \cdot 0{,}882 = 264{,}60\text{ kVAr} \\
-      P_{\text{cs}7} &= 20 \cdot 1200 \cdot 10^{-3} = 24{,}00\text{ kW}, &
-      P_{\text{tt}7} &= 300{,}00 + 24{,}00 = 324{,}00\text{ kW} \\
+      P_{\text{cs}7} &= 20 \cdot 1481 \cdot 10^{-3} = 29{,}62\text{ kW}, &
+      P_{\text{tt}7} &= 300{,}00 + 29{,}62 = 329{,}62\text{ kW} \\
       Q_{\text{tt}7} &= 264{,}60\text{ kVAr}, &
-      S_{\text{tt}7} &= \sqrt{324{,}00^2 + 264{,}60^2} = 418{,}32\text{ kVA}
+      S_{\text{tt}7} &= \sqrt{329{,}62^2 + 264{,}60^2} = 422{,}68\text{ kVA}
    \end{align*}
 
-   \item \textbf{Trạm bơm ($P_{\text{đ}8} = 250\text{ kW}$, $S_8 = 1400\text{ m}^2$):}
+   \item \textbf{Trạm bơm ($P_{\text{đ}8} = 250\text{ kW}$, $S_8 = 1860\text{ m}^2$):}
    $K_{\text{nc}8} = 0{,}75$, $\cos\varphi_8 = 0{,}85$ ($\tan\varphi_8 = 0{,}620$), $p_{08} = 12\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}8} &= 0{,}75 \cdot 250 = 187{,}50\text{ kW}, &
       Q_{\text{đl}8} &= 187{,}50 \cdot 0{,}620 = 116{,}25\text{ kVAr} \\
-      P_{\text{cs}8} &= 12 \cdot 1400 \cdot 10^{-3} = 16{,}80\text{ kW}, &
-      P_{\text{tt}8} &= 187{,}50 + 16{,}80 = 204{,}30\text{ kW} \\
+      P_{\text{cs}8} &= 12 \cdot 1860 \cdot 10^{-3} = 22{,}32\text{ kW}, &
+      P_{\text{tt}8} &= 187{,}50 + 22{,}32 = 209{,}82\text{ kW} \\
       Q_{\text{tt}8} &= 116{,}25\text{ kVAr}, &
-      S_{\text{tt}8} &= \sqrt{204{,}30^2 + 116{,}25^2} = 235{,}06\text{ kVA}
+      S_{\text{tt}8} &= \sqrt{209{,}82^2 + 116{,}25^2} = 239{,}87\text{ kVA}
    \end{align*}
 
-   \item \textbf{Phòng thiết kế ($P_{\text{đ}9} = 200\text{ kW}$, $S_9 = 1800\text{ m}^2$):}
+   \item \textbf{Phòng thiết kế ($P_{\text{đ}9} = 200\text{ kW}$, $S_9 = 2561\text{ m}^2$):}
    $K_{\text{nc}9} = 0{,}75$, $\cos\varphi_9 = 0{,}85$ ($\tan\varphi_9 = 0{,}620$), $p_{09} = 15\text{ W/m}^2$.
    \begin{align*}
       P_{\text{đl}9} &= 0{,}75 \cdot 200 = 150{,}00\text{ kW}, &
       Q_{\text{đl}9} &= 150{,}00 \cdot 0{,}620 = 93{,}00\text{ kVAr} \\
-      P_{\text{cs}9} &= 15 \cdot 1800 \cdot 10^{-3} = 27{,}00\text{ kW}, &
-      P_{\text{tt}9} &= 150{,}00 + 27{,}00 = 177{,}00\text{ kW} \\
+      P_{\text{cs}9} &= 15 \cdot 2561 \cdot 10^{-3} = 38{,}42\text{ kW}, &
+      P_{\text{tt}9} &= 150{,}00 + 38{,}42 = 188{,}42\text{ kW} \\
       Q_{\text{tt}9} &= 93{,}00\text{ kVAr}, &
-      S_{\text{tt}9} &= \sqrt{177{,}00^2 + 93{,}00^2} = 199{,}94\text{ kVA}
+      S_{\text{tt}9} &= \sqrt{188{,}42^2 + 93{,}00^2} = 210{,}12\text{ kVA}
    \end{align*}
 \end{enumerate}
 
@@ -862,36 +861,173 @@ Kết hợp kết quả của PXSCCK ở mục 1.4 với 8 phân xưởng trên,
       row{11,12} = {font=\small\bfseries, bg=gray!10}
    }
       TT & Tên phân xưởng & {$P_{\text{đ}}$\\(kW)} & $K_{\text{nc}}$ & $\cos\varphi$ & {$P_{\text{đl}}$\\(kW)} & {$P_{\text{cs}}$\\(kW)} & {$P_{\text{tt}}$\\(kW)} & {$Q_{\text{tt}}$\\(kVAr)} & {$S_{\text{tt}}$\\(kVA)} \\
-      1 & PX tiện cơ khí & 2300 & 0,35 & 0,60 & 805,00 & 36,00 & 841,00 & 1073,07 & 1363,36 \\
-      2 & PX dập & 1800 & 0,55 & 0,65 & 990,00 & 36,00 & 1026,00 & 1157,31 & 1546,62 \\
-      3 & PX lắp ráp số 1 & 1000 & 0,35 & 0,60 & 350,00 & 33,00 & 383,00 & 466,55 & 603,62 \\
-      4 & PX lắp ráp số 2 & 1300 & 0,35 & 0,60 & 455,00 & 31,50 & 486,50 & 606,52 & 777,53 \\
-      5 & PX sửa chữa cơ khí & 212,85 & - & - & 94,44 & 18,00 & 112,44 & 100,48 & 150,79 \\
-      6 & Phòng TN trung tâm & 500 & 0,75 & 0,75 & 375,00 & 24,00 & 399,00 & 330,75 & 518,26 \\
-      7 & Phòng kiểm định TN & 400 & 0,75 & 0,75 & 300,00 & 24,00 & 324,00 & 264,60 & 418,32 \\
-      8 & Trạm bơm & 250 & 0,75 & 0,85 & 187,50 & 16,80 & 204,30 & 116,25 & 235,06 \\
-      9 & Phòng thiết kế & 200 & 0,75 & 0,85 & 150,00 & 27,00 & 177,00 & 93,00 & 199,94 \\
-      \SetCell[c=2]{c} Cộng 9 phân xưởng & & 7962,85 & - & - & 3706,94 & 246,30 & 3953,24 & 4208,53 & - \\
-      \SetCell[c=2]{c} Toàn nhà máy ($K_{\text{đt}} = 0{,}85$) & & - & - & 0,68 & - & - & 3360,25 & 3577,25 & 4907,95 \\
+      1 & PX tiện cơ khí & 2300 & 0,35 & 0,60 & 805,00 & 40,77 & 845,77 & 1073,07 & 1366,31 \\
+      2 & PX dập & 1800 & 0,55 & 0,65 & 990,00 & 40,77 & 1030,77 & 1157,31 & 1549,79 \\
+      3 & PX lắp ráp số 1 & 1000 & 0,35 & 0,60 & 350,00 & 46,77 & 396,77 & 466,55 & 612,45 \\
+      4 & PX lắp ráp số 2 & 1300 & 0,35 & 0,60 & 455,00 & 43,50 & 498,50 & 606,52 & 785,09 \\
+      5 & PX sửa chữa cơ khí & 212,85 & - & - & 94,44 & 22,16 & 116,60 & 100,48 & 153,92 \\
+      6 & Phòng TN trung tâm & 500 & 0,75 & 0,75 & 375,00 & 29,54 & 404,54 & 330,75 & 522,54 \\
+      7 & Phòng kiểm định TN & 400 & 0,75 & 0,75 & 300,00 & 29,62 & 329,62 & 264,60 & 422,68 \\
+      8 & Trạm bơm & 250 & 0,75 & 0,85 & 187,50 & 22,32 & 209,82 & 116,25 & 239,87 \\
+      9 & Phòng thiết kế & 200 & 0,75 & 0,85 & 150,00 & 38,42 & 188,42 & 93,00 & 210,12 \\
+      \SetCell[c=2]{c} Cộng 9 phân xưởng & & 7962,85 & - & - & 3706,94 & 313,87 & 4020,81 & 4208,53 & 5862,77 \\
+      \SetCell[c=2]{c} Toàn nhà máy ($K_{\text{đt}} = 0{,}85$) & & - & - & 0,69 & - & - & 3417,69 & 3577,25 & 4947,46 \\
    \end{tblr}
 \end{table}
 
 Xét hệ số đồng thời của 9 phân xưởng trong toàn nhà máy là $K_{\text{đt}} = 0{,}85$, phụ tải tính toán toàn nhà máy (chưa kể tổn thất trong các trạm biến áp phân xưởng) được xác định như sau:
 \begin{align*}
-   P_{\text{nm}} &= K_{\text{đt}} \cdot \sum_{i=1}^{9} P_{\text{tt}i} = 0{,}85 \cdot 3953{,}24 = 3360{,}25\text{ kW} \\
+   P_{\text{nm}} &= K_{\text{đt}} \cdot \sum_{i=1}^{9} P_{\text{tt}i} = 0{,}85 \cdot 4020{,}81 = 3417{,}69\text{ kW} \\
    Q_{\text{nm}} &= K_{\text{đt}} \cdot \sum_{i=1}^{9} Q_{\text{tt}i} = 0{,}85 \cdot 4208{,}53 = 3577{,}25\text{ kVAr} \\
-   S_{\text{nm}} &= \sqrt{P_{\text{nm}}^2 + Q_{\text{nm}}^2} = \sqrt{3360{,}25^2 + 3577{,}25^2} = 4907{,}95\text{ kVA} \\
-   \cos\varphi_{\text{nm}} &= \frac{P_{\text{nm}}}{S_{\text{nm}}} = \frac{3360{,}25}{4907{,}95} = 0{,}68
+   S_{\text{nm}} &= \sqrt{P_{\text{nm}}^2 + Q_{\text{nm}}^2} = \sqrt{3417{,}69^2 + 3577{,}25^2} = 4947{,}46\text{ kVA} \\
+   \cos\varphi_{\text{nm}} &= \frac{P_{\text{nm}}}{S_{\text{nm}}} = \frac{3417{,}69}{4947{,}46} = 0{,}69
 \end{align*}
 
-Đối chiếu với Bảng 1-9 (trang 18) trong Sổ tay tra cứu \cite{Quang}, xí nghiệp cơ khí chế tạo máy có $T_{\max} = 4500 \div 5000\text{ giờ}$ và $\cos\varphi = 0{,}60 \div 0{,}70$. Trị số tính toán $\cos\varphi_{\text{nm}} = 0{,}68$ phù hợp với khoảng tra bảng và cần được tính toán bù công suất phản kháng ở Chương 2 để nâng lên $\cos\varphi \ge 0{,}9$.
+Đối chiếu với Bảng 1-9 (trang 18) trong Sổ tay tra cứu \cite{Quang}, xí nghiệp cơ khí chế tạo máy có $T_{\max} = 4500 \div 5000\text{ giờ}$ và $\cos\varphi = 0{,}60 \div 0{,}70$. Trị số tính toán $\cos\varphi_{\text{nm}} = 0{,}69$ phù hợp với khoảng tra bảng và cần được tính toán bù công suất phản kháng ở Chương 2 để nâng lên $\cos\varphi \ge 0{,}9$.
 
 \section{Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy}
-Tọa độ tâm phụ tải của toàn nhà máy được xác định theo công thức:
+
+\subsection{Xác định tâm phụ tải của các phân xưởng và toàn nhà máy}
+Chọn hệ trục tọa độ Đề-các vuông góc $Oxy$ trên mặt bằng tổng thể nhà máy (Hình \ref{fig:so_do_nha_may}, tỷ lệ $1/4000$), với gốc $O(0;\,0)$ đặt tại góc dưới bên trái khung viền mặt bằng, trục $Ox$ nằm ngang hướng sang phải và trục $Oy$ thẳng đứng hướng lên trên (khung bao ngoài $146{,}94\text{ mm} \times 91{,}61\text{ mm}$, tương ứng kích thước thực tế $587{,}76\text{ m} \times 366{,}44\text{ m}$).
+
+Coi phụ tải của từng phân xưởng phân bố đều trên diện tích mặt bằng nên tâm phụ tải $(x_i;\, y_i)$ của mỗi phân xưởng lấy trùng với trọng tâm hình học của đa giác mặt bằng phân xưởng đó (với PX lắp ráp số 1 hình chữ L và Phòng thiết kế hình chữ U, trọng tâm được xác định theo tổng mô-men diện tích các hình chữ nhật thành phần). Tọa độ tâm phụ tải điện của toàn nhà máy $M(X_0;\, Y_0)$ được xác định theo công thức:
 \begin{equation}
-   X_0 = \frac{\sum_{i=1}^{n} S_i \cdot x_i}{\sum_{i=1}^{n} S_i}, \qquad
-   Y_0 = \frac{\sum_{i=1}^{n} S_i \cdot y_i}{\sum_{i=1}^{n} S_i}
+   X_0 = \frac{\sum_{i=1}^{9} S_{\text{tt}i} \cdot x_i}{\sum_{i=1}^{9} S_{\text{tt}i}}, \qquad
+   Y_0 = \frac{\sum_{i=1}^{9} S_{\text{tt}i} \cdot y_i}{\sum_{i=1}^{9} S_{\text{tt}i}}
 \end{equation}
+
+Thay số liệu tổng hợp từ Bảng \ref{tab:bieudo_phutai} (với $\sum_{i=1}^{9} S_{\text{tt}i} = 5862{,}77\text{ kVA}$), thu được tọa độ tâm phụ tải toàn nhà máy:
+\[
+   X_0 = \frac{1\,167\,327{,}73}{5862{,}77} = 199{,}11\text{ m}, \qquad
+   Y_0 = \frac{1\,343\,896{,}22}{5862{,}77} = 229{,}23\text{ m}
+\]
+Quy đổi sang bản vẽ tỷ lệ $1/4000$ ($1\text{ mm}$ ứng với $4\text{ m}$ thực tế), tâm phụ tải toàn nhà máy nằm tại $M(49{,}78\text{ mm};\, 57{,}31\text{ mm})$. Đây là vị trí tối ưu về mô-men phụ tải để xem xét đặt trạm biến áp trung gian hoặc trạm phân phối trung tâm ở Chương 2.
+
+\subsection{Biểu đồ phụ tải toàn nhà máy}
+Theo tài liệu \cite{Quang}, biểu đồ phụ tải của mỗi phân xưởng thứ $i$ là một hình tròn có tâm đặt tại tâm phụ tải $(x_i;\, y_i)$ và diện tích tỷ lệ với công suất biểu kiến tính toán $S_{\text{tt}i}$ theo tỷ lệ xích $m$:
+\begin{equation}
+   R_i = \sqrt{\frac{S_{\text{tt}i}}{\pi \cdot m}}
+\end{equation}
+Chọn tỷ lệ xích công suất $m = 10\text{ kVA/mm}^2$ để các vòng tròn phụ tải hiển thị rõ nét trên mặt bằng tỷ lệ $1/4000$ mà không chồng lấn lên nhau.
+
+Mỗi hình tròn được chia thành hai hình quạt: phần hình quạt để trắng biểu diễn phụ tải chiếu sáng (vẽ thuận chiều kim đồng hồ kể từ tia thẳng đứng hướng $12\text{h}$) và phần hình quạt gạch chéo biểu diễn phụ tải động lực. Góc ở tâm của phần phụ tải chiếu sáng được xác định theo tỷ lệ công suất tác dụng:
+\begin{equation}
+   \alpha_{\text{cs}i} = \frac{360^\circ \cdot P_{\text{cs}i}}{P_{\text{tt}i}}
+\end{equation}
+
+Kết quả tính toán tọa độ tâm phụ tải, bán kính $R_i$ và góc chiếu sáng $\alpha_{\text{cs}i}$ của 9 phân xưởng được tổng hợp trong Bảng \ref{tab:bieudo_phutai}, và biểu đồ phụ tải toàn nhà máy được thể hiện trên Hình \ref{fig:bieu_do_phu_tai}.
+
+\begin{table}[h]
+   \centering
+   \caption{Diện tích, tọa độ tâm phụ tải và thông số biểu đồ phụ tải các phân xưởng}
+   \label{tab:bieudo_phutai}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,0.6cm] Q[l,m,3.3cm] *{8}{X[c,m]}},
+      colsep = 2.5pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c},
+      row{11} = {font=\small\bfseries, bg=gray!10}
+   }
+      TT & Tên phân xưởng & {$S_i$\\($\text{m}^2$)} & {$P_{\text{cs}}$\\(kW)} & {$P_{\text{tt}}$\\(kW)} & {$S_{\text{tt}}$\\(kVA)} & {$x_i$\\(m)} & {$y_i$\\(m)} & {$R_i$\\(mm)} & {$\alpha_{\text{cs}}$\\(độ)} \\
+      1 & PX tiện cơ khí & 2718 & 40,77 & 845,77 & 1366,31 & 73,07 & 273,90 & 6,59 & 17,35 \\
+      2 & PX dập & 2718 & 40,77 & 1030,77 & 1549,79 & 73,07 & 216,66 & 7,02 & 14,24 \\
+      3 & PX lắp ráp số 1 & 3118 & 46,77 & 396,77 & 612,45 & 246,65 & 282,24 & 4,42 & 42,44 \\
+      4 & PX lắp ráp số 2 & 2900 & 43,50 & 498,50 & 785,09 & 339,34 & 268,99 & 5,00 & 31,41 \\
+      5 & PX sửa chữa cơ khí & 1477 & 22,16 & 116,60 & 153,92 & 113,79 & 98,55 & 2,21 & 68,42 \\
+      6 & Phòng TN trung tâm & 1477 & 29,54 & 404,54 & 522,54 & 274,66 & 177,97 & 4,08 & 26,29 \\
+      7 & Phòng kiểm định TN & 1481 & 29,62 & 329,62 & 422,68 & 480,99 & 155,79 & 3,67 & 32,35 \\
+      8 & Trạm bơm & 1860 & 22,32 & 209,82 & 239,87 & 482,60 & 248,41 & 2,76 & 38,30 \\
+      9 & Phòng thiết kế & 2561 & 38,42 & 188,42 & 210,12 & 269,72 & 77,32 & 2,59 & 73,41 \\
+      \SetCell[c=2]{c} Tổng / Tâm phụ tải $M$ & & 20\,310 & 313,87 & 4020,81 & 5862,77 & 199,11 & 229,23 & - & - \\
+   \end{tblr}
+\end{table}
+
+\begin{figure}[htbp]
+   \centering
+   \begin{tikzpicture}[x=1mm, y=1mm]
+      \newcommand{\loadcircle}[4]{%
+         \filldraw[pattern=north east lines, pattern color=black!80, draw=black, line width=0.55pt]
+            (#1,#2) -- ($(#1,#2) + (90:#3mm)$)
+            arc[start angle=90, end angle={450-#4}, radius=#3mm] -- cycle;
+         \filldraw[fill=white, draw=black, line width=0.55pt]
+            (#1,#2) -- ($(#1,#2) + ({90-#4}:#3mm)$)
+            arc[start angle={90-#4}, end angle=90, radius=#3mm] -- cycle;
+         \fill[black] (#1,#2) circle[radius=0.35mm];
+      }
+
+      % Khung mặt bằng nhà máy (tỷ lệ 1/4000)
+      \draw[line width=0.7pt] (0,0) rectangle (146.939,91.609);
+
+      % Hệ trục tọa độ Oxy (đơn vị mét thực tế)
+      \draw[-{Stealth[length=2.2mm]}, line width=0.6pt] (0,0) -- (152.5,0) node[below, font=\footnotesize] {$x\text{ (m)}$};
+      \draw[-{Stealth[length=2.2mm]}, line width=0.6pt] (0,0) -- (0,96.5) node[left, font=\footnotesize] {$y\text{ (m)}$};
+      \node[below left, font=\footnotesize] at (0,0) {$O$};
+      \foreach \x/\lbl in {25/100, 50/200, 75/300, 100/400, 125/500} {
+         \draw (\x,0) -- (\x,-1.2) node[below, font=\scriptsize] {\lbl};
+      }
+      \foreach \y/\lbl in {25/100, 50/200, 75/300} {
+         \draw (0,\y) -- (-1.2,\y) node[left, font=\scriptsize] {\lbl};
+      }
+
+      % Mũi tên nguồn từ hệ thống điện
+      \node[above, font=\scriptsize] at (100.20, 80.5) {Từ Hệ thống điện đến};
+      \draw[-{Stealth[length=2.5mm, width=1.8mm]}, line width=0.9pt] (100.20, 80.09) -- (100.20, 67.56);
+
+      % Đường bao 9 phân xưởng
+      \draw[cyan!75!blue, line width=0.65pt] (8.382,64.177) rectangle (28.152,72.771);
+      \draw[cyan!75!blue, line width=0.65pt] (8.382,49.869) rectangle (28.152,58.462);
+      \draw[cyan!75!blue, line width=0.65pt] (53.890,60.579) -- (60.240,60.579) -- (60.240,69.046) -- (72.940,69.046) -- (72.940,76.454) -- (53.890,76.454) -- cycle;
+      \draw[cyan!75!blue, line width=0.65pt] (79.798,58.251) rectangle (89.874,76.242);
+      \draw[cyan!75!blue, line width=0.65pt] (21.082,21.505) rectangle (35.814,27.771);
+      \draw[cyan!75!blue, line width=0.65pt] (61.299,41.360) rectangle (76.031,47.625);
+      \draw[cyan!75!blue, line width=0.65pt] (112.861,35.814) rectangle (127.635,42.079);
+      \draw[cyan!75!blue, line width=0.65pt] (114.977,56.981) rectangle (126.323,67.225);
+      \draw[cyan!75!blue, line width=0.65pt] (54.949,25.442) -- (54.949,15.663) -- (79.798,15.663) -- (79.798,25.231) -- (75.142,25.231) -- (75.142,20.320) -- (59.140,20.320) -- (59.140,25.442) -- cycle;
+
+      % 9 vòng tròn biểu đồ phụ tải
+      \loadcircle{18.267}{68.474}{6.59}{17.35}
+      \loadcircle{18.267}{54.165}{7.02}{14.24}
+      \loadcircle{61.664}{70.560}{4.42}{42.44}
+      \loadcircle{84.836}{67.247}{5.00}{31.41}
+      \loadcircle{28.448}{24.638}{2.21}{68.42}
+      \loadcircle{68.665}{44.492}{4.08}{26.29}
+      \loadcircle{120.248}{38.947}{3.67}{32.35}
+      \loadcircle{120.650}{62.103}{2.76}{38.30}
+      \loadcircle{67.431}{19.331}{2.59}{73.41}
+
+      % Nhãn công suất từng phân xưởng
+      \node[above, font=\scriptsize] at (18.27, 75.5) {\textbf{(1)} $1366{,}31$};
+      \node[below, font=\scriptsize] at (18.27, 46.7) {\textbf{(2)} $1549{,}79$};
+      \node[above, font=\scriptsize] at (63.40, 76.9) {\textbf{(3)} $612{,}45$};
+      \node[below, font=\scriptsize] at (84.84, 57.8) {\textbf{(4)} $785{,}09$};
+      \node[above, font=\scriptsize] at (28.45, 28.2) {\textbf{(5)} $153{,}92$};
+      \node[below, font=\scriptsize] at (68.66, 40.0) {\textbf{(6)} $522{,}54$};
+      \node[right, font=\scriptsize] at (128.10, 38.95) {\textbf{(7)} $422{,}68$};
+      \node[right, font=\scriptsize] at (126.80, 62.10) {\textbf{(8)} $239{,}87$};
+      \node[below, font=\scriptsize] at (67.43, 15.2) {\textbf{(9)} $210{,}12$};
+
+      % Tâm phụ tải toàn nhà máy M(X0, Y0)
+      \draw[red!80!black, line width=0.6pt] (47.58,57.31) -- (51.98,57.31) (49.78,55.11) -- (49.78,59.51);
+      \filldraw[fill=white, draw=red!80!black, line width=0.65pt] (49.78,57.31) circle[radius=1.1mm];
+      \fill[red!80!black] (49.78,57.31) circle[radius=0.45mm];
+      \node[below, font=\scriptsize\bfseries, text=red!80!black] at (49.78,54.8) {$M(199{,}11;\,229{,}23)$};
+
+      % Khung chú thích (Legend)
+      \draw[line width=0.5pt, fill=white] (93.5,3.0) rectangle (144.5,24.5);
+      \filldraw[pattern=north east lines, pattern color=black!80, draw=black, line width=0.45pt] (96.0,19.2) rectangle (101.0,22.2);
+      \node[right, font=\scriptsize] at (102.0,20.7) {Phụ tải động lực};
+      \filldraw[fill=white, draw=black, line width=0.45pt] (96.0,14.2) rectangle (101.0,17.2);
+      \node[right, font=\scriptsize] at (102.0,15.7) {Phụ tải chiếu sáng};
+      \filldraw[fill=white, draw=red!80!black, line width=0.6pt] (98.5,10.7) circle[radius=1.0mm];
+      \fill[red!80!black] (98.5,10.7) circle[radius=0.4mm];
+      \node[right, font=\scriptsize] at (102.0,10.7) {Tâm phụ tải nhà máy};
+      \node[right, font=\scriptsize] at (95.5,5.6) {Tỷ lệ: $1/4000$; $m = 10\text{ kVA/mm}^2$ (kVA)};
+   \end{tikzpicture}
+   \caption{Biểu đồ phụ tải điện toàn nhà máy}
+   \label{fig:bieu_do_phu_tai}
+\end{figure}
 
 % =========================================================
 % CHƯƠNG 2

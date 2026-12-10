@@ -20,22 +20,24 @@
 \contentsline {subsection}{\numberline {1.5.2}Tính toán phụ tải cho từng phân xưởng}{20}{subsection.1.5.2}%
 \contentsline {subsection}{\numberline {1.5.3}Tổng hợp phụ tải tính toán toàn nhà máy}{21}{subsection.1.5.3}%
 \contentsline {section}{\numberline {1.6}Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy}{22}{section.1.6}%
-\contentsline {chapter}{\numberline {2}THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ MÁY}{23}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Chọn vị trí, số lượng và dung lượng trạm biến áp phân xưởng}{23}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Đề xuất và lựa chọn phương án cung cấp điện}{23}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Các phương án cấp điện từ nguồn 35 kV}{23}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {2.2.2}So sánh kinh tế -- kỹ thuật và chọn phương án tối ưu}{23}{subsection.2.2.2}%
-\contentsline {section}{\numberline {2.3}Tính toán dây dẫn, ngắn mạch và lựa chọn thiết bị điện cao áp}{23}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Chọn dây dẫn đường dây trên không 35 kV}{23}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}Chọn cáp cao áp trong nhà máy}{24}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động}{24}{subsection.2.3.3}%
-\contentsline {section}{\numberline {2.4}Tính toán bù công suất phản kháng}{24}{section.2.4}%
-\contentsline {chapter}{\numberline {3}THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ}{25}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Lựa chọn sơ đồ nối dây mạng điện hạ áp}{25}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ}{25}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Chọn aptomat (MCCB/MCB) cho các lộ}{25}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Chọn cáp từ TBAPX đến TPP, TĐL và tới từng thiết bị}{25}{subsection.3.2.2}%
-\contentsline {section}{\numberline {3.3}Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị}{25}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Tính toán nối đất an toàn và chiếu sáng (nếu có)}{25}{section.3.4}%
-\contentsline {chapter}{KẾT LUẬN}{26}{chapter*.10}%
-\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{27}{chapter*.11}%
+\contentsline {subsection}{\numberline {1.6.1}Xác định tâm phụ tải của các phân xưởng và toàn nhà máy}{22}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Biểu đồ phụ tải toàn nhà máy}{23}{subsection.1.6.2}%
+\contentsline {chapter}{\numberline {2}THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ MÁY}{25}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Chọn vị trí, số lượng và dung lượng trạm biến áp phân xưởng}{25}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Đề xuất và lựa chọn phương án cung cấp điện}{25}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Các phương án cấp điện từ nguồn 35 kV}{25}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}So sánh kinh tế -- kỹ thuật và chọn phương án tối ưu}{25}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Tính toán dây dẫn, ngắn mạch và lựa chọn thiết bị điện cao áp}{25}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Chọn dây dẫn đường dây trên không 35 kV}{25}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Chọn cáp cao áp trong nhà máy}{26}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động}{26}{subsection.2.3.3}%
+\contentsline {section}{\numberline {2.4}Tính toán bù công suất phản kháng}{26}{section.2.4}%
+\contentsline {chapter}{\numberline {3}THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ}{27}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Lựa chọn sơ đồ nối dây mạng điện hạ áp}{27}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ}{27}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Chọn aptomat (MCCB/MCB) cho các lộ}{27}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Chọn cáp từ TBAPX đến TPP, TĐL và tới từng thiết bị}{27}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị}{27}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Tính toán nối đất an toàn và chiếu sáng (nếu có)}{27}{section.3.4}%
+\contentsline {chapter}{KẾT LUẬN}{28}{chapter*.12}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{29}{chapter*.13}%
