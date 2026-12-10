@@ -51,6 +51,7 @@
 \fancyhead[L]{\small\textit{Bài tập lớn: Cung cấp điện}}
 \fancyhead[R]{\small\textit{Đề 6 (175762-027)}}
 \fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
 \renewcommand{\headrulewidth}{0.4pt}
 
 % --- TẠO LINK MỤC LỤC ---
@@ -1034,12 +1035,7 @@ Kết quả tính toán tọa độ tâm phụ tải, bán kính $R_i$ và góc 
 % =========================================================
 \chapter{THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ MÁY}
 
-\section{Chọn cấp điện áp nguồn}
-Theo công thức Still chọn điện áp mạng cao áp ($U_{\text{kt}}$) cho nhà máy có công suất tính toán $S_{\text{nm}} = 4947,46\text{ kVA}$ và khoảng cách từ nguồn $L = 11\text{ km}$:
-\begin{equation}
-    U_{\text{kt}} = 24 \cdot \sqrt{S_{\text{nm}} \cdot L} = 24 \cdot \sqrt{4947,46 \cdot 11} \approx 24 \cdot 233,1 = 5594\text{ V} \approx 35\text{ kV}
-\end{equation}
-Kết quả $U_{\text{kt}} \approx 35\text{ kV}$ phù hợp với điện áp nguồn cấp điện đã cho trong đề bài ($U_{\text{đm}} = 35\text{ kV}$). Do đó chọn điện áp mạng cao áp nhà máy là $35\text{ kV}$.
+Theo đề bài, điện áp nguồn cấp điện cho nhà máy là $U_{\text{đm}} = 35\text{ kV}$. Do đó chọn điện áp mạng cao áp của nhà máy là $35\text{ kV}$.
 
 \section{Chọn vị trí, số lượng và dung lượng trạm biến áp phân xưởng}
 Dựa trên tính chất hộ tiêu thụ (loại I và loại III ở Bảng \ref{tab:phutai_nm}) và phân bố công suất trên mặt bằng (tỷ lệ $1/4000$), đề xuất ghép nhóm các phân xưởng để đặt các trạm biến áp phân xưởng (TBAPX). Phân xưởng thuộc hộ I (PX 1--4, 6, 7) yêu cầu cấp điện tin cậy (2 nguồn hoặc có dự phòng), hộ III (PX 5, 8, 9) cho phép gián đoạn.
@@ -1068,18 +1064,18 @@ Khoảng cách từ trọng tâm các nhóm phân xưởng đến vị trí đ�
        row{1} = {font=\small\bfseries, bg=gray!15, c},
        row{5,9,11} = {font=\small\bfseries, bg=gray!10}
     }
-       TT & Tên phân xưởng & {$S_{\text{tt}}$\\\\(kVA)} & Khoảng cách đến TBAPX-1 (m) & Khoảng cách đến TBAPX-2 (m) & Khoảng cách đến TBAPX-3 (m) & TBAPX gán \\\\
-       1 & PX tiện cơ khí & 1366,31 & 85 & 320 & 480 & TBAPX-1 \\\\
-       2 & PX dập & 1549,79 & 110 & 290 & 450 & TBAPX-1 \\\\
-       3 & PX lắp ráp số 1 & 612,45 & 180 & 250 & 400 & TBAPX-1 \\\\
-       \SetCell[c=2]{c} \textbf{Tổng TBAPX-1} & & \textbf{3528,55} & - & - & - & - \\\\
-       4 & PX lắp ráp số 2 & 785,09 & 380 & 95 & 220 & TBAPX-2 \\\\
-       5 & PX sửa chữa cơ khí & 153,92 & 350 & 60 & 200 & TBAPX-2 \\\\
-       6 & Phòng TN trung tâm & 522,54 & 280 & 75 & 260 & TBAPX-2 \\\\
-       7 & Phòng kiểm định TN & 422,68 & 340 & 110 & 180 & TBAPX-2 \\\\
-       \SetCell[c=2]{c} \textbf{Tổng TBAPX-2} & & \textbf{1884,23} & - & - & - & - \\\\
-       8 & Trạm bơm & 239,87 & 420 & 280 & 90 & TBAPX-3 \\\\
-       9 & Phòng thiết kế & 210,12 & 400 & 250 & 110 & TBAPX-3 \\\\
+       TT & Tên phân xưởng & {$S_{\text{tt}}$\\(kVA)} & Khoảng cách đến TBAPX-1 (m) & Khoảng cách đến TBAPX-2 (m) & Khoảng cách đến TBAPX-3 (m) & TBAPX gán \\
+       1 & PX tiện cơ khí & 1366,31 & 85 & 320 & 480 & TBAPX-1 \\
+       2 & PX dập & 1549,79 & 110 & 290 & 450 & TBAPX-1 \\
+       3 & PX lắp ráp số 1 & 612,45 & 180 & 250 & 400 & TBAPX-1 \\
+       \SetCell[c=2]{c} \textbf{Tổng TBAPX-1} & & \textbf{3528,55} & - & - & - & - \\
+       4 & PX lắp ráp số 2 & 785,09 & 380 & 95 & 220 & TBAPX-2 \\
+       5 & PX sửa chữa cơ khí & 153,92 & 350 & 60 & 200 & TBAPX-2 \\
+       6 & Phòng TN trung tâm & 522,54 & 280 & 75 & 260 & TBAPX-2 \\
+       7 & Phòng kiểm định TN & 422,68 & 340 & 110 & 180 & TBAPX-2 \\
+       \SetCell[c=2]{c} \textbf{Tổng TBAPX-2} & & \textbf{1884,23} & - & - & - & - \\
+       8 & Trạm bơm & 239,87 & 420 & 280 & 90 & TBAPX-3 \\
+       9 & Phòng thiết kế & 210,12 & 400 & 250 & 110 & TBAPX-3 \\
        \SetCell[c=2]{c} \textbf{Tổng TBAPX-3} & & \textbf{450,00} & - & - & - & - \\
     \end{tblr}
 \end{table}
