@@ -15,13 +15,13 @@ So sánh [main.tex](main.tex) với `Bài mẫu.pdf` (mục lục, danh sách b�
 - [x] Bán kính biểu đồ phụ tải R_i, góc chiếu sáng α_cs (bài mẫu: Bảng 4 "Kết quả xác định R_i") + vẽ biểu đồ phụ tải trên mặt bằng
 - [x] Phụ tải tính toán PXSCCK: kiểm tra lại số liệu tổng hợp (bảng 35 bài mẫu: bảng tổng hợp thiết bị PXSCCK)
 
-## Chương 2 – Mạng cao áp (gần như trống)
-- [x] Chọn cấp điện áp nguồn (U_kt theo công thức Still, chọn 35 kV)
-- [x] 2.1 Chọn số lượng, vị trí, dung lượng TBAPX: bảng khoảng cách tới các trạm (Bảng 5), bảng chọn MBA từng phương án (Bảng 6–7), kiểm tra quá tải sự cố cho hộ loại I
-- [ ] 2.2 Các phương án (bài mẫu 4 phương án: TBA trung gian / trạm phân phối trung tâm): sơ đồ từng phương án, hình vẽ
-- [ ] Chọn tiết diện dây trung áp, hạ áp cho từng phương án (Bảng 8–11)
-- [ ] Chọn máy cắt cao áp cho từng phương án (Bảng 12)
-- [ ] 2.2.2 So sánh kinh tế – kỹ thuật: tổn thất điện năng trên dây (Bảng 13–16) và trong các TBA (Bảng 17–20), vốn đầu tư (Bảng 21), tổng kết chi phí Z (Bảng 22) → chọn phương án
+## Chương 2 – Mạng cao áp
+- [x] Chọn cấp điện áp nguồn (U_kt theo công thức Still, kiểm nghiệm 35 kV)
+- [x] 2.1 Chọn số lượng, vị trí, dung lượng TBAPX: 6 TBAPX (B1–B6), bảng khoảng cách đi cáp, bảng chọn MBA thực Đông Anh (PL6 / Bảng 1-20, 1-21), kiểm tra quá tải sự cố $k_{qt} \le 1,4$ cho hộ loại I
+- [x] 2.2 Các phương án (2 phương án: PA1 dùng TBATG 35/10,5 kV vs PA2 dùng TPPTT 35 kV dẫn sâu): sơ đồ mặt bằng đi dây TikZ
+- [x] Chọn tiết diện dây trung áp, hạ áp cho 2 phương án
+- [x] Chọn máy cắt cao áp sơ bộ cho 2 phương án (ABB 3AF 154-4 & Schneider 36GI-E16)
+- [x] 2.2.3 So sánh kinh tế – kỹ thuật: tổn thất điện năng trên dây và trong các TBA, vốn đầu tư V, tổng kết chi phí quy đổi Z → chọn Phương án 2 (TPPTT 35 kV dẫn sâu)
 - [ ] Chi tiết phương án chọn: chọn dây từ nguồn về TBATG/TPPTT, sơ đồ trạm trung tâm và các TBAPX
 - [ ] Chọn máy cắt, BI (Bảng 26), BU (Bảng 27), chống sét van (Bảng 28), cầu chì (Bảng 29), cầu dao (Bảng 30), aptomat (Bảng 31), thanh góp, sứ
 - [ ] Thông số đường dây và cáp (Bảng 24–25)

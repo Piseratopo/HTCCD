@@ -1,7 +1,6 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.7)  10 DEC 2026 17:40
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.7)  16 DEC 2026 11:45
 entering extended mode
- \write18 enabled.
- file:line:error style messages enabled.
+ restricted \write18 enabled.
  %&-line parsing enabled.
 **./main.tex
 (main.tex
@@ -1209,18 +1208,29 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 
 [23] [24]
 Chương 2.
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
 [25
 
-] [26] [27] [28]
+] [26] [27]
+File: figures/so_do_nha_may.pdf Graphic file (type pdf)
+<use figures/so_do_nha_may.pdf>
+ [28] [29] [30] [31] [32]
+Overfull \vbox (208.58424pt too high) has occurred while \output is active []
+
+
+[33]
+Overfull \hbox (8.18848pt too wide) in paragraph at lines 1463--1464
+\TU/TimesNewRoman(0)/m/n/12 giảm được $\OT1/cmr/m/n/12 155628[]50[]$ \TU/TimesN
+ewRoman(0)/m/n/12 (giảm $\OT1/cmr/m/n/12 32[]7[]$\TU/TimesNewRoman(0)/m/n/12 ) 
+tổn thất điện năng, tiết kiệm $\OT1/cmr/m/n/12 237[]34[]$
+ []
+
+[34] [35]
 Chương 3.
-[29
+[36
 
-] [30
+] [37
 
-] [31
+] [38
 
 ] (main.aux)
  ***********
@@ -1228,15 +1238,15 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: DBDCE65A1E7C5D1F938BF68ECE4BD083;15905.
+(rerunfilecheck)             Checksum: 732FCC945AA4D0628FEDE958148ECC42;16258.
  ) 
 Here is how much of TeX's memory you used:
- 35191 strings out of 402629
- 740849 string characters out of 5439128
- 1341252 words of memory out of 5000000
- 63834 multiletter control sequences out of 15000+600000
- 637806 words of font info for 115 fonts, out of 8000000 for 9000
+ 35588 strings out of 402629
+ 749811 string characters out of 5439128
+ 1346359 words of memory out of 5000000
+ 64226 multiletter control sequences out of 15000+600000
+ 637846 words of font info for 120 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 84i,13n,112p,880b,7100s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,13n,112p,908b,7100s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (37 pages, 616700 bytes).
+Output written on main.pdf (44 pages).
