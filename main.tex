@@ -1035,9 +1035,9 @@ Kết quả tính toán tọa độ tâm phụ tải, bán kính $R_i$ và góc 
 % =========================================================
 \chapter{THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ MÁY}
 
-Theo nhiệm vụ thiết kế được giao, nguồn cấp điện cho nhà máy là đường dây trên không dây nhôm lõi thép (AC) dài $L = 11\text{ km}$ xuất tuyến từ trạm biến áp khu vực với cấp điện áp định mức $U_{\text{đm}} = 35\text{ kV}$, dung lượng ngắn mạch $S_N = 250\text{ MVA}$. Kiểm nghiệm lại cấp điện áp nguồn theo công thức kinh nghiệm Still với phụ tải tác dụng toàn nhà máy $P_{\text{nm}} = 3417{,}82\text{ kW}$:
+Theo nhiệm vụ thiết kế được giao, nguồn cấp điện cho nhà máy là đường dây trên không dây nhôm lõi thép (AC) dài $L = 11\text{ km}$ xuất tuyến từ trạm biến áp khu vực với cấp điện áp định mức $U_{\text{đm}} = 35\text{ kV}$, dung lượng ngắn mạch $S_N = 250\text{ MVA}$. Kiểm nghiệm lại cấp điện áp nguồn theo công thức kinh nghiệm Still với phụ tải tác dụng toàn nhà máy $P_{\text{nm}} = 3417{,}69\text{ kW}$:
 \begin{equation}
-   U_{\text{kt}} = 4{,}34\sqrt{L + 0{,}016 \cdot P_{\text{nm}}} = 4{,}34\sqrt{11 + 0{,}016 \cdot 3417{,}82} = 35{,}17\text{ kV}
+   U_{\text{kt}} = 4{,}34\sqrt{L + 0{,}016 \cdot P_{\text{nm}}} = 4{,}34\sqrt{11 + 0{,}016 \cdot 3417{,}69} = 35{,}17\text{ kV}
 \end{equation}
 Giá trị tính toán $U_{\text{kt}} = 35{,}17\text{ kV}$ gần như trùng khớp với cấp điện áp tiêu chuẩn $U_{\text{đm}} = 35\text{ kV}$, khẳng định cấp điện áp nguồn đề bài giao là hợp lí về mặt kinh tế và kĩ thuật.
 
@@ -1048,20 +1048,20 @@ Việc lựa chọn số lượng và vị trí các trạm biến áp phân xư
 \begin{itemize}
    \item Đặt gần tâm phụ tải của các phân xưởng có công suất lớn để rút ngắn chiều dài cáp hạ áp $0{,}4\text{ kV}$ (tránh kéo dòng tải hàng nghìn ampe đi xa gây tổn thất điện năng và sụt áp $\Delta U > 5\%$).
    \item Thuận tiện cho vận chuyển, lắp đặt, bảo dưỡng máy biến áp, thông gió, phòng chống cháy nổ và không cản trở giao thông nội bộ.
-   \item Bảo đảm yêu cầu độ tin cậy cung cấp điện theo phân loại hộ tiêu thụ (Bảng \ref{tab:phutai_nm}): 6 phân xưởng hộ loại I (PX1--PX4, PX6, PX7) cần cấp điện từ trạm 2 máy biến áp làm việc song song; 3 phân xưởng hộ loại III công suất nhỏ (PX5: $153{,}95\text{ kVA}$, PX8: $239{,}87\text{ kVA}$, PX9: $210{,}10\text{ kVA}$) không đặt trạm biến áp riêng gây lãng phí vốn đầu tư cao áp mà ghép vào TBAPX gần nhất bằng cáp ngầm hạ áp $0{,}4\text{ kV}$.
+   \item Bảo đảm yêu cầu độ tin cậy cung cấp điện theo phân loại hộ tiêu thụ (Bảng \ref{tab:phutai_nm}): 6 phân xưởng hộ loại I (PX1--PX4, PX6, PX7) cần cấp điện từ trạm 2 máy biến áp làm việc song song; 3 phân xưởng hộ loại III công suất nhỏ (PX5: $153{,}92\text{ kVA}$, PX8: $239{,}87\text{ kVA}$, PX9: $210{,}12\text{ kVA}$) không đặt trạm biến áp riêng gây lãng phí vốn đầu tư cao áp mà ghép vào TBAPX gần nhất bằng cáp ngầm hạ áp $0{,}4\text{ kV}$.
 \end{itemize}
 
 Căn cứ vào phân bố hình học trên mặt bằng (Hình \ref{fig:so_do_nha_may}) và số liệu phụ tải ở Bảng \ref{tab:tonghop_nhamay}, toàn nhà máy được bố trí \textbf{6 TBAPX} kí hiệu từ \textbf{B1} đến \textbf{B6} đặt ngay sát tường ngoài của 6 phân xưởng hộ loại I như sau:
 \begin{itemize}
    \item \textbf{Trạm B1} (đặt sát tường Đông PX1 tại $(116{,}0;\,274{,}0)\text{ m}$): Cấp điện cho PX1 (PX tiện cơ khí, loại I).
    \item \textbf{Trạm B2} (đặt sát góc Đông Nam PX2 tại $(114{,}0;\,198{,}0)\text{ m}$): Cấp điện cho PX2 (PX dập, loại I) và kéo cáp ngầm hạ áp $0{,}4\text{ kV}$ đi thẳng xuống phía Nam cấp cho \textbf{PX5} (PX sửa chữa cơ khí, loại III, chiều dài tuyến $L = 95\text{ m}$). Cách ghép này rút ngắn hơn một nửa chiều dài cáp hạ áp so với kéo từ PX6 ($245\text{ m}$) và tận dụng sẵn dự trữ dung lượng của 2 MBA trạm B2 mà không phải nâng cấp công suất MBA.
-   \item \textbf{Trạm B3} (đặt sát tường Bắc PX3 tại $(247{,}0;\,309{,}0)\text{ m}$): Cấp điện cho PX3 (PX lắp ráp số 1, loại I).
-   \item \textbf{Trạm B4} (đặt sát tường Bắc PX4 tại $(339{,}0;\,308{,}0)\text{ m}$): Cấp điện cho PX4 (PX lắp ráp số 2, loại I).
+   \item \textbf{Trạm B3} (đặt tại góc lõm Đông Nam PX3 tại $(266{,}0;\,270{,}6)\text{ m}$): Cấp điện cho PX3 (PX lắp ráp số 1, loại I).
+   \item \textbf{Trạm B4} (đặt sát tường Nam PX4 tại $(339{,}0;\,227{,}4)\text{ m}$): Cấp điện cho PX4 (PX lắp ráp số 2, loại I).
    \item \textbf{Trạm B5} (đặt sát tường Đông PX6 tại $(308{,}0;\,178{,}0)\text{ m}$): Cấp điện cho PX6 (Phòng thí nghiệm trung tâm, loại I) và kéo cáp ngầm hạ áp $0{,}4\text{ kV}$ thẳng xuống phía Nam cấp cho \textbf{PX9} (Phòng thiết kế, loại III, $L = 85\text{ m}$).
    \item \textbf{Trạm B6} (đặt sát tường Bắc PX7 tại $(481{,}0;\,172{,}0)\text{ m}$): Cấp điện cho PX7 (Phòng kiểm định thử nghiệm, loại I) và kéo cáp ngầm hạ áp $0{,}4\text{ kV}$ thẳng lên phía Bắc cấp cho \textbf{PX8} (Trạm bơm, loại III, $L = 65\text{ m}$).
 \end{itemize}
 
-\textbf{Vị trí đặt Trạm trung tâm (TBATG hoặc TPPTT):} Theo sơ đồ mặt bằng đề bài giao (Hình \ref{fig:so_do_nha_may}), vị trí đường dây trên không $35\text{ kV}$ từ hệ thống điện đi vào nhà máy đã được ấn định ở khu đất trống phía Đông PX4 (giữa PX4 và PX8). Để đón trực tiếp đường dây trên không từ hệ thống về mà không phải kéo dây trần cao áp băng qua nóc các phân xưởng, trạm trung tâm được đặt ngay sát dưới đầu mũi tên nguồn đến với tâm trạm tại tọa độ \textbf{$(401{,}0;\,260{,}0)\text{ m}$}. Toàn bộ 6 tuyến cáp ngầm trung áp từ trạm trung tâm tới 6 TBAPX và 3 tuyến cáp hạ áp liên xưởng đều đi dọc theo các hành lang giao thông giữa các phân xưởng (không cắt qua công trình), chiều dài thực tế $L_{\text{cáp}}$ được tính từ chiều dài đi vuông góc theo hành lang cộng thêm $7 \div 11\text{ m}$ dự phòng uốn cáp và đấu nối tủ (Bảng \ref{tab:khoangcach_tbapx}).
+\textbf{Vị trí đặt Trạm trung tâm (TBATG hoặc TPPTT):} Theo sơ đồ mặt bằng đề bài giao (Hình \ref{fig:so_do_nha_may}), vị trí đường dây trên không $35\text{ kV}$ từ hệ thống điện đi vào nhà máy đã được ấn định ở khu đất trống phía Đông PX4 (giữa PX4 và PX8). Để đón trực tiếp đường dây trên không từ hệ thống về mà không phải kéo dây trần cao áp băng qua nóc các phân xưởng, trạm trung tâm được đặt ngay sát dưới đầu mũi tên nguồn đến với tâm trạm tại tọa độ \textbf{$(401{,}0;\,260{,}0)\text{ m}$}. Toàn bộ 6 tuyến cáp ngầm trung áp từ trạm trung tâm tới 6 TBAPX và 3 tuyến cáp hạ áp liên xưởng đều đi dọc theo các hành lang giao thông giữa các phân xưởng (không cắt qua công trình), chiều dài thực tế $L_{\text{cáp}}$ được tính từ chiều dài đi vuông góc theo hành lang cộng thêm $6 \div 11\text{ m}$ dự phòng uốn cáp và đấu nối tủ (Bảng \ref{tab:khoangcach_tbapx}).
 
 \begin{table}[ht]
    \centering
@@ -1077,13 +1077,13 @@ Căn cứ vào phân bố hình học trên mặt bằng (Hình \ref{fig:so_do_n
       row{8,12} = {font=\small\bfseries, bg=gray!10}
    }
       TT & Tuyến cáp & Điểm đầu -- Điểm cuối & Tọa độ đích (m) & Khoảng cách thẳng (m) & Chiều dài đi cáp $L$ (m) \\
-      1 & Trung tâm -- B1 & TT -- Tường Đông PX1 & $(116{,}0;\,274{,}0)$ & 285,34 & 385 \\
+      1 & Trung tâm -- B1 & TT -- Tường Đông PX1 & $(116{,}0;\,274{,}0)$ & 285,34 & 405 \\
       2 & Trung tâm -- B2 & TT -- Góc ĐN PX2 & $(114{,}0;\,198{,}0)$ & 293,62 & 365 \\
-      3 & Trung tâm -- B3 & TT -- Tường Bắc PX3 & $(247{,}0;\,309{,}0)$ & 161,61 & 235 \\
-      4 & Trung tâm -- B4 & TT -- Tường Bắc PX4 & $(339{,}0;\,308{,}0)$ & 78,41 & 120 \\
-      5 & Trung tâm -- B5 & TT -- Tường Đông PX6 & $(308{,}0;\,178{,}0)$ & 123,99 & 180 \\
-      6 & Trung tâm -- B6 & TT -- Tường Bắc PX7 & $(481{,}0;\,172{,}0)$ & 118,93 & 170 \\
-      \SetCell[c=4]{c} Tổng chiều dài 6 tuyến trung áp (1 mạch / lộ kép 2 mạch) & & & & - & 1455 / 2910 \\
+      3 & Trung tâm -- B3 & TT -- Góc lõm ĐN PX3 & $(266{,}0;\,270{,}6)$ & 135,42 & 240 \\
+      4 & Trung tâm -- B4 & TT -- Tường Nam PX4 & $(339{,}0;\,227{,}4)$ & 70,05 & 105 \\
+      5 & Trung tâm -- B5 & TT -- Tường Đông PX6 & $(308{,}0;\,178{,}0)$ & 123,99 & 195 \\
+      6 & Trung tâm -- B6 & TT -- Tường Bắc PX7 & $(481{,}0;\,172{,}0)$ & 118,93 & 175 \\
+      \SetCell[c=4]{c} Tổng chiều dài 6 tuyến trung áp (1 mạch / lộ kép 2 mạch) & & & & - & 1485 / 2970 \\
       7 & Hạ áp B2 -- PX5 & B2 -- Tường Bắc PX5 & $(114{,}0;\,111{,}1)$ & 86,90 & 95 \\
       8 & Hạ áp B5 -- PX9 & B5 -- Tường ĐB PX9 & $(308{,}0;\,100{,}9)$ & 77,10 & 85 \\
       9 & Hạ áp B6 -- PX8 & B6 -- Tường Nam PX8 & $(481{,}0;\,227{,}9)$ & 55,90 & 65 \\
@@ -1111,7 +1111,7 @@ Dung lượng định mức $S_{\text{đmB}}$ của mỗi MBA (chọn loại MBA
    \end{equation}
 \end{enumerate}
 
-Kết quả chọn dung lượng MBA và kiểm tra hệ số tải bình thường $K_{\text{tải}} = S_{\text{trạm}} / (2 S_{\text{đmB}})$ cùng hệ số quá tải sự cố $k_{\text{qt,sc}} = S_{\text{tt,I}} / S_{\text{đmB}} \le 1{,}40$ cho 6 TBAPX được lập ở Bảng \ref{tab:chon_mba_tbapx}. Đối với Trạm biến áp trung gian (TBATG $35/10{,}5\text{ kV}$ trong Phương án 1), phụ tải toàn nhà máy $S_{\text{nm}} = 4947{,}55\text{ kVA}$ (riêng hộ loại I có $S_{\text{I,nm}} = 4456{,}90\text{ kVA}$); kiểm tra điều kiện quá tải sự cố $\frac{4947{,}55}{1{,}4} = 3533{,}96\text{ kVA}$ (hoặc kể cả ~3\% tổn thất các TBAPX là $3640\text{ kVA}$), ta chọn \textbf{$2 \times 4000\text{ kVA}$} (MBA trung gian $35/10{,}5\text{ kV}$ Đông Anh, $K_{\text{tải}} = 0{,}62$, $k_{\text{qt,sc}} = 1{,}24 \le 1{,}40$ ngay cả khi chưa cắt hộ loại III).
+Kết quả chọn dung lượng MBA và kiểm tra hệ số tải bình thường $K_{\text{tải}} = S_{\text{trạm}} / (2 S_{\text{đmB}})$ cùng hệ số quá tải sự cố $k_{\text{qt,sc}} = S_{\text{tt,I}} / S_{\text{đmB}} \le 1{,}40$ cho 6 TBAPX được lập ở Bảng \ref{tab:chon_mba_tbapx}. Đối với Trạm biến áp trung gian (TBATG $35/10{,}5\text{ kV}$ trong Phương án 1), phụ tải toàn nhà máy $S_{\text{nm}} = 4947{,}46\text{ kVA}$ (riêng hộ loại I có $S_{\text{I,nm}} = 4456{,}82\text{ kVA}$); kiểm tra điều kiện quá tải sự cố $\frac{4947{,}46}{1{,}4} = 3533{,}90\text{ kVA}$ (hoặc kể cả ~3\% tổn thất các TBAPX là $3640\text{ kVA}$), ta chọn \textbf{$2 \times 4000\text{ kVA}$} (MBA trung gian $35/10{,}5\text{ kV}$ Đông Anh, $K_{\text{tải}} = 0{,}62$, $k_{\text{qt,sc}} = 1{,}24 \le 1{,}40$ ngay cả khi chưa cắt hộ loại III).
 
 \begin{table}[ht]
    \centering
@@ -1127,13 +1127,13 @@ Kết quả chọn dung lượng MBA và kiểm tra hệ số tải bình thư�
       row{8} = {font=\footnotesize\bfseries, bg=gray!10}
    }
       Trạm & Phân xưởng cấp điện & {$P_{\text{trạm}}$\\(kW)} & {$Q_{\text{trạm}}$\\(kVAr)} & {$S_{\text{trạm}}$\\(kVA)} & {$S_{\text{tt,I}}$\\(kVA)} & {$S_{\text{trạm}}/2$\\(kVA)} & {$S_{\text{tt,I}}/1{,}4$\\(kVA)} & {Chọn MBA\\($n \times S_{\text{đmB}}$)} & $K_{\text{tải}}$ & $k_{\text{qt,sc}}$ \\
-      B1 & PX1 & 845,80 & 1073,07 & 1366,33 & 1366,33 & 683,17 & 975,95 & $2 \times 1000$ & 0,68 & 1,37 \\
-      B2 & PX2 + PX5 & 1147,44 & 1257,79 & 1702,54 & 1549,81 & 851,27 & 1107,01 & $2 \times 1250$ & 0,68 & 1,24 \\
-      B3 & PX3 & 396,80 & 466,55 & 612,47 & 612,47 & 306,24 & 437,48 & $2 \times 560$ & 0,55 & 1,09 \\
+      B1 & PX1 & 845,77 & 1073,07 & 1366,31 & 1366,31 & 683,16 & 975,94 & $2 \times 1000$ & 0,68 & 1,37 \\
+      B2 & PX2 + PX5 & 1147,37 & 1257,79 & 1702,50 & 1549,79 & 851,25 & 1106,99 & $2 \times 1250$ & 0,68 & 1,24 \\
+      B3 & PX3 & 396,77 & 466,55 & 612,45 & 612,45 & 306,23 & 437,46 & $2 \times 560$ & 0,55 & 1,09 \\
       B4 & PX4 & 498,50 & 606,52 & 785,09 & 785,09 & 392,55 & 560,78 & $2 \times 630$ & 0,62 & 1,25 \\
-      B5 & PX6 + PX9 & 593,00 & 423,75 & 728,84 & 522,59 & 364,42 & 373,28 & $2 \times 400$ & 0,91 & 1,31 \\
-      B6 & PX7 + PX8 & 539,42 & 380,85 & 660,32 & 422,67 & 330,16 & 301,91 & $2 \times 400$ & 0,83 & 1,06 \\
-      \SetCell[c=2]{c} Tổng 6 TBAPX & & 4020,96 & 4208,53 & - & - & - & - & 8480 kVA & - & $\le 1{,}40$ \\
+      B5 & PX6 + PX9 & 592,96 & 423,75 & 728,81 & 522,54 & 364,41 & 373,24 & $2 \times 400$ & 0,91 & 1,31 \\
+      B6 & PX7 + PX8 & 539,44 & 380,85 & 660,33 & 422,68 & 330,17 & 301,91 & $2 \times 400$ & 0,83 & 1,06 \\
+      \SetCell[c=2]{c} Tổng 6 TBAPX & & 4020,81 & 4208,53 & - & - & - & - & 8480 kVA & - & $\le 1{,}40$ \\
    \end{tblr}
 \end{table}
 
@@ -1192,26 +1192,26 @@ Sơ đồ bố trí mặt bằng và hướng đi cáp của Phương án 1 và 
       \node[above, font=\tiny\bfseries, text=blue!75!black] at (29.7, 70.3) {B1};
       \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (26.8, 46.8) rectangle (30.2, 49.87);
       \node[left, font=\tiny\bfseries, text=blue!75!black] at (26.5, 48.0) {B2};
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (60.0, 76.45) rectangle (63.5, 79.2);
-      \node[right, font=\tiny\bfseries, text=blue!75!black] at (63.6, 77.8) {B3};
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (83.0, 76.24) rectangle (86.5, 79.0);
-      \node[left, font=\tiny\bfseries, text=blue!75!black] at (82.8, 77.6) {B4};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (64.8, 66.246) rectangle (68.3, 69.046);
+      \node[right, font=\tiny\bfseries, text=blue!75!black] at (68.5, 67.65) {B3};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (83.0, 55.451) rectangle (86.5, 58.251);
+      \node[left, font=\tiny\bfseries, text=blue!75!black] at (82.8, 56.85) {B4};
       \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (76.03, 42.8) rectangle (79.2, 46.2);
       \node[right, font=\tiny\bfseries, text=blue!75!black] at (79.4, 44.5) {B5};
       \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (118.5, 42.08) rectangle (122.0, 44.9);
       \node[left, font=\tiny\bfseries, text=blue!75!black] at (118.2, 43.8) {B6};
 
-      % --- 6 tuyến cáp trung áp lộ kép đi theo hành lang (10 kV ở PA1; 35 kV ở PA2) ---
-      % TT -> B1 (đi dọc đại lộ ngang trung tâm y=55.6 mm)
-      \draw[blue!75!black, line width=0.8pt] (96.2, 62.44) -- (96.2, 55.6) -- (35.5, 55.6) -- (35.5, 68.5) -- (31.3, 68.5);
-      % TT -> B2 (đi dọc đại lộ ngang trung tâm y=54.0 mm)
-      \draw[blue!75!black, line width=0.8pt] (98.5, 62.44) -- (98.5, 54.0) -- (33.5, 54.0) -- (33.5, 48.3) -- (30.2, 48.3);
-      % TT -> B3 (đi lên hành lang Đông PX4 rồi rẽ Tây phía Bắc PX4-PX3 tại y=80.8 mm, dưới chữ nguồn)
-      \draw[blue!75!black, line width=0.8pt] (94.75, 66.3) -- (93.1, 66.3) -- (93.1, 80.8) -- (61.75, 80.8) -- (61.75, 79.2);
-      % TT -> B4 (đi lên hành lang Đông PX4 x=91.5 mm vào B4)
-      \draw[blue!75!black, line width=0.8pt] (94.75, 65.0) -- (91.5, 65.0) -- (91.5, 77.6) -- (86.5, 77.6);
+      % --- 6 tuyến cáp trung áp lộ kép đi theo hành lang trục giữa (10 kV ở PA1; 35 kV ở PA2) ---
+      % TT -> B1
+      \draw[blue!75!black, line width=0.8pt] (98.9, 62.44) -- (98.9, 52.6) -- (35.5, 52.6) -- (35.5, 68.5) -- (31.3, 68.5);
+      % TT -> B2
+      \draw[blue!75!black, line width=0.8pt] (100.6, 62.44) -- (100.6, 51.2) -- (33.5, 51.2) -- (33.5, 48.3) -- (30.2, 48.3);
+      % TT -> B3 (vào góc lõm Đông Nam PX3)
+      \draw[blue!75!black, line width=0.8pt] (97.2, 62.44) -- (97.2, 54.0) -- (66.55, 54.0) -- (66.55, 66.246);
+      % TT -> B4 (vào tường Nam PX4)
+      \draw[blue!75!black, line width=0.8pt] (95.5, 62.44) -- (95.5, 56.85) -- (86.5, 56.85);
       % TT -> B5
-      \draw[blue!75!black, line width=0.8pt] (101.2, 62.44) -- (101.2, 52.4) -- (77.6, 52.4) -- (77.6, 46.2);
+      \draw[blue!75!black, line width=0.8pt] (102.3, 62.44) -- (102.3, 49.8) -- (77.6, 49.8) -- (77.6, 46.2);
       % TT -> B6
       \draw[blue!75!black, line width=0.8pt] (104.2, 62.44) -- (104.2, 52.4) -- (119.3, 52.4) -- (119.3, 44.9);
 
@@ -1240,81 +1240,120 @@ Sơ đồ bố trí mặt bằng và hướng đi cáp của Phương án 1 và 
 
 \subsection{Chọn sơ bộ cáp và máy cắt cao áp cho 2 phương án}
 
-\subsubsection*{1. Chọn tiết diện cáp trung áp ($10\text{ kV}$ và $35\text{ kV}$)}
-Với $T_{\max} = 5000\text{ giờ}$, tra Bảng 1-78 \cite{SoTay} đối với cáp đồng cách điện tổng hợp (XLPE), ta có mật độ dòng điện kinh tế $J_{\text{kt}} = 3{,}1\text{ A/mm}^2$. Mỗi TBAPX được cấp điện bằng cáp ngầm lõi đồng 3 lõi cách điện XLPE, đai thép, vỏ PVC đi lộ kép ($n = 2$ sợi song song trong cùng hào cáp cách nhau $100\text{ mm}$ nên tra Bảng 1-76 và Bảng 1-77 \cite{SoTay} được $k_1 = 1{,}00$ ở nhiệt độ đất $25^\circ\text{C}$, $k_2 = 0{,}90$).
+Để làm cơ sở tính toán tổn thất và vốn đầu tư khi so sánh kinh tế -- kĩ thuật ở Mục 2.2.3, ta tiến hành chọn sơ bộ tiết diện cáp (trung áp, hạ áp liên phân xưởng) và máy cắt điện cao áp riêng cho từng phương án theo các điều kiện chung sau:
 \begin{itemize}
-   \item Dòng làm việc bình thường trên 1 sợi cáp và tiết diện kinh tế:
-   \[
+   \item \textbf{Cáp ngầm trung áp lộ kép:} Chọn theo mật độ dòng điện kinh tế $J_{\text{kt}} = 3{,}1\text{ A/mm}^2$ (tra Bảng 1-78 \cite{SoTay} ứng với cáp đồng cách điện XLPE và $T_{\max} = 5000\text{ giờ}$). Với $n = 2$ sợi cáp đồng 3 lõi XLPE, đai thép, vỏ PVC đi song song trong cùng hào đất (nhiệt độ đất $25^\circ\text{C}$, khoảng cách giữa hai cáp $100\text{ mm}$), tra Bảng 1-76 và Bảng 1-77 \cite{SoTay} được $k_1 = 1{,}00$, $k_2 = 0{,}90$. Dòng làm việc bình thường trên 1 sợi, tiết diện kinh tế và điều kiện phát nóng khi sự cố (đứt 1 cáp):
+   \begin{equation}
       I_{\text{lv}} = \frac{S_{\text{trạm}}}{2\sqrt{3} \cdot U_{\text{đm}}}, \qquad
       F_{\text{kt}} = \frac{I_{\text{lv}}}{J_{\text{kt}}}, \qquad
       I_{\text{sc}} = 2 \cdot I_{\text{lv}} \le k_1 k_2 I_{\text{cp}}
-   \]
-   \item Với \textbf{Phương án 1 ($10\text{ kV}$)}: Tuyến mang tải lớn nhất là B2 ($S_{\text{B2}} = 1702{,}54\text{ kVA}$) có $I_{\text{lv}} = 49{,}15\text{ A} \Rightarrow F_{\text{kt}} = 15{,}85\text{ mm}^2$, $I_{\text{sc}} = 98{,}30\text{ A}$. Tra Phụ lục PL23 (cáp đồng 3 lõi XLPE $12 \div 24\text{ kV}$ hãng Furukawa \cite{Quang}), cỡ cáp tiêu chuẩn nhỏ nhất bảo đảm ổn định nhiệt ngắn mạch ($I_{N1s} = 5{,}00\text{ kA}$) là \textbf{$3 \times 35\text{ mm}^2$} ($I_{\text{cp,đất}} = 170\text{ A} \Rightarrow k_1 k_2 I_{\text{cp}} = 153\text{ A} > 98{,}30\text{ A}$; $r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}130\ \Omega/\text{km}$). Chọn đồng bộ \textbf{cáp XLPE $10\text{ kV}$ -- $2 \times (3 \times 35\text{ mm}^2)$} cho cả 6 tuyến để thuận tiện thi công và dự phòng vật tư.
-   \item Với \textbf{Phương án 2 ($35\text{ kV}$)}: Tuyến mang tải lớn nhất là B2 có $I_{\text{lv}} = 14{,}04\text{ A} \Rightarrow F_{\text{kt}} = 4{,}53\text{ mm}^2$, $I_{\text{sc}} = 28{,}08\text{ A}$. Do quy phạm chế tạo cáp cách điện XLPE cấp $20/35(40{,}5)\text{ kV}$ (IEC 60502-2 \cite{SoTay}) yêu cầu tiết diện tối thiểu bảo đảm cường độ điện trường và ổn định nhiệt là $35\text{ mm}^2$, chọn đồng bộ \textbf{cáp đồng XLPE $35\text{ kV}$ -- $2 \times (3 \times 35\text{ mm}^2)$} ($I_{\text{cp,đất}} = 165\text{ A} \Rightarrow k_1 k_2 I_{\text{cp}} = 148{,}5\text{ A} > 28{,}08\text{ A}$; $r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}145\ \Omega/\text{km}$) cho cả 6 tuyến.
-   \item Kiểm tra tổn thất điện áp sự cố (đứt 1 cáp) trên tuyến mang tải nặng nề nhất (B2, $L = 365\text{ m}$): ở PA1 là $\Delta U_{\text{sc}} = 0{,}279\% \ll 10\%$, ở PA2 chỉ còn $0{,}023\% \ll 10\%$ (đều thỏa mãn dư dả).
+   \end{equation}
+   Kiểm tra tổn thất điện áp sự cố khi đứt 1 sợi cáp: $\Delta U_{\text{sc}}\% = \frac{(P_{\text{trạm}} r_0 + Q_{\text{trạm}} x_0) L}{10 \cdot U_{\text{đm}}^2} \le 10\%$.
+   \item \textbf{Cáp ngầm hạ áp $0{,}4\text{ kV}$ liên phân xưởng:} Ba phân xưởng hộ loại III (PX5, PX8, PX9) được cấp điện bằng cáp đơn lõi đồng cách điện PVC 4 lõi hãng LENS (tra Bảng 1-68 \cite{SoTay}, $k_1 = k_2 = 1{,}00$, $x_0 = 0{,}08\ \Omega/\text{km}$), chọn theo dòng phát nóng $I_{\text{cp}} \ge I_{\text{lv}} = \frac{S_{\text{tt}}}{\sqrt{3}\cdot 0{,}38}$ và kiểm tra tổn thất điện áp $\Delta U\% \le 5\%$.
+   \item \textbf{Máy cắt cao áp:} Chỉ đặt tại trạm trung tâm (sơ đồ 1 hệ thống thanh góp có phân đoạn), tại phía cao áp của 6 TBAPX ($S_{\text{đmB}} \le 1250\text{ kVA}$) dùng cầu dao cách ly kết hợp cầu chì cao áp. Điều kiện chọn sơ bộ: $U_{\text{đmMC}} \ge U_{\text{đm,m}}$ và $I_{\text{đmMC}} \ge I_{\text{lv,max}}$.
 \end{itemize}
 
-\subsubsection*{2. Chọn tiết diện cáp hạ áp $0{,}4\text{ kV}$ liên phân xưởng}
-Ba phân xưởng hộ loại III (PX5, PX8, PX9) được cấp điện từ B2, B6, B5 bằng cáp ngầm hạ áp lõi đồng cách điện PVC 4 lõi do hãng LENS chế tạo (tra Bảng 1-68 \cite{SoTay}, chôn đơn lẻ trong hào đất $k_1 = k_2 = 1{,}00$, $x_0 = 0{,}08\ \Omega/\text{km}$), chọn theo dòng phát nóng cho phép $I_{\text{cp}} \ge I_{\text{lv}} = \frac{S_{\text{tt}}}{\sqrt{3}\cdot 0{,}38}$ và kiểm tra tổn thất điện áp $\Delta U\% \le 5\%$. Toàn bộ kết quả chọn cáp cho 2 phương án được tổng hợp trong Bảng \ref{tab:chon_cap_2pa}.
+\subsubsection*{1. Phương án 1 (TBATG $35/10{,}5\text{ kV}$ -- mạng trung áp $10\text{ kV}$)}
+\begin{itemize}
+   \item \textbf{Chọn cáp trung áp $10\text{ kV}$ và hạ áp $0{,}4\text{ kV}$:} Tuyến trung áp mang tải lớn nhất là TBATG -- B2 ($S_{\text{B2}} = 1702{,}50\text{ kVA}$) có $I_{\text{lv}} = 49{,}15\text{ A} \Rightarrow F_{\text{kt}} = 15{,}85\text{ mm}^2$, $I_{\text{sc}} = 98{,}29\text{ A}$. Tra Phụ lục PL23 (cáp đồng 3 lõi XLPE $12 \div 24\text{ kV}$ hãng Furukawa \cite{Quang}), cỡ cáp tiêu chuẩn nhỏ nhất bảo đảm ổn định nhiệt ngắn mạch ($I_{N1s} = 5{,}00\text{ kA}$) là \textbf{$3 \times 35\text{ mm}^2$} ($I_{\text{cp,đất}} = 170\text{ A} \Rightarrow k_1 k_2 I_{\text{cp}} = 153{,}0\text{ A} > 98{,}29\text{ A}$; $r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}130\ \Omega/\text{km}$). Chọn đồng bộ \textbf{cáp XLPE $10\text{ kV}$ -- $2 \times (3 \times 35\text{ mm}^2)$} cho cả 6 tuyến trung áp; tổn thất điện áp sự cố lớn nhất trên tuyến B2 ($L = 365\text{ m}$) chỉ là $\Delta U_{\text{sc}} = 0{,}279\% \ll 10\%$. Cùng với 3 tuyến cáp hạ áp LENS (B2--PX5 dùng $3\times 95 + 50\text{ mm}^2$, $r_0 = 0{,}193\ \Omega/\text{km}$; B5--PX9 dùng $3\times 120 + 70\text{ mm}^2$, $r_0 = 0{,}153\ \Omega/\text{km}$; B6--PX8 dùng $3\times 150 + 70\text{ mm}^2$, $r_0 = 0{,}124\ \Omega/\text{km}$), kết quả chọn cáp cho Phương án 1 được tổng hợp ở Bảng \ref{tab:chon_cap_pa1}.
+   \item \textbf{Chọn sơ bộ máy cắt cao áp:} Phương án 1 sử dụng \textbf{2 máy cắt $35\text{ kV}$} phía cao áp của 2 MBA trung gian ($I_{\text{lv,max}} = \frac{4947{,}46}{\sqrt{3}\cdot 35} = 81{,}61\text{ A}$ khi nghỉ 1 MBA) và \textbf{15 máy cắt $10\text{ kV}$} phía thanh góp phân đoạn (gồm 2 MC lộ tổng có $I_{\text{lv,max}} = \frac{4947{,}46}{\sqrt{3}\cdot 10{,}5} = 272{,}04\text{ A}$, 1 MC phân đoạn và 12 MC xuất tuyến có $I_{\text{lv,max}} = 98{,}29\text{ A}$). Tra Bảng 1-36 (ABB 3AF) và Bảng 1-39 (Schneider SF$_6$) \cite{SoTay}, kết quả chọn sơ bộ máy cắt cho Phương án 1 nêu ở Bảng \ref{tab:chon_mc_pa1}.
+\end{itemize}
 
-\begin{table}[ht]
+\begin{table}[H]
    \centering
-   \caption{Tổng hợp lựa chọn cáp trung áp (PA1, PA2) và cáp hạ áp liên phân xưởng}
-   \label{tab:chon_cap_2pa}
+   \caption{Lựa chọn tiết diện cáp trung áp và hạ áp cho Phương án 1}
+   \label{tab:chon_cap_pa1}
    \begin{tblr}{
       width = \textwidth,
-      colspec = {Q[l,m,2.3cm] Q[c,m,0.95cm] Q[c,m,1.4cm] Q[c,m,1.25cm] Q[c,m,1.35cm] Q[l,m,2.6cm] *{3}{X[c,m]}},
-      colsep = 1.8pt,
+      colspec = {Q[l,m,2.1cm] Q[c,m,0.9cm] Q[c,m,0.85cm] Q[c,m,1.35cm] Q[c,m,1.1cm] Q[c,m,1.1cm] Q[c,m,1.1cm] Q[l,m,2.45cm] Q[c,m,1.25cm] Q[c,m,1.05cm]},
+      colsep = 1.5pt,
       cells = {font=\footnotesize},
       hlines, vlines,
       row{1} = {font=\footnotesize\bfseries, bg=gray!15, c},
-      row{2,9,16} = {font=\footnotesize\bfseries, bg=gray!10}
+      row{2,9} = {font=\footnotesize\bfseries, bg=gray!10}
    }
-      Tuyến cáp & {$L$\\(m)} & {$S_{\text{tt}}$\\(kVA)} & {$I_{\text{lv}}$\\(A)} & {$I_{\text{sc}}$\\(A)} & Loại cáp chọn & {$k_1 k_2 I_{\text{cp}}$\\(A)} & {$r_0$\\($\Omega$/km)} & {$\Delta U$\\(\%)} \\
-      \SetCell[c=9]{l} Phương án 1 -- Cáp ngầm trung áp $10\text{ kV}$ lộ kép (Cu/XLPE, $x_0 = 0{,}130\ \Omega/\text{km}$) & & & & & & & & \\
-      TBATG -- B1 & 385 & 1366,33 & 39,44 & 78,88 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,524 & 0,224 \\
-      TBATG -- B2 & 365 & 1702,54 & 49,15 & 98,30 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,524 & 0,279 \\
-      TBATG -- B3 & 235 & 612,47 & 17,68 & 35,36 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,524 & 0,063 \\
-      TBATG -- B4 & 120 & 785,09 & 22,66 & 45,32 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,524 & 0,041 \\
-      TBATG -- B5 & 180 & 728,84 & 21,04 & 42,08 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,524 & 0,066 \\
-      TBATG -- B6 & 170 & 660,32 & 19,06 & 38,12 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,524 & 0,056 \\
-      \SetCell[c=9]{l} Phương án 2 -- Cáp ngầm trung áp $35\text{ kV}$ lộ kép (Cu/XLPE, $x_0 = 0{,}145\ \Omega/\text{km}$) & & & & & & & & \\
-      TPPTT -- B1 & 385 & 1366,33 & 11,27 & 22,54 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,524 & 0,019 \\
-      TPPTT -- B2 & 365 & 1702,54 & 14,04 & 28,08 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,524 & 0,023 \\
-      TPPTT -- B3 & 235 & 612,47 & 5,05 & 10,10 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,524 & 0,005 \\
-      TPPTT -- B4 & 120 & 785,09 & 6,48 & 12,96 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,524 & 0,003 \\
-      TPPTT -- B5 & 180 & 728,84 & 6,01 & 12,02 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,524 & 0,005 \\
-      TPPTT -- B6 & 170 & 660,32 & 5,45 & 10,90 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,524 & 0,005 \\
-      \SetCell[c=9]{l} Cáp ngầm hạ áp $0{,}4\text{ kV}$ liên phân xưởng -- LENS Cu/PVC (chung cho cả PA1 và PA2) & & & & & & & & \\
-      B2 -- PX5 & 95 & 153,95 & 233,90 & - & $3\times 95 + 50\text{ mm}^2$ & 301,0 & 0,193 & 2,01 \\
-      B5 -- PX9 & 85 & 210,10 & 319,21 & - & $3\times 120 + 70\text{ mm}^2$ & 343,0 & 0,153 & 2,13 \\
-      B6 -- PX8 & 65 & 239,87 & 364,44 & - & $3\times 150 + 70\text{ mm}^2$ & 387,0 & 0,124 & 1,59 \\
+      Nhánh & {$U_{\text{đm}}$\\(kV)} & {$L$\\(m)} & {$S_{\text{tt}}$\\(kVA)} & {$I_{\text{lv}}$\\(A)} & {$F_{\text{kt}}$\\(mm$^2$)} & {$I_{\text{sc}}$\\(A)} & Loại cáp chọn & {$k_1 k_2 I_{\text{cp}}$\\(A)} & {$\Delta U$\\(\%)} \\
+      \SetCell[c=10]{l} Cáp ngầm trung áp $10\text{ kV}$ lộ kép -- Furukawa Cu/XLPE ($r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}130\ \Omega/\text{km}$) & & & & & & & & & \\
+      TBATG -- B1 & 10 & 405 & 1366,31 & 39,44 & 12,72 & 78,88 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,236 \\
+      TBATG -- B2 & 10 & 365 & 1702,50 & 49,15 & 15,85 & 98,29 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,279 \\
+      TBATG -- B3 & 10 & 240 & 612,45 & 17,68 & 5,70 & 35,36 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,064 \\
+      TBATG -- B4 & 10 & 105 & 785,09 & 22,66 & 7,31 & 45,33 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,036 \\
+      TBATG -- B5 & 10 & 195 & 728,81 & 21,04 & 6,79 & 42,08 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,071 \\
+      TBATG -- B6 & 10 & 175 & 660,33 & 19,06 & 6,15 & 38,12 & $2\times(3\times 35\text{ mm}^2)$ & 153,0 & 0,058 \\
+      \SetCell[c=10]{l} Cáp ngầm hạ áp $0{,}4\text{ kV}$ liên phân xưởng (cáp đơn) -- LENS Cu/PVC ($x_0 = 0{,}080\ \Omega/\text{km}$) & & & & & & & & & \\
+      B2 -- PX5 & 0,4 & 95 & 153,92 & 233,86 & - & - & $3\times 95 + 50\text{ mm}^2$ & 301,0 & 2,01 \\
+      B5 -- PX9 & 0,4 & 85 & 210,12 & 319,24 & - & - & $3\times 120 + 70\text{ mm}^2$ & 343,0 & 2,13 \\
+      B6 -- PX8 & 0,4 & 65 & 239,87 & 364,44 & - & - & $3\times 150 + 70\text{ mm}^2$ & 387,0 & 1,59 \\
    \end{tblr}
 \end{table}
 
-\subsubsection*{3. Chọn sơ bộ máy cắt cao áp}
-Tại phía cao áp của 6 TBAPX (công suất mỗi MBA $\le 1250\text{ kVA}$), cả hai phương án đều dùng cầu dao cách ly kết hợp cầu chì cao áp. Máy cắt điện cao áp chỉ đặt tại trạm trung tâm với số lượng tính đủ cho sơ đồ 1 hệ thống thanh góp có phân đoạn:
-\begin{itemize}
-   \item \textbf{Phương án 1 (TBATG $35/10{,}5\text{ kV}$):} Gồm \textbf{2 máy cắt $35\text{ kV}$} phía cao áp của 2 MBA trung gian và \textbf{15 máy cắt $10\text{ kV}$} (2 MC lộ tổng từ thứ cấp MBA trung gian vào thanh góp $10\text{ kV}$, 1 MC phân đoạn thanh góp và 12 MC xuất tuyến đi 6 TBAPX lộ kép).
-   \item \textbf{Phương án 2 (TPPTT $35\text{ kV}$):} Gồm \textbf{15 máy cắt $35\text{ kV}$} (2 MC lộ tổng từ 2 lộ ĐDK nguồn $35\text{ kV}$, 1 MC phân đoạn thanh góp và 12 MC xuất tuyến đi 6 TBAPX lộ kép).
-\end{itemize}
-Tra Bảng 1-36 (máy cắt $12\text{ kV}$ loại 3AF hãng ABB) và Bảng 1-39 (máy cắt SF$_6$ $36\text{ kV}$ hãng Schneider) trong Sổ tay tra cứu \cite{SoTay}, chọn sơ bộ 2 loại máy cắt thỏa mãn $U_{\text{đmMC}} \ge U_{\text{đm,m}}$ và $I_{\text{đmMC}} \ge I_{\text{lv,max}}$ ở Bảng \ref{tab:chon_mc_sobo} (sẽ được kiểm tra ổn định động và ổn định nhiệt chi tiết sau khi tính ngắn mạch ở Mục 2.3).
-
-\begin{table}[ht]
+\begin{table}[H]
    \centering
-   \caption{Lựa chọn sơ bộ máy cắt cao áp cho Phương án 1 và Phương án 2 \cite{SoTay}}
-   \label{tab:chon_mc_sobo}
+   \caption{Lựa chọn sơ bộ máy cắt cao áp cho Phương án 1 \cite{SoTay}}
+   \label{tab:chon_mc_pa1}
    \begin{tblr}{
       width = \textwidth,
-      colspec = {Q[l,m,2.6cm] Q[l,m,2.4cm] *{4}{X[c,m]} Q[c,m,1.4cm] Q[c,m,1.4cm]},
+      colspec = {Q[l,m,2.6cm] Q[l,m,2.4cm] Q[c,m,1.35cm] *{4}{X[c,m]} Q[c,m,1.2cm]},
       colsep = 2pt,
       cells = {font=\small},
       hlines, vlines,
       row{1} = {font=\small\bfseries, bg=gray!15, c}
    }
-      Cấp điện áp & Mã hiệu / Hãng & {$U_{\text{đm}}$\\(kV)} & {$I_{\text{đm}}$\\(A)} & {$I_{N\text{cắt}}$\\(kA)} & {$I_{N\max}$\\(kA)} & SL PA1 & SL PA2 \\
-      $10\text{ kV}$ & 3AF 154-4 (ABB) & 12 & 1250 & 25 & 63 & 15 & 0 \\
-      $35\text{ kV}$ & 36GI-E16 (Schneider) & 36 & 1250 & 16 & 40 & 2 & 15 \\
+      Vị trí đặt & Mã hiệu / Hãng & {$I_{\text{lv,max}}$\\(A)} & {$U_{\text{đm}}$\\(kV)} & {$I_{\text{đm}}$\\(A)} & {$I_{N\text{cắt}}$\\(kA)} & {$I_{N\max}$\\(kA)} & Số lượng \\
+      Phía $35\text{ kV}$ TBATG & 36GI-E16 (Schneider) & 81,61 & 36 & 1250 & 16 & 40 & 2 \\
+      Phía $10\text{ kV}$ TBATG & 3AF 154-4 (ABB) & 272,04 & 12 & 1250 & 25 & 63 & 15 \\
+   \end{tblr}
+\end{table}
+
+\subsubsection*{2. Phương án 2 (TPPTT $35\text{ kV}$ -- dẫn sâu $35\text{ kV}$)}
+\begin{itemize}
+   \item \textbf{Chọn cáp trung áp $35\text{ kV}$ và hạ áp $0{,}4\text{ kV}$:} Tuyến trung áp mang tải lớn nhất là TPPTT -- B2 ($S_{\text{B2}} = 1702{,}50\text{ kVA}$) có $I_{\text{lv}} = 14{,}04\text{ A} \Rightarrow F_{\text{kt}} = 4{,}53\text{ mm}^2$, $I_{\text{sc}} = 28{,}08\text{ A}$. Do quy phạm chế tạo cáp cách điện XLPE cấp $20/35(40{,}5)\text{ kV}$ (IEC 60502-2 \cite{SoTay}) yêu cầu tiết diện tối thiểu bảo đảm cường độ điện trường và ổn định nhiệt là $35\text{ mm}^2$, ta chọn đồng bộ \textbf{cáp đồng XLPE $35\text{ kV}$ -- $2 \times (3 \times 35\text{ mm}^2)$} ($I_{\text{cp,đất}} = 165\text{ A} \Rightarrow k_1 k_2 I_{\text{cp}} = 148{,}5\text{ A} > 28{,}08\text{ A}$; $r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}145\ \Omega/\text{km}$) cho cả 6 tuyến trung áp; tổn thất điện áp sự cố lớn nhất trên tuyến B2 chỉ còn $\Delta U_{\text{sc}} = 0{,}023\% \ll 10\%$. Các tuyến hạ áp liên phân xưởng giữ nguyên như Phương án 1, tổng hợp tại Bảng \ref{tab:chon_cap_pa2}.
+   \item \textbf{Chọn sơ bộ máy cắt cao áp:} Do bỏ cấp biến áp trung gian, toàn trạm TPPTT chỉ dùng đồng bộ \textbf{15 máy cắt $35\text{ kV}$} loại SF$_6$ (2 MC lộ tổng ĐDK nguồn có $I_{\text{lv,max}} = 81{,}61\text{ A}$, 1 MC phân đoạn thanh góp và 12 MC xuất tuyến có $I_{\text{lv,max}} = 28{,}08\text{ A}$). Chọn máy cắt \textbf{36GI-E16} (Schneider) từ Bảng 1-39 \cite{SoTay} như tổng hợp ở Bảng \ref{tab:chon_mc_pa2} (sẽ kiểm tra ổn định động và ổn định nhiệt chi tiết sau khi tính ngắn mạch ở Mục 2.3).
+\end{itemize}
+
+\begin{table}[H]
+   \centering
+   \caption{Lựa chọn tiết diện cáp trung áp và hạ áp cho Phương án 2}
+   \label{tab:chon_cap_pa2}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[l,m,2.1cm] Q[c,m,0.9cm] Q[c,m,0.85cm] Q[c,m,1.35cm] Q[c,m,1.1cm] Q[c,m,1.1cm] Q[c,m,1.1cm] Q[l,m,2.45cm] Q[c,m,1.25cm] Q[c,m,1.05cm]},
+      colsep = 1.5pt,
+      cells = {font=\footnotesize},
+      hlines, vlines,
+      row{1} = {font=\footnotesize\bfseries, bg=gray!15, c},
+      row{2,9} = {font=\footnotesize\bfseries, bg=gray!10}
+   }
+      Nhánh & {$U_{\text{đm}}$\\(kV)} & {$L$\\(m)} & {$S_{\text{tt}}$\\(kVA)} & {$I_{\text{lv}}$\\(A)} & {$F_{\text{kt}}$\\(mm$^2$)} & {$I_{\text{sc}}$\\(A)} & Loại cáp chọn & {$k_1 k_2 I_{\text{cp}}$\\(A)} & {$\Delta U$\\(\%)} \\
+      \SetCell[c=10]{l} Cáp ngầm trung áp $35\text{ kV}$ lộ kép -- Cu/XLPE $20/35\text{ kV}$ ($r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}145\ \Omega/\text{km}$) & & & & & & & & & \\
+      TPPTT -- B1 & 35 & 405 & 1366,31 & 11,27 & 3,64 & 22,54 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,020 \\
+      TPPTT -- B2 & 35 & 365 & 1702,50 & 14,04 & 4,53 & 28,08 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,023 \\
+      TPPTT -- B3 & 35 & 240 & 612,45 & 5,05 & 1,63 & 10,10 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,005 \\
+      TPPTT -- B4 & 35 & 105 & 785,09 & 6,48 & 2,09 & 12,95 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,003 \\
+      TPPTT -- B5 & 35 & 195 & 728,81 & 6,01 & 1,94 & 12,02 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,006 \\
+      TPPTT -- B6 & 35 & 175 & 660,33 & 5,45 & 1,76 & 10,89 & $2\times(3\times 35\text{ mm}^2)$ & 148,5 & 0,005 \\
+      \SetCell[c=10]{l} Cáp ngầm hạ áp $0{,}4\text{ kV}$ liên phân xưởng (cáp đơn) -- LENS Cu/PVC ($x_0 = 0{,}080\ \Omega/\text{km}$) & & & & & & & & & \\
+      B2 -- PX5 & 0,4 & 95 & 153,92 & 233,86 & - & - & $3\times 95 + 50\text{ mm}^2$ & 301,0 & 2,01 \\
+      B5 -- PX9 & 0,4 & 85 & 210,12 & 319,24 & - & - & $3\times 120 + 70\text{ mm}^2$ & 343,0 & 2,13 \\
+      B6 -- PX8 & 0,4 & 65 & 239,87 & 364,44 & - & - & $3\times 150 + 70\text{ mm}^2$ & 387,0 & 1,59 \\
+   \end{tblr}
+\end{table}
+
+\begin{table}[H]
+   \centering
+   \caption{Lựa chọn sơ bộ máy cắt cao áp cho Phương án 2 \cite{SoTay}}
+   \label{tab:chon_mc_pa2}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[l,m,2.8cm] Q[l,m,2.4cm] Q[c,m,1.35cm] *{4}{X[c,m]} Q[c,m,1.2cm]},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Vị trí đặt & Mã hiệu / Hãng & {$I_{\text{lv,max}}$\\(A)} & {$U_{\text{đm}}$\\(kV)} & {$I_{\text{đm}}$\\(A)} & {$I_{N\text{cắt}}$\\(kA)} & {$I_{N\max}$\\(kA)} & Số lượng \\
+      Lộ tổng \& phân đoạn & 36GI-E16 (Schneider) & 81,61 & 36 & 1250 & 16 & 40 & 3 \\
+      Xuất tuyến đi TBAPX & 36GI-E16 (Schneider) & 28,08 & 36 & 1250 & 16 & 40 & 12 \\
    \end{tblr}
 \end{table}
 
@@ -1335,7 +1374,7 @@ Tổn thất điện năng trên từng tuyến cáp (với tuyến cáp trung �
 \end{equation}
 Kết quả tính tổn thất điện năng trên toàn bộ các tuyến cáp và trong các trạm biến áp của 2 phương án được trình bày ở Bảng \ref{tab:tonthat_day_2pa} và Bảng \ref{tab:tonthat_tba_2pa}.
 
-\begin{table}[ht]
+\begin{table}[H]
    \centering
    \caption{Tổn thất điện năng hàng năm trên các tuyến cáp của Phương án 1 và Phương án 2}
    \label{tab:tonthat_day_2pa}
@@ -1349,18 +1388,18 @@ Kết quả tính tổn thất điện năng trên toàn bộ các tuyến cáp 
       row{8,12,13} = {font=\small\bfseries, bg=gray!10}
    }
       Tuyến cáp & {$L$\\(km)} & {$S_{\text{tt}}$\\(kVA)} & {$r_0$\\($\Omega$/km)} & {$R_{\text{tđ}}$\\($\Omega$)} & {$\Delta A$ -- PA1\\(kWh/năm)} & {$\Delta A$ -- PA2\\(kWh/năm)} \\
-      Trung tâm -- B1 (lộ kép) & 0,385 & 1366,33 & 0,524 & 0,1009 & 6423,12 & 524,34 \\
-      Trung tâm -- B2 (lộ kép) & 0,365 & 1702,54 & 0,524 & 0,0956 & 9455,00 & 771,84 \\
-      Trung tâm -- B3 (lộ kép) & 0,235 & 612,47 & 0,524 & 0,0616 & 787,79 & 64,31 \\
-      Trung tâm -- B4 (lộ kép) & 0,120 & 785,09 & 0,524 & 0,0314 & 660,99 & 53,96 \\
-      Trung tâm -- B5 (lộ kép) & 0,180 & 728,84 & 0,524 & 0,0472 & 854,50 & 69,75 \\
-      Trung tâm -- B6 (lộ kép) & 0,170 & 660,32 & 0,524 & 0,0445 & 662,42 & 54,07 \\
-      \SetCell[c=5]{c} Cộng tổn thất cáp trung áp ($\Delta A_{\text{cáp TA}}$) & & & & & 18843,82 & 1538,27 \\
-      Hạ áp B2 -- PX5 (cáp đơn) & 0,095 & 153,95 & 0,193 & 0,0183 & 10264,69 & 10264,69 \\
-      Hạ áp B5 -- PX9 (cáp đơn) & 0,085 & 210,10 & 0,153 & 0,0130 & 13560,26 & 13560,26 \\
+      Trung tâm -- B1 (lộ kép) & 0,405 & 1366,31 & 0,524 & 0,1061 & 6756,59 & 551,56 \\
+      Trung tâm -- B2 (lộ kép) & 0,365 & 1702,50 & 0,524 & 0,0956 & 9454,56 & 771,80 \\
+      Trung tâm -- B3 (lộ kép) & 0,240 & 612,45 & 0,524 & 0,0629 & 804,50 & 65,67 \\
+      Trung tâm -- B4 (lộ kép) & 0,105 & 785,09 & 0,524 & 0,0275 & 578,37 & 47,21 \\
+      Trung tâm -- B5 (lộ kép) & 0,195 & 728,81 & 0,524 & 0,0511 & 925,63 & 75,56 \\
+      Trung tâm -- B6 (lộ kép) & 0,175 & 660,33 & 0,524 & 0,0459 & 681,92 & 55,67 \\
+      \SetCell[c=5]{c} Cộng tổn thất cáp trung áp ($\Delta A_{\text{cáp TA}}$) & & & & & 19201,57 & 1567,47 \\
+      Hạ áp B2 -- PX5 (cáp đơn) & 0,095 & 153,92 & 0,193 & 0,0183 & 10260,69 & 10260,69 \\
+      Hạ áp B5 -- PX9 (cáp đơn) & 0,085 & 210,12 & 0,153 & 0,0130 & 13562,84 & 13562,84 \\
       Hạ áp B6 -- PX8 (cáp đơn) & 0,065 & 239,87 & 0,124 & 0,0081 & 10954,50 & 10954,50 \\
-      \SetCell[c=5]{c} Cộng tổn thất cáp hạ áp ($\Delta A_{\text{cáp HA}}$) & & & & & 34779,45 & 34779,45 \\
-      \SetCell[c=5]{c} Tổng tổn thất điện năng trên đường dây ($\Delta A_{\text{dây}}$) & & & & & 53623,27 & 36317,72 \\
+      \SetCell[c=5]{c} Cộng tổn thất cáp hạ áp ($\Delta A_{\text{cáp HA}}$) & & & & & 34778,03 & 34778,03 \\
+      \SetCell[c=5]{c} Tổng tổn thất điện năng trên đường dây ($\Delta A_{\text{dây}}$) & & & & & 53979,60 & 36345,50 \\
    \end{tblr}
 \end{table}
 
@@ -1378,55 +1417,54 @@ Kết quả tính tổn thất điện năng trên toàn bộ các tuyến cáp 
       row{9} = {font=\footnotesize\bfseries, bg=gray!10}
    }
       Trạm & {$n \times S_{\text{đmB}}$\\(kVA)} & {$S_{\text{tt}}$\\(kVA)} & {$\Delta P_0$ PA1\\(kW)} & {$\Delta P_N$ PA1\\(kW)} & {$\Delta P_0$ PA2\\(kW)} & {$\Delta P_N$ PA2\\(kW)} & {$\Delta A_{\text{TBA}}$ PA1\\(kWh/năm)} & {$\Delta A_{\text{TBA}}$ PA2\\(kWh/năm)} \\
-      B1 & $2 \times 1000$ & 1366,33 & 1,55 & 9,00 & 1,68 & 10,00 & 55810,74 & 61272,20 \\
-      B2 & $2 \times 1250$ & 1702,54 & 1,71 & 12,80 & 1,81 & 13,90 & 70456,62 & 75688,87 \\
-      B3 & $2 \times 560$ & 612,47 & 0,94 & 5,21 & 1,06 & 5,47 & 27097,35 & 29730,16 \\
+      B1 & $2 \times 1000$ & 1366,31 & 1,55 & 9,00 & 1,68 & 10,00 & 55809,72 & 61271,07 \\
+      B2 & $2 \times 1250$ & 1702,50 & 1,71 & 12,80 & 1,81 & 13,90 & 70454,73 & 75686,82 \\
+      B3 & $2 \times 560$ & 612,45 & 0,94 & 5,21 & 1,06 & 5,47 & 27096,67 & 29729,44 \\
       B4 & $2 \times 630$ & 785,09 & 1,10 & 6,01 & 1,25 & 6,21 & 35189,51 & 38347,21 \\
-      B5 & $2 \times 400$ & 728,84 & 0,84 & 4,46 & 0,92 & 4,60 & 39970,33 & 42164,64 \\
-      B6 & $2 \times 400$ & 660,32 & 0,84 & 4,46 & 0,92 & 4,60 & 35445,24 & 37497,51 \\
-      TBATG & $2 \times 4000$ & 4947,55 & 4,70 & 29,40 & - & - & 159053,75 & 0,00 \\
-      \SetCell[c=7]{c} Tổng tổn thất điện năng trong các TBA ($\Delta A_{\text{TBA}}$) & & & & & & & 423023,54 & 284700,59 \\
+      B5 & $2 \times 400$ & 728,81 & 0,84 & 4,46 & 0,92 & 4,60 & 39968,26 & 42162,50 \\
+      B6 & $2 \times 400$ & 660,33 & 0,84 & 4,46 & 0,92 & 4,60 & 35445,87 & 37498,16 \\
+      TBATG & $2 \times 4000$ & 4947,46 & 4,70 & 29,40 & - & - & 159050,95 & 0,00 \\
+      \SetCell[c=7]{c} Tổng tổn thất điện năng trong các TBA ($\Delta A_{\text{TBA}}$) & & & & & & & 423015,71 & 284695,20 \\
    \end{tblr}
 \end{table}
 
 \subsubsection*{2. Tính vốn đầu tư ($V$) và hàm chi phí quy đổi hàng năm ($Z$)}
-Chi phí đầu tư ban đầu cho các hạng mục thiết bị chính khác nhau giữa hai phương án (máy biến áp, cáp trung áp lộ kép tổng chiều dài $2 \times 1{,}455 = 2{,}91\text{ km}$, cáp hạ áp liên xưởng và máy cắt cao áp) được thống kê ở Bảng \ref{tab:von_dautu_2pa}.
+Chi phí đầu tư ban đầu cho các hạng mục thiết bị chính khác nhau giữa hai phương án (máy biến áp, cáp trung áp lộ kép tổng chiều dài $2 \times 1{,}485 = 2{,}97\text{ km}$, cáp hạ áp liên xưởng và máy cắt cao áp) được thống kê ở Bảng \ref{tab:von_dautu_2pa}.
 
-\begin{table}[H]
-   \centering
-   \caption{Tính toán vốn đầu tư xây dựng mạng điện cho Phương án 1 và Phương án 2}
-   \label{tab:von_dautu_2pa}
-   \begin{tblr}{
-      width = \textwidth,
-      colspec = {Q[c,m,0.65cm] X[l,m] Q[c,m,1.1cm] Q[c,m,1.45cm] Q[c,m,1.1cm] Q[c,m,1.8cm] Q[c,m,1.1cm] Q[c,m,1.8cm]},
-      colsep = 2pt,
-      cells = {font=\footnotesize},
-      hlines, vlines,
-      row{1} = {font=\footnotesize\bfseries, bg=gray!15, c},
-      row{20} = {font=\footnotesize\bfseries, bg=gray!10}
-   }
-      TT & Hạng mục thiết bị & ĐVT & Đơn giá (tr.đ) & SL PA1 & Tiền PA1 (tr.đ) & SL PA2 & Tiền PA2 (tr.đ) \\
-      1 & MBA trung gian $35/10{,}5\text{ kV}$ -- $4000\text{ kVA}$ & Máy & 650 & 2 & 1300,00 & 0 & 0,00 \\
-      2 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $1250\text{ kVA}$ & Máy & 305 & 2 & 610,00 & 0 & 0,00 \\
-      3 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $1000\text{ kVA}$ & Máy & 270 & 2 & 540,00 & 0 & 0,00 \\
-      4 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $630\text{ kVA}$ & Máy & 200 & 2 & 400,00 & 0 & 0,00 \\
-      5 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $560\text{ kVA}$ & Máy & 185 & 2 & 370,00 & 0 & 0,00 \\
-      6 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $400\text{ kVA}$ & Máy & 150 & 4 & 600,00 & 0 & 0,00 \\
-      7 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $1250\text{ kVA}$ & Máy & 340 & 0 & 0,00 & 2 & 680,00 \\
-      8 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $1000\text{ kVA}$ & Máy & 300 & 0 & 0,00 & 2 & 600,00 \\
-      9 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $630\text{ kVA}$ & Máy & 230 & 0 & 0,00 & 2 & 460,00 \\
-      10 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $560\text{ kVA}$ & Máy & 215 & 0 & 0,00 & 2 & 430,00 \\
-      11 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $400\text{ kVA}$ & Máy & 175 & 0 & 0,00 & 4 & 700,00 \\
-      12 & Cáp đồng XLPE $10\text{ kV}$ -- $3 \times 35\text{ mm}^2$ & km & 220 & 2,91 & 640,20 & 0 & 0,00 \\
-      13 & Cáp đồng XLPE $35\text{ kV}$ -- $3 \times 35\text{ mm}^2$ & km & 300 & 0 & 0,00 & 2,91 & 873,00 \\
-      14 & Cáp hạ áp PVC $3\times 95 + 50\text{ mm}^2$ (B2--PX5) & km & 130 & 0,095 & 12,35 & 0,095 & 12,35 \\
-      15 & Cáp hạ áp PVC $3\times 120 + 70\text{ mm}^2$ (B5--PX9) & km & 160 & 0,085 & 13,60 & 0,085 & 13,60 \\
-      16 & Cáp hạ áp PVC $3\times 150 + 70\text{ mm}^2$ (B6--PX8) & km & 195 & 0,065 & 12,68 & 0,065 & 12,68 \\
-      17 & Máy cắt cao áp $10\text{ kV}$ -- $1250\text{ A}$ (3AF 154-4) & Chiếc & 370 & 15 & 5550,00 & 0 & 0,00 \\
-      18 & Máy cắt cao áp $35\text{ kV}$ -- $1250\text{ A}$ (36GI-E16) & Chiếc & 520 & 2 & 1040,00 & 15 & 7800,00 \\
-      \SetCell[c=4]{c} Tổng vốn đầu tư ($V$) & & & & - & 11088,83 & - & 11581,63 \\
-   \end{tblr}
-\end{table}
+\begin{longtblr}[
+   caption = {Tính toán vốn đầu tư xây dựng mạng điện cho Phương án 1 và Phương án 2},
+   label = {tab:von_dautu_2pa}
+]{
+   width = \textwidth,
+   colspec = {Q[c,m,0.65cm] X[l,m] Q[c,m,1.1cm] Q[c,m,1.45cm] Q[c,m,1.1cm] Q[c,m,1.8cm] Q[c,m,1.1cm] Q[c,m,1.8cm]},
+   colsep = 2pt,
+   cells = {font=\footnotesize},
+   hlines, vlines,
+   rowhead = 1,
+   row{1} = {font=\footnotesize\bfseries, bg=gray!15, c},
+   row{20} = {font=\footnotesize\bfseries, bg=gray!10}
+}
+   TT & Hạng mục thiết bị & ĐVT & Đơn giá (tr.đ) & SL PA1 & Tiền PA1 (tr.đ) & SL PA2 & Tiền PA2 (tr.đ) \\
+   1 & MBA trung gian $35/10{,}5\text{ kV}$ -- $4000\text{ kVA}$ & Máy & 650 & 2 & 1300,00 & 0 & 0,00 \\
+   2 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $1250\text{ kVA}$ & Máy & 305 & 2 & 610,00 & 0 & 0,00 \\
+   3 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $1000\text{ kVA}$ & Máy & 270 & 2 & 540,00 & 0 & 0,00 \\
+   4 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $630\text{ kVA}$ & Máy & 200 & 2 & 400,00 & 0 & 0,00 \\
+   5 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $560\text{ kVA}$ & Máy & 185 & 2 & 370,00 & 0 & 0,00 \\
+   6 & MBA Đông Anh $10/0{,}4\text{ kV}$ -- $400\text{ kVA}$ & Máy & 150 & 4 & 600,00 & 0 & 0,00 \\
+   7 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $1250\text{ kVA}$ & Máy & 340 & 0 & 0,00 & 2 & 680,00 \\
+   8 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $1000\text{ kVA}$ & Máy & 300 & 0 & 0,00 & 2 & 600,00 \\
+   9 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $630\text{ kVA}$ & Máy & 230 & 0 & 0,00 & 2 & 460,00 \\
+   10 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $560\text{ kVA}$ & Máy & 215 & 0 & 0,00 & 2 & 430,00 \\
+   11 & MBA Đông Anh $35/0{,}4\text{ kV}$ -- $400\text{ kVA}$ & Máy & 175 & 0 & 0,00 & 4 & 700,00 \\
+   12 & Cáp đồng XLPE $10\text{ kV}$ -- $3 \times 35\text{ mm}^2$ & km & 220 & 2,97 & 653,40 & 0 & 0,00 \\
+   13 & Cáp đồng XLPE $35\text{ kV}$ -- $3 \times 35\text{ mm}^2$ & km & 300 & 0 & 0,00 & 2,97 & 891,00 \\
+   14 & Cáp hạ áp PVC $3\times 95 + 50\text{ mm}^2$ (B2--PX5) & km & 130 & 0,095 & 12,35 & 0,095 & 12,35 \\
+   15 & Cáp hạ áp PVC $3\times 120 + 70\text{ mm}^2$ (B5--PX9) & km & 160 & 0,085 & 13,60 & 0,085 & 13,60 \\
+   16 & Cáp hạ áp PVC $3\times 150 + 70\text{ mm}^2$ (B6--PX8) & km & 195 & 0,065 & 12,68 & 0,065 & 12,68 \\
+   17 & Máy cắt cao áp $10\text{ kV}$ -- $1250\text{ A}$ (3AF 154-4) & Chiếc & 370 & 15 & 5550,00 & 0 & 0,00 \\
+   18 & Máy cắt cao áp $35\text{ kV}$ -- $1250\text{ A}$ (36GI-E16) & Chiếc & 520 & 2 & 1040,00 & 15 & 7800,00 \\
+   \SetCell[c=4]{c} Tổng vốn đầu tư ($V$) & & & & - & 11102,03 & - & 11599,63 \\
+\end{longtblr}
 
 Hàm chi phí tính toán quy đổi hàng năm $Z$ được xác định theo công thức \cite{Quang}:
 \begin{equation}
@@ -1448,33 +1486,847 @@ Trong đó: hệ số khấu hao, vận hành cáp và trạm biến áp $a_{\te
       row{8} = {font=\small\bfseries, bg=gray!10}
    }
       Chỉ tiêu so sánh & Đơn vị & Phương án 1 (TBATG $35/10{,}5\text{ kV}$) & Phương án 2 (TPPTT $35\text{ kV}$) \\
-      Tổn thất điện năng trên cáp ($\Delta A_{\text{dây}}$) & kWh/năm & 53623,27 & 36317,72 \\
-      Tổn thất điện năng trong các TBA ($\Delta A_{\text{TBA}}$) & kWh/năm & 423023,54 & 284700,59 \\
-      Tổng tổn thất điện năng ($\Delta A$) & kWh/năm & 476646,81 & 321018,31 \\
-      Vốn đầu tư ban đầu ($V$) & triệu đồng & 11088,83 & 11581,63 \\
-      Chi phí khấu hao và thu hồi vốn $(a_{\text{vh}} + a_{\text{tc}})V$ & tr.đ/năm & 3326,65 & 3474,49 \\
-      Chi phí tổn thất điện năng hàng năm ($\Delta A \cdot c$) & tr.đ/năm & 726,89 & 489,55 \\
-      Hàm chi phí quy đổi hàng năm ($Z$) & tr.đ/năm & 4053,54 & \textbf{3964,04} \\
+      Tổn thất điện năng trên cáp ($\Delta A_{\text{dây}}$) & kWh/năm & 53979,60 & 36345,50 \\
+      Tổn thất điện năng trong các TBA ($\Delta A_{\text{TBA}}$) & kWh/năm & 423015,71 & 284695,20 \\
+      Tổng tổn thất điện năng ($\Delta A$) & kWh/năm & 476995,31 & 321040,70 \\
+      Vốn đầu tư ban đầu ($V$) & triệu đồng & 11102,03 & 11599,63 \\
+      Chi phí khấu hao và thu hồi vốn $(a_{\text{vh}} + a_{\text{tc}})V$ & tr.đ/năm & 3330,61 & 3479,89 \\
+      Chi phí tổn thất điện năng hàng năm ($\Delta A \cdot c$) & tr.đ/năm & 727,42 & 489,59 \\
+      Hàm chi phí quy đổi hàng năm ($Z$) & tr.đ/năm & 4058,03 & \textbf{3969,48} \\
    \end{tblr}
 \end{table}
 
 \textbf{Nhận xét và kết luận chọn phương án:}
 \begin{itemize}
-   \item \textbf{Về kinh tế:} Mặc dù vốn đầu tư ban đầu của Phương án 2 cao hơn Phương án 1 là $\Delta V = 492{,}80\text{ triệu đồng}$ (do 15 máy cắt và cáp $35\text{ kV}$ có đơn giá cao hơn cấp $10\text{ kV}$), nhưng nhờ loại bỏ hoàn toàn cấp biến áp trung gian $35/10{,}5\text{ kV}$ và giảm dòng điện trên cáp $3{,}5$ lần, Phương án 2 giảm được $155628{,}50\text{ kWh/năm}$ (giảm $32{,}7\%$) tổn thất điện năng, tiết kiệm $237{,}34\text{ triệu đồng/năm}$ tiền điện tổn thất (thời gian hoàn vốn tăng thêm chỉ $T_{\text{hv}} = \frac{492{,}80}{237{,}34} \approx 2{,}08\text{ năm} \ll T_{\text{tc}} = 5\text{ năm}$). Tổng chi phí quy đổi hàng năm của Phương án 2 nhỏ hơn Phương án 1 là $89{,}50\text{ triệu đồng/năm}$ ($Z_2 = 3964{,}04 < Z_1 = 4053{,}54\text{ tr.đ/năm}$).
+   \item \textbf{Về kinh tế:} Mặc dù vốn đầu tư ban đầu của Phương án 2 cao hơn Phương án 1 là $\Delta V = 497{,}60\text{ triệu đồng}$ (do 15 máy cắt và cáp $35\text{ kV}$ có đơn giá cao hơn cấp $10\text{ kV}$), nhưng nhờ loại bỏ hoàn toàn cấp biến áp trung gian $35/10{,}5\text{ kV}$ và giảm dòng điện trên cáp $3{,}5$ lần, Phương án 2 giảm được $155954{,}61\text{ kWh/năm}$ (giảm $32{,}7\%$) tổn thất điện năng, tiết kiệm $237{,}83\text{ triệu đồng/năm}$ tiền điện tổn thất (thời gian hoàn vốn tăng thêm chỉ $T_{\text{hv}} = \frac{497{,}60}{237{,}83} \approx 2{,}09\text{ năm} \ll T_{\text{tc}} = 5\text{ năm}$). Tổng chi phí quy đổi hàng năm của Phương án 2 nhỏ hơn Phương án 1 là $88{,}55\text{ triệu đồng/năm}$ ($Z_2 = 3969{,}48 < Z_1 = 4058{,}03\text{ tr.đ/năm}$).
    \item \textbf{Về kĩ thuật và vận hành:} Phương án 2 có sơ đồ đơn giản hơn (ít hơn một cấp điện áp trung gian), tổn thất điện áp mạng cao áp cực nhỏ ($\Delta U_{\text{sc},\max} = 0{,}023\%$), giảm diện tích đất xây dựng và khối lượng bảo dưỡng do không cần lắp đặt 2 MBA trung gian $4000\text{ kVA}$ ngoài trời.
 \end{itemize}
 Từ các phân tích trên, ta quyết định chọn \textbf{Phương án 2 (dùng Trạm phân phối trung tâm $35\text{ kV}$ dẫn sâu trực tiếp tới 6 TBAPX $35/0{,}4\text{ kV}$)} để tiến hành tính toán thiết kế chi tiết ở các mục tiếp theo.
 
-\section{Tính toán dây dẫn, ngắn mạch và lựa chọn thiết bị điện cao áp}
-\subsection{Chọn dây dẫn đường dây trên không 35 kV}
-Dùng dây AC treo trên không dài $11\text{ km}$, chọn theo mật độ dòng điện kinh tế $j_{\text{kt}}$ với $T_{\max} = 5000\text{ giờ}$, kiểm tra điều kiện phát nóng $I_{\text{cp}}$, độ bền cơ học và tổn thất điện áp $\Delta U$.
+\section{Tính toán chi tiết phương án đã chọn}
+
+\subsection{Chọn dây dẫn đường dây trên không 35 kV từ nguồn về TPPTT}
+Theo nhiệm vụ thiết kế, nguồn điện cung cấp cho Trạm phân phối trung tâm (TPPTT $35\text{ kV}$) của nhà máy là đường dây trên không lộ kép (2 mạch song song) xuất tuyến từ trạm biến áp khu vực, chiều dài $L = 11\text{ km}$, dùng dây nhôm lõi thép (AC), điện áp định mức $U_{\text{đm}} = 35\text{ kV}$, thời gian sử dụng công suất lớn nhất $T_{\max} = 5000\text{ giờ/năm}$.
+
+Phụ tải toàn nhà máy đặt tại thanh góp $35\text{ kV}$ của TPPTT (theo kết quả Chương 1, Bảng \ref{tab:tonghop_nhamay}) gồm $P_{\text{nm}} = 3417{,}69\text{ kW}$, $Q_{\text{nm}} = 3577{,}25\text{ kVAr}$ và $S_{\text{nm}} = 4947{,}46\text{ kVA}$.
+
+\begin{enumerate}
+   \item \textbf{Chọn tiết diện theo mật độ dòng điện kinh tế ($J_{\text{kt}}$):}
+   Vì đường dây cao áp $35\text{ kV}$ dài $11\text{ km}$ và có $T_{\max} = 5000\text{ giờ/năm}$, tiết diện dây được chọn theo mật độ dòng điện kinh tế. Tra bảng mật độ dòng điện kinh tế trong tài liệu \cite{Quang, SoTay} đối với dây nhôm lõi thép (AC) ở $T_{\max} = 3000 \div 5000\text{ giờ/năm}$, ta được $J_{\text{kt}} = 1{,}1\text{ A/mm}^2$.
+
+   Dòng điện làm việc bình thường trên mỗi mạch của đường dây lộ kép:
+   \begin{equation}
+      I_{\text{lv}} = \frac{S_{\text{nm}}}{2\sqrt{3}\cdot U_{\text{đm}}} = \frac{4947{,}46}{2\sqrt{3}\cdot 35} = 40{,}81\text{ A}
+   \end{equation}
+   Tiết diện kinh tế tính toán của mỗi dây dẫn:
+   \begin{equation}
+      F_{\text{kt}} = \frac{I_{\text{lv}}}{J_{\text{kt}}} = \frac{40{,}81}{1{,}1} = 37{,}10\text{ mm}^2
+   \end{equation}
+   Chọn dây nhôm lõi thép tiêu chuẩn có tiết diện gần nhất bảo đảm $F \ge F_{\text{kt}}$ và đồng thời có biên độ dự trữ tổn thất tốt trên tuyến dài $11\text{ km}$ là \textbf{AC-50} (thông số tra sổ tay \cite{SoTay}: tiết diện nhôm $50\text{ mm}^2$, $r_0 = 0{,}65\ \Omega/\text{km}$, $x_0 = 0{,}395\ \Omega/\text{km}$ ứng với khoảng cách trung bình hình học $D_{\text{tb}} \approx 2\text{ m}$, dòng điện cho phép lâu dài ở điều kiện tiêu chuẩn $25^\circ\text{C}$ là $I_{\text{cp}} = 210\text{ A}$).
+
+   \textit{Ghi chú so sánh với AC-35:} Nếu chọn AC-35 ($35\text{ mm}^2 < F_{\text{kt}}$, $r_0 = 0{,}85\ \Omega/\text{km}$), tổn thất điện năng hàng năm trên đường dây lộ kép dài $11\text{ km}$ là $\Delta A_{\text{AC-35}} = 318\,626{,}7\text{ kWh/năm}$, cao hơn AC-50 ($\Delta A_{\text{AC-50}} = 243\,655{,}7\text{ kWh/năm}$) tới $74\,971{,}0\text{ kWh/năm}$ (tương đương khoảng $114{,}33\text{ triệu đồng/năm}$). Do đó chọn dây \textbf{AC-50} là hợp lí hơn cả về kinh tế vận hành lẫn dự phòng phụ tải phát triển.
+
+   \item \textbf{Kiểm tra điều kiện độ bền cơ học và vầng quang:}
+   Theo quy phạm trang bị điện đối với đường dây trên không $35\text{ kV}$, tiết diện tối thiểu của dây nhôm lõi thép theo yêu cầu độ bền cơ học là $F_{\min,\text{cơ}} = 35\text{ mm}^2$. Dây \textbf{AC-50} có $F = 50\text{ mm}^2 > 35\text{ mm}^2$ nên thỏa mãn điều kiện độ bền cơ học và không xảy ra hiện tượng phóng điện vầng quang ở cấp điện áp $35\text{ kV}$.
+
+   \item \textbf{Kiểm tra điều kiện phát nóng lâu dài khi sự cố (đứt 1 mạch):}
+   Khi sự cố cắt 1 mạch, mạch còn lại mang toàn bộ phụ tải nhà máy:
+   \begin{equation}
+      I_{\text{sc}} = 2 \cdot I_{\text{lv}} = 2 \cdot 40{,}81 = 81{,}61\text{ A}
+   \end{equation}
+   Xét hệ số hiệu chỉnh theo nhiệt độ môi trường không khí Việt Nam $t_{\text{mt}} = 35^\circ\text{C}$ (nhiệt độ tiêu chuẩn $t_0 = 25^\circ\text{C}$, nhiệt độ phát nóng cho phép của dây trần nhôm $t_{\text{cp}} = 70^\circ\text{C}$):
+   \begin{equation}
+      k_1 = \sqrt{\frac{t_{\text{cp}} - t_{\text{mt}}}{t_{\text{cp}} - t_0}} = \sqrt{\frac{70 - 35}{70 - 25}} = 0{,}882
+   \end{equation}
+   Dòng điện cho phép đã hiệu chỉnh của dây AC-50:
+   \[
+      I_{\text{cp,hc}} = k_1 \cdot I_{\text{cp}} = 0{,}882 \cdot 210 = 185{,}2\text{ A} > I_{\text{sc}} = 81{,}61\text{ A} \quad (\text{Thỏa mãn})
+   \]
+
+   \item \textbf{Kiểm tra điều kiện tổn thất điện áp ($\Delta U$):}
+   Điện trở và điện kháng của 1 mạch đường dây trên không dài $L = 11\text{ km}$:
+   \begin{align*}
+      R_{\text{đd}} &= r_0 \cdot L = 0{,}65 \cdot 11 = 7{,}150\ \Omega \\
+      X_{\text{đd}} &= x_0 \cdot L = 0{,}395 \cdot 11 = 4{,}345\ \Omega
+   \end{align*}
+   \begin{itemize}
+      \item \textit{Chế độ làm việc bình thường (2 mạch song song, mỗi mạch truyền $P_{\text{nm}}/2$ và $Q_{\text{nm}}/2$):}
+      \[
+         \Delta U_{\text{bt}} = \frac{\dfrac{P_{\text{nm}}}{2}R_{\text{đd}} + \dfrac{Q_{\text{nm}}}{2}X_{\text{đd}}}{U_{\text{đm}}} = \frac{1708{,}85 \cdot 7{,}150 + 1788{,}63 \cdot 4{,}345}{35} = 571{,}14\text{ V}
+      \]
+      \[
+         \Delta U_{\text{bt}}\% = \frac{571{,}14}{35000} \cdot 100\% = 1{,}63\% < \Delta U_{\text{cp,bt}} = 5\% \quad (\text{Thỏa mãn})
+      \]
+      \item \textit{Chế độ sự cố (đứt 1 mạch, 1 mạch truyền toàn bộ $P_{\text{nm}}$ và $Q_{\text{nm}}$):}
+      \[
+         \Delta U_{\text{sc}} = \frac{P_{\text{nm}}R_{\text{đd}} + Q_{\text{nm}}X_{\text{đd}}}{U_{\text{đm}}} = \frac{3417{,}69 \cdot 7{,}150 + 3577{,}25 \cdot 4{,}345}{35} = 1142{,}28\text{ V}
+      \]
+      \[
+         \Delta U_{\text{sc}}\% = \frac{1142{,}31}{35000} \cdot 100\% = 3{,}26\% < \Delta U_{\text{cp,sc}} = 10\% \quad (\text{Thỏa mãn})
+      \]
+   \end{itemize}
+\end{enumerate}
+
+Vậy đường dây trên không $35\text{ kV}$ cấp điện từ trạm biến áp khu vực về TPPTT của nhà máy được chọn là đường dây lộ kép dùng dây \textbf{AC-50} ($2 \times 3\text{ dây AC-50}$, tổng hợp thông số ở Bảng \ref{tab:thongso_ac50}).
+
+\begin{table}[ht]
+   \centering
+   \caption{Thông số kĩ thuật và kết quả kiểm tra đường dây trên không 35 kV từ nguồn về TPPTT}
+   \label{tab:thongso_ac50}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[l,m,2.6cm] Q[c,m,1.4cm] Q[c,m,1.4cm] Q[c,m,1.4cm] Q[c,m,1.4cm] Q[c,m,1.6cm] Q[c,m,1.5cm] Q[c,m,1.5cm]},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Đường dây & Loại dây & {$L$\\(km)} & {$r_0$\\($\Omega$/km)} & {$x_0$\\($\Omega$/km)} & {$R_{\text{đd}}$ / $X_{\text{đd}}$\\($\Omega$/1 mạch)} & {$I_{\text{sc}}$ / $I_{\text{cp,hc}}$\\(A)} & {$\Delta U_{\text{bt}}$ / $\Delta U_{\text{sc}}$\\(\%)} \\
+      Nguồn -- TPPTT (lộ kép) & AC-50 & 11,0 & 0,65 & 0,395 & 7,150 / 4,345 & 81,61 / 185,2 & 1,63 / 3,26 \\
+   \end{tblr}
+\end{table}
+
+\subsection{Lựa chọn sơ đồ trạm phân phối trung tâm (TPPTT) và các TBAPX}
+
+\subsubsection*{1. Sơ đồ nguyên lí Trạm phân phối trung tâm (TPPTT 35 kV)}
+Trạm phân phối trung tâm là đầu mối nhận điện từ hệ thống điện quốc gia ($35\text{ kV}$) và phân phối đến toàn bộ 6 trạm biến áp phân xưởng. Do phần lớn phụ tải của nhà máy thuộc hộ tiêu thụ loại I (6/9 phân xưởng, chiếm $90{,}1\%$ tổng công suất biểu kiến), sơ đồ nối dây của TPPTT phải bảo đảm tính liên tục cung cấp điện, an toàn, linh hoạt khi thao tác, bảo dưỡng và dễ cô lập sự cố.
+
+Theo đó, ta lựa chọn \textbf{sơ đồ một hệ thống thanh góp $35\text{ kV}$ có phân đoạn bằng máy cắt} với cấu hình thiết bị như sau (Hình \ref{fig:sodo_tpptt}):
+\begin{itemize}
+   \item Hai lộ đường dây trên không $35\text{ kV}$ (Lộ 1, Lộ 2 -- dây AC-50) đi vào hai phân đoạn thanh góp \textbf{TG1} và \textbf{TG2}. Trên mỗi lộ nguồn vào trang bị: chống sét van (\textbf{CSV}) bảo vệ quá điện áp khí quyển lan truyền từ đường dây vào trạm, dao cách ly (\textbf{CL}), máy biến dòng điện (\textbf{BI}) đo lường -- bảo vệ rơ-le và máy cắt tổng (\textbf{MC1}, \textbf{MC2} -- loại 36GI-E16 của Schneider).
+   \item Hai phân đoạn thanh góp TG1 và TG2 liên lạc qua máy cắt phân đoạn (\textbf{MC$_{\text{PĐ}}$} -- loại 36GI-E16) có trang bị thiết bị tự động đóng nguồn dự phòng (ATS). Ở chế độ vận hành bình thường, MC$_{\text{PĐ}}$ có thể mở (hai phân đoạn làm việc độc lập để giảm dòng ngắn mạch) hoặc đóng tùy yêu cầu vận hành; khi mất 1 lộ nguồn, MC tổng lộ sự cố cắt và MC$_{\text{PĐ}}$ tự động đóng để cấp điện liên tục cho toàn bộ nhà máy.
+   \item Trên mỗi phân đoạn thanh góp đặt một bộ máy biến điện áp đo lường (\textbf{BU}) nối sao -- sao -- tam giác hở (giám sát điện áp và phát tín hiệu báo chạm đất 1 pha ở mạng trung tính cách điện $35\text{ kV}$) và bộ chống sét van thanh góp.
+   \item Phía xuất tuyến gồm \textbf{12 lộ cáp ngầm $35\text{ kV}$} (Cu/XLPE $3 \times 35\text{ mm}^2$) chia đều sang 2 phân đoạn (6 lộ trên TG1 và 6 lộ trên TG2) để cấp theo sơ đồ hình tia lộ kép tới 6 TBAPX (mỗi TBAPX nhận 1 mạch từ TG1 và 1 mạch từ TG2). Mỗi lộ xuất tuyến được bảo vệ bằng 1 máy cắt (\textbf{MC} -- loại 36GI-E16) và 1 bộ biến dòng (\textbf{BI}). Tổng cộng toàn trạm sử dụng đúng \textbf{15 máy cắt $35\text{ kV}$ 36GI-E16} (đồng nhất với Bảng \ref{tab:chon_mc_pa2} và Bảng \ref{tab:von_dautu_2pa}).
+\end{itemize}
+
+\begin{figure}[htbp]
+   \centering
+   \begin{tikzpicture}[x=1mm, y=1mm, >=Stealth]
+      % --- Định nghĩa macro vẽ máy cắt (ô vuông nhỏ) và dao cách ly ---
+      \newcommand{\drawMC}[3]{% (x, y, label)
+         \filldraw[fill=white, draw=black, line width=0.65pt] (#1-1.5,#2-1.5) rectangle (#1+1.5,#2+1.5);
+         \draw[line width=0.4pt] (#1-1.5,#2-1.5) -- (#1+1.5,#2+1.5);
+         \node[right, font=\tiny] at (#1+1.7,#2) {#3};
+      }
+      \newcommand{\drawCL}[2]{% (x, y) vertical disconnector
+         \draw[fill=white] (#1,#2+1.1) circle[radius=0.55mm];
+         \draw[fill=white] (#1,#2-1.1) circle[radius=0.55mm];
+         \draw[line width=0.65pt] (#1,#2-1.1) -- (#1+1.6,#2+0.8);
+      }
+      \newcommand{\drawBI}[2]{% (x, y) vertical CT symbol
+         \draw[line width=0.55pt] (#1,#2+0.6) circle[radius=0.9mm];
+         \draw[line width=0.55pt] (#1,#2-0.6) circle[radius=0.9mm];
+      }
+      \newcommand{\drawCSV}[2]{% (x, y) surge arrester pointing down-right or left
+         \draw[line width=0.5pt] (#1,#2) -- (#1+3.2,#2) -- (#1+3.2,#2-2.0);
+         \draw[fill=white, line width=0.5pt] (#1+2.2,#2-2.0) rectangle (#1+4.2,#2-4.8);
+         \draw[line width=0.5pt] (#1+3.2,#2-4.8) -- (#1+3.2,#2-6.2);
+         \draw[line width=0.5pt] (#1+2.0,#2-6.2) -- (#1+4.4,#2-6.2);
+         \draw[line width=0.45pt] (#1+2.4,#2-6.8) -- (#1+4.0,#2-6.8);
+         \draw[line width=0.4pt] (#1+2.8,#2-7.4) -- (#1+3.6,#2-7.4);
+         \node[right, font=\fontsize{4.5pt}{5pt}\selectfont] at (#1+4.4,#2-3.4) {CSV};
+      }
+
+      % --- Nhãn nguồn phía trên ---
+      \node[font=\scriptsize\bfseries, align=center] at (75, 86) {Từ Trạm biến áp khu vực $35\text{ kV}$ -- Đường dây trên không lộ kép AC-50 ($L = 11\text{ km}$)};
+      \draw[line width=0.7pt, ->] (35, 82) -- (35, 76);
+      \draw[line width=0.7pt, ->] (115, 82) -- (115, 76);
+      \node[left, font=\scriptsize] at (34, 79) {Lộ 1};
+      \node[right, font=\scriptsize] at (116, 79) {Lộ 2};
+
+      % --- Hai lộ vào 35 kV ---
+      \draw[line width=0.7pt] (35, 76) -- (35, 50);
+      \draw[line width=0.7pt] (115, 76) -- (115, 50);
+      \drawCSV{35}{73}
+      \drawCSV{115}{73}
+      \drawCL{35}{68}
+      \node[left, font=\tiny] at (33.5, 68) {CL1};
+      \drawCL{115}{68}
+      \node[left, font=\tiny] at (113.5, 68) {CL2};
+      \drawBI{35}{62.5}
+      \node[left, font=\tiny] at (33.3, 62.5) {BI1};
+      \drawBI{115}{62.5}
+      \node[left, font=\tiny] at (113.3, 62.5) {BI2};
+      \drawMC{35}{56.5}{MC1}
+      \drawMC{115}{56.5}{MC2}
+
+      % --- Thanh góp 35 kV phân đoạn TG1 và TG2 ---
+      \draw[line width=2.0pt, blue!75!black] (4, 50) -- (67, 50);
+      \draw[line width=2.0pt, blue!75!black] (83, 50) -- (146, 50);
+      \node[above, font=\scriptsize\bfseries, text=blue!75!black] at (13, 51.0) {TG1 ($35\text{ kV}$)};
+      \node[above, font=\scriptsize\bfseries, text=blue!75!black] at (137, 51.0) {TG2 ($35\text{ kV}$)};
+
+      % --- Máy cắt phân đoạn ---
+      \draw[line width=0.7pt] (67, 50) -- (83, 50);
+      \filldraw[fill=white, draw=black, line width=0.65pt] (73.5,48.5) rectangle (76.5,51.5);
+      \draw[line width=0.4pt] (73.5,48.5) -- (76.5,51.5);
+      \node[above, font=\tiny\bfseries] at (75, 52.0) {MC$_{\text{PĐ}}$};
+      \node[below, font=\fontsize{4.8pt}{5.5pt}\selectfont, text=red!70!black] at (75, 48.0) {(ATS)};
+
+      % --- BU trên mỗi phân đoạn thanh góp ---
+      \foreach \bx/\lbl in {62/BU1, 88/BU2} {
+         \draw[line width=0.55pt] (\bx, 50) -- (\bx, 58);
+         \draw[fill=white, line width=0.55pt] (\bx, 59.5) circle[radius=1.5mm];
+         \draw[fill=white, line width=0.55pt] (\bx, 61.5) circle[radius=1.5mm];
+         \node[above, font=\tiny] at (\bx, 63.3) {\lbl};
+      }
+
+      % --- Khung bao nhà phân phối 35 kV TPPTT ---
+      \draw[dashed, red!65!black, line width=0.6pt] (2, 23) rectangle (148, 75.2);
+      \node[anchor=south, font=\fontsize{5.5pt}{6pt}\selectfont\bfseries, text=red!70!black, fill=white, inner sep=1pt, align=center] at (75, 23.6) {TPPTT $35\text{ kV}$\\(15 MC 36GI-E16)};
+
+      % --- 6 lộ ra từ TG1 ---
+      \foreach \x/\name/\len in {9/B1/405, 19.5/B2/365, 30/B3/240, 40.5/B4/105, 51/B5/195, 61.5/B6/175} {
+         \draw[line width=0.6pt] (\x, 50) -- (\x, 17);
+         \drawMC{\x}{42}{}
+         \drawBI{\x}{34}
+         \draw[line width=0.6pt, ->] (\x, 19) -- (\x, 14);
+         \node[below, font=\tiny\bfseries, align=center] at (\x, 13.8) {\name\\[-1pt]{\fontsize{4.3pt}{4.8pt}\selectfont (M1)}};
+      }
+
+      % --- 6 lộ ra từ TG2 ---
+      \foreach \x/\name/\len in {88.5/B1/405, 99/B2/365, 109.5/B3/240, 120/B4/105, 130.5/B5/195, 141/B6/175} {
+         \draw[line width=0.6pt] (\x, 50) -- (\x, 17);
+         \drawMC{\x}{42}{}
+         \drawBI{\x}{34}
+         \draw[line width=0.6pt, ->] (\x, 19) -- (\x, 14);
+         \node[below, font=\tiny\bfseries, align=center] at (\x, 13.8) {\name\\[-1pt]{\fontsize{4.3pt}{4.8pt}\selectfont (M2)}};
+      }
+
+      % --- Chú thích cáp xuất tuyến phía dưới ---
+      \draw[line width=0.45pt, gray!70!black] (7, 7) -- (143, 7);
+      \node[below, font=\scriptsize, align=center] at (75, 6.5) {12 lộ cáp ngầm Cu/XLPE $35\text{ kV}$ ($3\times 35\text{ mm}^2$) đi lộ kép tới 6 TBAPX (B1--B6); mỗi trạm nhận 1 mạch từ TG1 (M1) và 1 mạch từ TG2 (M2)};
+   \end{tikzpicture}
+   \caption{Sơ đồ nguyên lí Trạm phân phối trung tâm (TPPTT $35\text{ kV}$) của nhà máy}
+   \label{fig:sodo_tpptt}
+\end{figure}
+
+\subsubsection*{2. Sơ đồ nguyên lí các Trạm biến áp phân xưởng (TBAPX $35/0{,}4\text{ kV}$)}
+Cả 6 trạm biến áp phân xưởng (B1--B6) đều cấp điện cho hộ tiêu thụ loại I nên đều có cấu trúc \textbf{trạm 2 máy biến áp làm việc song song}, sử dụng sơ đồ nối dây điển hình như Hình \ref{fig:sodo_tbapx}:
+\begin{itemize}
+   \item \textbf{Phía cao áp $35\text{ kV}$:} Mỗi MBA nhận một lộ cáp ngầm $35\text{ kV}$ độc lập từ hai phân đoạn thanh góp khác nhau của TPPTT (một mạch từ TG1, một mạch từ TG2). Do dung lượng mỗi MBA không lớn ($S_{\text{đmB}} = 400 \div 1250\text{ kVA} \le 1600\text{ kVA}$), phía cao áp không đặt máy cắt đắt tiền mà dùng \textbf{bộ cầu dao cách ly (CL) kết hợp cầu chì cao áp (CC)} để đóng cắt khi không tải và bảo vệ ngắn mạch MBA; trước MBA đặt chống sét van (\textbf{CSV}) bảo vệ quá điện áp.
+   \item \textbf{Phía hạ áp $0{,}4\text{ kV}$:} Sử dụng sơ đồ \textbf{một hệ thống thanh góp $0{,}4\text{ kV}$ có phân đoạn} liên lạc qua aptomat phân đoạn (\textbf{ATM$_{\text{PĐ}}$} có khóa liên động/ATS). Đầu ra mỗi MBA qua aptomat tổng (\textbf{ATM1}, \textbf{ATM2}) cấp vào từng phân đoạn TG1, TG2. Từ hai phân đoạn hạ áp, các aptomat nhánh cấp điện cho các tủ phân phối phân xưởng chính (hộ loại I). Riêng ba trạm \textbf{B2, B5, B6} có thêm lộ cáp ngầm hạ áp cấp cho các phân xưởng hộ loại III liền kề (PX5, PX9, PX8).
+\end{itemize}
+
+Cấu hình chi tiết của từng TBAPX được tổng hợp tại Bảng \ref{tab:cauhinh_tbapx}.
+
+\begin{figure}[htbp]
+   \centering
+   \begin{tikzpicture}[x=1mm, y=1mm, >=Stealth]
+      \newcommand{\drawCL}[2]{%
+         \draw[fill=white] (#1,#2+1.1) circle[radius=0.5mm];
+         \draw[fill=white] (#1,#2-1.1) circle[radius=0.5mm];
+         \draw[line width=0.65pt] (#1,#2-1.1) -- (#1+1.5,#2+0.8);
+      }
+      \newcommand{\drawCC}[2]{%
+         \filldraw[fill=white, draw=black, line width=0.6pt] (#1-1.0,#2-2.2) rectangle (#1+1.0,#2+2.2);
+         \draw[line width=0.55pt] (#1,#2-2.2) -- (#1,#2+2.2);
+      }
+      \newcommand{\drawATM}[4]{% (x, y, label, side)
+         \draw[line width=0.65pt] (#1-1.2,#2+1.2) -- (#1+1.2,#2-1.2);
+         \draw[line width=0.65pt] (#1+1.2,#2+1.2) -- (#1-1.2,#2-1.2);
+         \draw[fill=white] (#1,#2-1.6) circle[radius=0.45mm];
+         \draw[fill=white] (#1,#2+1.6) circle[radius=0.45mm];
+         \node[#4, font=\tiny] at (#1,#2) {\hspace{3.2mm}#3\hspace{3.2mm}};
+      }
+      \newcommand{\drawMBA}[3]{% (x, y, label)
+         \draw[fill=white, line width=0.7pt] (#1,#2+2.0) circle[radius=3.0mm];
+         \draw[fill=white, line width=0.7pt] (#1,#2-2.0) circle[radius=3.0mm];
+         \node[right, font=\scriptsize\bfseries] at (#1+3.5,#2) {#3};
+      }
+
+      % --- Hai lộ cáp 35 kV vào từ TPPTT ---
+      \draw[line width=0.7pt, ->] (35, 62) -- (35, 56);
+      \draw[line width=0.7pt, ->] (95, 62) -- (95, 56);
+      \node[above, font=\scriptsize] at (35, 62) {Cáp $35\text{ kV}$ từ TG1 -- TPPTT (M1)};
+      \node[above, font=\scriptsize] at (95, 62) {Cáp $35\text{ kV}$ từ TG2 -- TPPTT (M2)};
+
+      % --- Phần tử cao áp + MBA ---
+      \foreach \x/\num/\side in {35/1/right, 95/2/left} {
+         \draw[line width=0.7pt] (\x, 56) -- (\x, 21);
+         % CSV
+         \draw[line width=0.5pt] (\x, 53) -- (\x+4, 53) -- (\x+4, 51);
+         \draw[fill=white, line width=0.5pt] (\x+3.1, 51) rectangle (\x+4.9, 48.2);
+         \draw[line width=0.5pt] (\x+4, 48.2) -- (\x+4, 46.8);
+         \draw[line width=0.5pt] (\x+2.8, 46.8) -- (\x+5.2, 46.8);
+         \draw[line width=0.4pt] (\x+3.3, 46.2) -- (\x+4.7, 46.2);
+         \node[right, font=\tiny] at (\x+5.1, 49.6) {CSV\num};
+         % CL
+         \drawCL{\x}{47.5}
+         \node[left, font=\tiny] at (\x-1.4, 47.5) {CL\num};
+         % CC
+         \drawCC{\x}{41.2}
+         \node[left, font=\tiny] at (\x-1.4, 41.2) {CC\num};
+         % MBA
+         \drawMBA{\x}{32.5}{MBA \num}
+         % ATM tổng
+         \drawATM{\x}{24.5}{ATM\num}{\side}
+      }
+
+      % --- Thanh góp hạ áp 0,4 kV phân đoạn ---
+      \draw[line width=2.0pt, green!50!black] (12, 21) -- (58, 21);
+      \draw[line width=2.0pt, green!50!black] (72, 21) -- (118, 21);
+      \node[above, font=\scriptsize\bfseries, text=green!45!black] at (20, 21.8) {TG1 ($0{,}4\text{ kV}$)};
+      \node[above, font=\scriptsize\bfseries, text=green!45!black] at (110, 21.8) {TG2 ($0{,}4\text{ kV}$)};
+
+      % --- Aptomat phân đoạn hạ áp ---
+      \draw[line width=0.7pt] (58, 21) -- (72, 21);
+      \draw[line width=0.65pt] (63.8,22.2) -- (66.2,19.8);
+      \draw[line width=0.65pt] (66.2,22.2) -- (63.8,19.8);
+      \node[above, font=\tiny\bfseries] at (65, 22.8) {ATM$_{\text{PĐ}}$};
+      \node[below, font=\fontsize{4.8pt}{5.5pt}\selectfont, text=red!70!black] at (65, 19.5) {(ATS)};
+
+      % --- Khung bao TBAPX ---
+      \draw[dashed, blue!70!black, line width=0.6pt] (10, 11.8) rectangle (120, 56.5);
+      \node[anchor=north, font=\fontsize{5.8pt}{6.5pt}\selectfont\bfseries, text=blue!70!black, fill=white, inner sep=1pt] at (65, 55.6) {TBAPX $35/0{,}4\text{ kV}$ (B1--B6)};
+
+      % --- Các lộ hạ áp ra phân xưởng ---
+      \foreach \x/\lbl in {22/Lộ PX chính (1), 40/Lộ chiếu sáng, 90/Lộ PX chính (2), 108/PX loại III (nếu có)} {
+         \draw[line width=0.6pt] (\x, 21) -- (\x, 8);
+         \drawATM{\x}{14}{}{right}
+         \draw[line width=0.6pt, ->] (\x, 9) -- (\x, 6);
+         \node[below, font=\tiny, align=center] at (\x, 5.8) {\lbl};
+      }
+      \node[font=\tiny, text=gray!75!black] at (108, 0.2) {(B2$\to$PX5, B5$\to$PX9, B6$\to$PX8)};
+   \end{tikzpicture}
+   \caption{Sơ đồ nguyên lí điển hình Trạm biến áp phân xưởng (TBAPX $35/0{,}4\text{ kV}$ -- 2 MBA)}
+   \label{fig:sodo_tbapx}
+\end{figure}
+
+\begin{table}[H]
+   \centering
+   \caption{Tổng hợp cấu hình sơ đồ các Trạm biến áp phân xưởng (B1--B6)}
+   \label{tab:cauhinh_tbapx}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,1.1cm] Q[c,m,2.1cm] Q[c,m,2.2cm] Q[c,m,2.2cm] X[l,m]},
+      colsep = 2.5pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Trạm & {$n \times S_{\text{đmB}}$\\($35/0{,}4\text{ kV}$)} & Thiết bị phía $35\text{ kV}$ & Thiết bị phía $0{,}4\text{ kV}$ & Phụ tải cấp điện \\
+      B1 & $2 \times 1000\text{ kVA}$ & 2 bộ (CSV + CL + CC) & TG phân đoạn, ATM$_{\text{PĐ}}$ & PX1 (PX tiện cơ khí -- Loại I) \\
+      B2 & $2 \times 1250\text{ kVA}$ & 2 bộ (CSV + CL + CC) & TG phân đoạn, ATM$_{\text{PĐ}}$ & PX2 (Loại I) + cáp đi PX5 (Loại III) \\
+      B3 & $2 \times 560\text{ kVA}$ & 2 bộ (CSV + CL + CC) & TG phân đoạn, ATM$_{\text{PĐ}}$ & PX3 (PX lắp ráp 1 -- Loại I) \\
+      B4 & $2 \times 630\text{ kVA}$ & 2 bộ (CSV + CL + CC) & TG phân đoạn, ATM$_{\text{PĐ}}$ & PX4 (PX lắp ráp 2 -- Loại I) \\
+      B5 & $2 \times 400\text{ kVA}$ & 2 bộ (CSV + CL + CC) & TG phân đoạn, ATM$_{\text{PĐ}}$ & PX6 (Loại I) + cáp đi PX9 (Loại III) \\
+      B6 & $2 \times 400\text{ kVA}$ & 2 bộ (CSV + CL + CC) & TG phân đoạn, ATM$_{\text{PĐ}}$ & PX7 (Loại I) + cáp đi PX8 (Loại III) \\
+   \end{tblr}
+\end{table}
 
 \subsection{Chọn cáp cao áp trong nhà máy}
+Như đã chọn sơ bộ ở Bảng \ref{tab:chon_cap_pa2} (Mục 2.2.2), toàn bộ 6 tuyến cáp ngầm trung áp từ TPPTT $35\text{ kV}$ đến 6 TBAPX (B1--B6) đều dùng đồng bộ cáp đồng 3 lõi cách điện XLPE cấp $20/35(40{,}5)\text{ kV}$, đi lộ kép $2 \times (3 \times 35\text{ mm}^2)$ (trong đó $r_0 = 0{,}524\ \Omega/\text{km}$, $x_0 = 0{,}145\ \Omega/\text{km}$, dòng cho phép hiệu chỉnh $k_1 k_2 I_{\text{cp}} = 148{,}5\text{ A} > I_{\text{sc},\max} = 28{,}08\text{ A}$, tổn thất điện áp sự cố lớn nhất $\Delta U_{\text{sc},\max} = 0{,}023\% \ll 10\%$).
+
+Điều kiện ổn định nhiệt khi xảy ra ngắn mạch của các tuyến cáp này được kiểm tra ngay sau khi tính toán ngắn mạch ở Mục 2.3.4.
+
 \subsection{Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động}
-Với công suất nguồn vô cùng lớn và dung lượng ngắn mạch phía hạ áp TBA khu vực $S_N = 250\text{ MVA}$...
+
+\subsubsection*{1. Sơ đồ tính toán và thông số quy đổi}
+Theo yêu cầu thiết kế, nguồn điện có công suất vô cùng lớn và dung lượng ngắn mạch về phía hạ áp của trạm biến áp khu vực là $S_N = 250\text{ MVA}$ tại cấp điện áp định mức $U_{\text{đm}} = 35\text{ kV}$. Ta tiến hành tính toán ngắn mạch 3 pha đối xứng (dạng ngắn mạch nguy hiểm nhất) ở chế độ vận hành nặng nề nhất (máy cắt phân đoạn $\text{MC}_{\text{PĐ}}$ đóng, 2 lộ ĐDK AC-50 làm việc song song) để kiểm tra bảo đảm an toàn cho toàn bộ thiết bị.
+
+Các điểm ngắn mạch cần tính toán (minh họa trên Hình \ref{fig:sodo_nganmach_ca}):
+\begin{itemize}
+   \item \textbf{Điểm $N_1$:} Trên thanh góp $35\text{ kV}$ của TPPTT, dùng để kiểm tra máy cắt $35\text{ kV}$, thanh góp, sứ đỡ, dao cách ly và chống sét van.
+   \item \textbf{Các điểm $N_{21} \div N_{26}$:} Tại thanh cái phía cao áp $35\text{ kV}$ của 6 TBAPX (B1--B6), dùng để kiểm tra ổn định nhiệt cáp ngầm $35\text{ kV}$, cầu chì cao áp và dao cách ly các trạm.
+   \item \textbf{Các điểm $N_{31} \div N_{36}$:} Tại thanh cái phía hạ áp $0{,}4\text{ kV}$ của 6 TBAPX (B1--B6), dùng để kiểm tra khả năng cắt của aptomat tổng và aptomat phân đoạn hạ áp trong từng trạm.
+\end{itemize}
+
+\begin{figure}[htbp]
+   \centering
+   \begin{tikzpicture}[x=1mm, y=1mm, >=Stealth]
+      \node[left, font=\scriptsize\bfseries] at (12, 24) {HT};
+      \draw[line width=0.8pt] (15, 24) circle[radius=3.5mm];
+      \node[font=\tiny\bfseries] at (15, 24) {$\sim$};
+      \draw[line width=0.8pt] (18.5, 24) -- (52, 24);
+      \draw[line width=0.6pt] (18.5, 25.4) -- (52, 25.4);
+      \node[above, font=\tiny] at (35, 26) {ĐDK $2\times$AC-50, $11\text{ km}$};
+
+      \draw[line width=1.8pt, blue!75!black] (52, 18.5) -- (52, 29.5);
+      \node[above, font=\tiny\bfseries, text=blue!75!black] at (52, 30) {TPPTT $35\text{ kV}$};
+
+      \draw[line width=0.8pt] (52, 24) -- (92, 24);
+      \node[above, font=\tiny] at (72, 25) {Cáp XLPE $3\times 35\text{ mm}^2$};
+
+      \draw[fill=white, line width=0.7pt] (95, 24) circle[radius=3.0mm];
+      \draw[fill=white, line width=0.7pt] (99, 24) circle[radius=3.0mm];
+      \node[above, font=\tiny\bfseries] at (97, 27.8) {TBAPX B$i$};
+
+      \draw[line width=0.8pt] (102, 24) -- (122, 24);
+      \draw[line width=1.8pt, green!50!black] (122, 18.5) -- (122, 29.5);
+      \node[above, font=\tiny\bfseries, text=green!45!black] at (122, 30) {TG $0{,}4\text{ kV}$};
+
+      \fill[black] (15, 7) circle[radius=1.0mm];
+      \draw[line width=0.7pt] (15, 7) -- (22, 7);
+      \draw[fill=white, line width=0.6pt] (22, 5.2) rectangle (32, 8.8);
+      \node[above, font=\tiny] at (27, 9.0) {$X_{\text{HT}}$};
+      \draw[line width=0.7pt] (32, 7) -- (38, 7);
+      \draw[fill=white, line width=0.6pt] (38, 5.2) rectangle (49, 8.8);
+      \node[above, font=\tiny] at (43.5, 9.0) {$Z_{\text{ĐDK}}$};
+      \draw[line width=0.7pt] (49, 7) -- (62, 7);
+      \draw[fill=white, line width=0.6pt] (62, 5.2) rectangle (75, 8.8);
+      \node[above, font=\tiny] at (68.5, 9.0) {$Z_{\text{cáp }i}$};
+      \draw[line width=0.7pt] (75, 7) -- (94, 7);
+      \draw[fill=white, line width=0.6pt] (94, 5.2) rectangle (108, 8.8);
+      \node[above, font=\tiny] at (101, 9.0) {$Z_{B,i}$};
+      \draw[line width=0.7pt] (108, 7) -- (122, 7);
+
+      \foreach \nx/\lbl in {55.5/$N_1$, 84.5/$N_{2i}$, 122/$N_{3i}$} {
+         \draw[red!80!black, line width=0.75pt] (\nx, 7) -- (\nx-1.2, 3.8) -- (\nx+0.8, 3.8) -- (\nx-0.5, 0.2);
+         \draw[-{Stealth[length=1.6mm]}, red!80!black, line width=0.7pt] (\nx-0.5, 1.0) -- (\nx-0.5, -0.5);
+         \node[right, font=\tiny\bfseries, text=red!80!black] at (\nx+0.5, 1.5) {\lbl};
+      }
+      \draw[dotted, gray!70!black] (52, 18.5) -- (55.5, 7);
+      \draw[dotted, gray!70!black] (92, 24) -- (84.5, 7);
+      \draw[dotted, gray!70!black] (122, 18.5) -- (122, 7);
+   \end{tikzpicture}
+   \caption{Sơ đồ nguyên lí và sơ đồ thay thế tính toán ngắn mạch mạng điện nhà máy}
+   \label{fig:sodo_nganmach_ca}
+\end{figure}
+
+Điện áp trung bình của lưới $35\text{ kV}$:
+\begin{equation}
+   U_{\text{tb}} = 1{,}05 \cdot U_{\text{đm}} = 1{,}05 \cdot 35 = 36{,}75\text{ kV}
+\end{equation}
+Điện kháng của hệ thống điện (quy đổi về cấp $35\text{ kV}$):
+\begin{equation}
+   X_{\text{HT}} = \frac{U_{\text{tb}}^2}{S_N} = \frac{36{,}75^2}{250} = 5{,}402\ \Omega
+\end{equation}
+Điện trở và điện kháng của đường dây trên không lộ kép AC-50 ($L = 11\text{ km}$, 2 mạch làm việc song song):
+\begin{equation}
+   R_{\text{ĐDK}} = \frac{r_0 \cdot L}{2} = \frac{0{,}65 \cdot 11}{2} = 3{,}575\ \Omega, \qquad
+   X_{\text{ĐDK}} = \frac{x_0 \cdot L}{2} = \frac{0{,}395 \cdot 11}{2} = 2{,}173\ \Omega
+\end{equation}
+Thông số điện trở và điện kháng của đường dây trên không và 6 tuyến cáp ngầm $35\text{ kV}$ được tổng hợp ở Bảng \ref{tab:thongso_day_nm}.
+
+\begin{table}[H]
+   \centering
+   \caption{Thông số điện trở và điện kháng của đường dây và cáp trung áp $35\text{ kV}$}
+   \label{tab:thongso_day_nm}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[l,m,2.7cm] Q[l,m,2.4cm] *{5}{X[c,m]}},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Tuyến đường dây / cáp & Loại dây / cáp & {$L$\\(km)} & {$r_0$\\($\Omega$/km)} & {$x_0$\\($\Omega$/km)} & {$R$\\($\Omega$)} & {$X$\\($\Omega$)} \\
+      Nguồn -- TPPTT (lộ kép) & $2\times$AC-50 & 11,000 & 0,650 & 0,395 & 3,575 & 2,173 \\
+      TPPTT -- B1 (1 mạch) & Cu/XLPE $3\times 35$ & 0,405 & 0,524 & 0,145 & 0,212 & 0,059 \\
+      TPPTT -- B2 (1 mạch) & Cu/XLPE $3\times 35$ & 0,365 & 0,524 & 0,145 & 0,191 & 0,053 \\
+      TPPTT -- B3 (1 mạch) & Cu/XLPE $3\times 35$ & 0,240 & 0,524 & 0,145 & 0,126 & 0,035 \\
+      TPPTT -- B4 (1 mạch) & Cu/XLPE $3\times 35$ & 0,105 & 0,524 & 0,145 & 0,055 & 0,015 \\
+      TPPTT -- B5 (1 mạch) & Cu/XLPE $3\times 35$ & 0,195 & 0,524 & 0,145 & 0,102 & 0,028 \\
+      TPPTT -- B6 (1 mạch) & Cu/XLPE $3\times 35$ & 0,175 & 0,524 & 0,145 & 0,092 & 0,025 \\
+   \end{tblr}
+\end{table}
+
+\subsubsection*{2. Tính toán dòng điện ngắn mạch tại $N_1$ và $N_{21} \div N_{26}$}
+Do mạng trung áp nhà máy ở xa nguồn, thành phần không chu kì tắt nhanh nên dòng ngắn mạch siêu quá độ bằng dòng ngắn mạch chu kì và dòng ngắn mạch xác lập ($I'' = I_{\text{ck}} = I_\infty = I_N$). Hệ số xung kích lấy $k_{\text{xk}} = 1{,}8$ theo \cite{Quang}.
+
+\begin{itemize}
+   \item \textbf{Ngắn mạch tại điểm $N_1$ (thanh góp $35\text{ kV}$ TPPTT):}
+   \begin{align*}
+      Z_{N1} &= \sqrt{R_{\text{ĐDK}}^2 + (X_{\text{HT}} + X_{\text{ĐDK}})^2}
+      = \sqrt{3{,}575^2 + (5{,}402 + 2{,}173)^2} = 8{,}376\ \Omega \\
+      I_{N1} &= \frac{U_{\text{tb}}}{\sqrt{3}\cdot Z_{N1}} = \frac{36{,}75}{\sqrt{3}\cdot 8{,}376} = 2{,}533\text{ kA} \\
+      S_{N1} &= \sqrt{3}\cdot U_{\text{tb}}\cdot I_{N1} = 161{,}24\text{ MVA} \\
+      i_{\text{xk},N1} &= 1{,}8\sqrt{2}\cdot I_{N1} = 1{,}8\sqrt{2}\cdot 2{,}533 = 6{,}448\text{ kA}
+   \end{align*}
+   \textit{(Lưu ý: Nếu $\text{MC}_{\text{PĐ}}$ mở và chỉ 1 lộ AC-50 cấp điện cho một phân đoạn thanh góp, tổng trở là $Z'_{N1} = \sqrt{7{,}150^2 + (5{,}402 + 4{,}345)^2} = 12{,}089\ \Omega \Rightarrow I'_{N1} = 1{,}755\text{ kA} < 2{,}533\text{ kA}$. Do đó ta dùng giá trị lớn nhất $I_{N1} = 2{,}533\text{ kA}$, $i_{\text{xk},N1} = 6{,}448\text{ kA}$ để kiểm tra bảo đảm an toàn tuyệt đối.)}
+
+   \item \textbf{Ngắn mạch tại các điểm $N_{2i}$ (phía cao áp $35\text{ kV}$ của 6 TBAPX):}
+   \begin{equation}
+      Z_{N2i} = \sqrt{(R_{\text{ĐDK}} + R_{\text{c}i})^2 + (X_{\text{HT}} + X_{\text{ĐDK}} + X_{\text{c}i})^2}
+   \end{equation}
+   \begin{equation}
+      I_{N2i} = \frac{U_{\text{tb}}}{\sqrt{3}\cdot Z_{N2i}}, \qquad
+      i_{\text{xk},N2i} = 1{,}8\sqrt{2}\cdot I_{N2i}
+   \end{equation}
+   Kết quả tính toán cho $N_1$ và $N_{21} \div N_{26}$ được tổng hợp ở Bảng \ref{tab:ketqua_nm_ca}.
+\end{itemize}
+
+\begin{table}[H]
+   \centering
+   \caption{Kết quả tính toán ngắn mạch phía cao áp $35\text{ kV}$ ($N_1$ và $N_{21} \div N_{26}$)}
+   \label{tab:ketqua_nm_ca}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,1.4cm] Q[l,m,2.6cm] *{6}{X[c,m]}},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Điểm NM & Vị trí & {$R_{\Sigma}$\\($\Omega$)} & {$X_{\Sigma}$\\($\Omega$)} & {$Z_N$\\($\Omega$)} & {$I_N$\\(kA)} & {$S_N$\\(MVA)} & {$i_{\text{xk}}$\\(kA)} \\
+      $N_1$ & Thanh góp TPPTT & 3,575 & 7,575 & 8,376 & 2,533 & 161,24 & 6,448 \\
+      $N_{21}$ & Phía $35\text{ kV}$ -- B1 & 3,787 & 7,633 & 8,521 & 2,490 & 158,49 & 6,338 \\
+      $N_{22}$ & Phía $35\text{ kV}$ -- B2 & 3,766 & 7,628 & 8,507 & 2,494 & 158,76 & 6,349 \\
+      $N_{23}$ & Phía $35\text{ kV}$ -- B3 & 3,701 & 7,610 & 8,462 & 2,507 & 159,61 & 6,383 \\
+      $N_{24}$ & Phía $35\text{ kV}$ -- B4 & 3,630 & 7,590 & 8,413 & 2,522 & 160,53 & 6,420 \\
+      $N_{25}$ & Phía $35\text{ kV}$ -- B5 & 3,677 & 7,603 & 8,446 & 2,512 & 159,91 & 6,395 \\
+      $N_{26}$ & Phía $35\text{ kV}$ -- B6 & 3,667 & 7,600 & 8,438 & 2,514 & 160,05 & 6,401 \\
+   \end{tblr}
+\end{table}
+
+\subsubsection*{3. Tính toán dòng điện ngắn mạch phía hạ áp $0{,}4\text{ kV}$ của 6 TBAPX ($N_{31} \div N_{36}$)}
+Áp dụng phương pháp tính ngắn mạch xa nguồn phía hạ áp \cite{Quang}, ta giả thiết điện áp phía cao áp $35\text{ kV}$ không đổi (bỏ qua tổng trở hệ thống và ĐDK quy đổi về phía $0{,}4\text{ kV}$, vốn chỉ khoảng $Z_{\text{HT+ĐDK,qđ}} = Z_{N1}\cdot(0{,}4/35)^2 \approx 1{,}09\text{ m}\Omega$, nhỏ hơn nhiều so với tổng trở MBA $Z_B = 8{,}44 \div 20{,}52\text{ m}\Omega$). Giả thiết này vừa đơn giản hóa tính toán vừa \textbf{thiên về an toàn} vì cho trị số dòng ngắn mạch $I_{N3}$ lớn hơn thực tế một chút khi chọn khả năng cắt cho aptomat tổng và aptomat phân đoạn.
+
+Với $n$ máy biến áp giống nhau làm việc song song (bỏ qua tổng trở nhỏ của đoạn thanh dẫn nội bộ trạm), điện trở và điện kháng quy về phía $0{,}4\text{ kV}$ (với $\Delta P_N$ tính bằng kW, $U_{\text{đmB}}$ bằng kV, $S_{\text{đmB}}$ bằng kVA, $U_N\%$ là giá trị phần trăm):
+\begin{equation}
+   R_B = \frac{\Delta P_N \cdot U_{\text{đmB}}^2}{n \cdot S_{\text{đmB}}^2}\cdot 10^6\ (\text{m}\Omega), \qquad
+   X_B = \frac{(U_N / 100) \cdot U_{\text{đmB}}^2}{n \cdot S_{\text{đmB}}}\cdot 10^6\ (\text{m}\Omega)
+\end{equation}
+\begin{equation}
+   Z_B = \sqrt{R_B^2 + X_B^2}, \qquad
+   I_{N3} = \frac{U_{\text{đm,ha}}}{\sqrt{3}\cdot Z_B} = \frac{400}{\sqrt{3}\cdot Z_B}\ (\text{kA})
+\end{equation}
+Kết quả tính toán cho chế độ vận hành 1 MBA (tách phân đoạn) và chế độ 2 MBA song song (đóng $\text{ATM}_{\text{PĐ}}$) được nêu tại Bảng \ref{tab:ketqua_nm_ha}.
+
+\begin{table}[H]
+   \centering
+   \caption{Kết quả tính toán ngắn mạch phía hạ áp $0{,}4\text{ kV}$ tại thanh cái 6 TBAPX}
+   \label{tab:ketqua_nm_ha}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,1.1cm] Q[c,m,1.7cm] *{5}{X[c,m]} Q[c,m,1.8cm]},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Trạm & {$S_{\text{đmB}}$\\(kVA)} & {$\Delta P_N$ / $U_N\%$\\(kW / \%)} & {$R_{B1}$\\($\text{m}\Omega$)} & {$X_{B1}$\\($\text{m}\Omega$)} & {$Z_{B1}$\\($\text{m}\Omega$)} & {$I_{N3}$ (1 MBA)\\(kA)} & {$I_{N3}$ (2 MBA)\\(kA)} \\
+      B1 & 1000 & 10,00 / 6,0 & 1,600 & 9,600 & 9,732 & 23,73 & 47,46 \\
+      B2 & 1250 & 13,90 / 6,5 & 1,423 & 8,320 & 8,441 & 27,36 & 54,72 \\
+      B3 & 560 & 5,47 / 5,0 & 2,791 & 14,286 & 14,556 & 15,87 & 31,73 \\
+      B4 & 630 & 6,21 / 5,5 & 2,503 & 13,968 & 14,191 & 16,27 & 32,55 \\
+      B5 & 400 & 4,60 / 5,0 & 4,600 & 20,000 & 20,522 & 11,25 & 22,51 \\
+      B6 & 400 & 4,60 / 5,0 & 4,600 & 20,000 & 20,522 & 11,25 & 22,51 \\
+   \end{tblr}
+\end{table}
+
+\subsubsection*{4. Kiểm tra ổn định nhiệt cáp trung áp và kiểm tra máy cắt $35\text{ kV}$}
+\begin{itemize}
+   \item \textbf{Kiểm tra ổn định nhiệt cáp ngầm $35\text{ kV}$ Cu/XLPE ($3 \times 35\text{ mm}^2$):}
+   Áp dụng công thức (5.33) trong \cite{Quang} với hệ số $\alpha = 6$ đối với cáp lõi đồng, thời gian quy đổi cắt ngắn mạch lưới trung áp $t_{\text{qđ}} = 0{,}5\text{ s}$ và lấy dòng ngắn mạch lớn nhất ngay đầu cáp ($I_\infty = I_{N1} = 2{,}533\text{ kA}$):
+   \begin{equation}
+      F_{\text{ôđn}} = \alpha \cdot I_\infty \cdot \sqrt{t_{\text{qđ}}} = 6 \cdot 2{,}533 \cdot \sqrt{0{,}5} = 10{,}75\text{ mm}^2 < F = 35\text{ mm}^2
+   \end{equation}
+   (Ngay cả khi tính bảo thủ với $\alpha = 7$ và $t_{\text{qđ}} = 1{,}0\text{ s}$, ta có $F_{\text{ôđn}} = 17{,}73\text{ mm}^2 < 35\text{ mm}^2$). Vậy toàn bộ 6 tuyến cáp ngầm $35\text{ kV}$ đã chọn đều \textbf{thỏa mãn} điều kiện ổn định nhiệt ngắn mạch.
+
+   \item \textbf{Kiểm tra máy cắt cao áp $35\text{ kV}$ SF$_6$ -- 36GI-E16 (Schneider, 15 máy tại TPPTT):}
+   Theo thông số tra Bảng 1-39 \cite{SoTay}, đối chiếu các điều kiện kiểm tra tại Bảng \ref{tab:kiemtra_mc_35}.
+\end{itemize}
+
+\begin{table}[H]
+   \centering
+   \caption{Bảng kiểm tra máy cắt $35\text{ kV}$ loại 36GI-E16 (Schneider) tại TPPTT}
+   \label{tab:kiemtra_mc_35}
+   \begin{tblr}{
+      width = 0.96\textwidth,
+      colspec = {X[l,m] Q[c,m,3.0cm] Q[c,m,3.0cm] Q[c,m,2.2cm]},
+      colsep = 3pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Điều kiện chọn và kiểm tra & Trị số tính toán & Thông số 36GI-E16 & Kết luận \\
+      Điện áp định mức: $U_{\text{đmMC}} \ge U_{\text{đm,m}}$ & $35\text{ kV}$ & $36\text{ kV}$ & Thỏa mãn \\
+      Dòng điện định mức: $I_{\text{đmMC}} \ge I_{\text{lv,max}}$ & $81{,}61\text{ A}$ & $1250\text{ A}$ & Thỏa mãn \\
+      Dòng cắt ngắn mạch: $I_{\text{cđm}} \ge I_{N1}$ & $2{,}533\text{ kA}$ & $16\text{ kA}$ & Thỏa mãn \\
+      Công suất cắt: $S_{\text{cđm}} \ge S_{N1}$ & $161{,}24\text{ MVA}$ & $997{,}66\text{ MVA}$ & Thỏa mãn \\
+      Ổn định động: $I_{\text{ôđđ}} \ge i_{\text{xk},N1}$ & $6{,}448\text{ kA}$ & $40\text{ kA}$ & Thỏa mãn \\
+      Ổn định nhiệt: $I_{\text{ôđn},3\text{s}} \ge I_{N1}\sqrt{t_{\text{qđ}}/3}$ & $1{,}034\text{ kA}$ & $16\text{ kA}$ & Thỏa mãn \\
+   \end{tblr}
+\end{table}
+
+\subsection{Lựa chọn các thiết bị phân phối điện khác và sơ đồ nguyên lí mạng cao áp}
+
+\subsubsection*{1. Thiết bị phân phối tại Trạm phân phối trung tâm (TPPTT $35\text{ kV}$)}
+\begin{itemize}
+   \item \textbf{Máy biến dòng điện (BI):} Chọn theo $U_{\text{đmBI}} \ge 35\text{ kV}$, $I_{1\text{đm}} \ge I_{\text{lv,max}}$, $I_{\text{ôđđ}} \ge i_{\text{xk},N1} = 6{,}448\text{ kA}$, $I_{\text{ôđn},1\text{s}} \ge I_{N1}\sqrt{t_{\text{qđ}}/1} = 1{,}791\text{ kA}$. Tra Bảng 1-26 \cite{SoTay} chọn loại hình trụ do Siemens chế tạo \textbf{4ME16} (đặt trên 2 lộ nguồn tỉ số $100/5\text{ A}$ với $I_{\text{lv,max}} = 81{,}61\text{ A}$, và trên 12 lộ cáp xuất tuyến tỉ số $50/5\text{ A}$ với $I_{\text{lv,max}} = 28{,}08\text{ A}$), tổng hợp tại Bảng \ref{tab:chon_bi_bu_csv}.
+   \item \textbf{Máy biến điện áp đo lường (BU):} Chọn loại máy biến điện áp 1 pha có cuộn tam giác hở báo chạm đất 1 pha trên mạng trung tính cách điện $35\text{ kV}$, tra Bảng 1-23 \cite{SoTay} chọn \textbf{НОМ-35} (mỗi phân đoạn thanh góp đặt 1 tổ 3 máy 1 pha nối $Y_0/Y_0/\Delta_{\text{hở}}$, tổng 6 máy).
+   \item \textbf{Chống sét van (CSV):} Tra Bảng 1-94 \cite{SoTay} chọn loại oxyt kim loại (MO) vỏ sứ do Siemens chế tạo \textbf{3EG5} (đặt 2 bộ bảo vệ trên 2 lộ đường dây $35\text{ kV}$ vào TPPTT và 12 bộ trước 12 MBA của 6 TBAPX).
+   \item \textbf{Dao cách ly lộ vào (CL1, CL2):} Tra Bảng 1-43 \cite{SoTay} chọn dao cách ly đặt trong nhà có dao tiếp địa \textbf{РВЗ-1/35/400} ($U_{\text{đm}} = 35\text{ kV}$, $I_{\text{đm}} = 400\text{ A} > 81{,}61\text{ A}$, $i_{\text{xk}} = 42\text{ kA} > 6{,}448\text{ kA}$, $I_{\text{ôđn},10\text{s}} = 10\text{ kA} > I_{N1}\sqrt{0{,}5/10} = 0{,}566\text{ kA}$).
+\end{itemize}
+
+\begin{table}[H]
+   \centering
+   \caption{Lựa chọn BI, BU và chống sét van $35\text{ kV}$ tại TPPTT \cite{SoTay}}
+   \label{tab:chon_bi_bu_csv}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[l,m,2.3cm] Q[c,m,2.0cm] Q[c,m,1.1cm] Q[c,m,2.85cm] X[l,m] Q[c,m,1.5cm]},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c}
+   }
+      Thiết bị & Mã hiệu & {$U_{\text{đm}}$\\(kV)} & Thông số chính & Kiểm tra ngắn mạch & Số lượng \\
+      BI lộ tổng (Lộ 1, 2) & 4ME16 (Siemens) & 36 & $100/5\text{ A}$; $U_{\text{xung}}=170\text{ kV}$ & $I_{\text{ôđđ}}=120\text{ kA}$; $I_{\text{ôđn},1\text{s}}=80\text{ kA}$ & 6 (2 bộ) \\
+      BI lộ ra (12 tuyến) & 4ME16 (Siemens) & 36 & $50/5\text{ A}$; $U_{\text{xung}}=170\text{ kV}$ & $I_{\text{ôđđ}}=120\text{ kA}$; $I_{\text{ôđn},1\text{s}}=80\text{ kA}$ & 36 (12 bộ) \\
+      BU thanh góp & НОМ-35 & 35 & {$35000/\sqrt{3}\text{ V}$\\$100/\sqrt{3}-100\text{ V}$; $150\text{ VA}$} & Báo chạm đất 1 pha ($\Delta_{\text{hở}}$) & 6 (2 tổ) \\
+      Chống sét van & 3EG5 (Siemens) & 36 & MO, vỏ sứ; $U_{\text{lv,max}}=45\text{ kV}$ & $I_{\text{phóng đm}}=10\text{ kA}$ & 2 bộ (TPPTT) \\
+   \end{tblr}
+\end{table}
+
+\begin{itemize}
+   \item \textbf{Thanh góp $35\text{ kV}$ và sứ đỡ trong nhà TPPTT:}
+   Với $I_{\text{lv,max}} = 81{,}61\text{ A}$, tra Phụ lục PL30 (Bảng 1-70 \cite{SoTay}) chọn thanh góp đồng hình chữ nhật cỡ \textbf{M$25 \times 3\text{ mm}^2$} ($F = 75\text{ mm}^2$, $I_{\text{cp}} = 340\text{ A}$ ở $25^\circ\text{C}$), đặt đứng ($K_1 = 1$), hiệu chỉnh nhiệt độ môi trường $35^\circ\text{C}$ ($K_2 = 0{,}88$ theo PL27):
+   \[
+      K_1 K_2 I_{\text{cp}} = 1 \cdot 0{,}88 \cdot 340 = 299{,}2\text{ A} > I_{\text{lv,max}} = 81{,}61\text{ A}
+   \]
+   Kiểm tra ổn định nhiệt: $F = 75\text{ mm}^2 > F_{\text{ôđn}} = 6 \cdot 2{,}533\sqrt{0{,}5} = 10{,}75\text{ mm}^2$ (thỏa mãn).
+
+   Kiểm tra ổn định động với khoảng cách giữa 2 sứ đỡ liền kề $l = 100\text{ cm}$ và khoảng cách giữa 2 pha kề nhau $a = 40\text{ cm}$ (công thức (5.27)--(5.29) \cite{Quang}):
+   \begin{align*}
+      F_{\text{tt}} &= 1{,}76 \cdot 10^{-2}\cdot \frac{l}{a}\cdot i_{\text{xk},N1}^2
+      = 1{,}76 \cdot 10^{-2}\cdot \frac{100}{40}\cdot 6{,}448^2 = 1{,}83\text{ kG} \\
+      M &= \frac{F_{\text{tt}}\cdot l}{10} = \frac{1{,}83 \cdot 100}{10} = 18{,}30\text{ kG}\cdot\text{cm} \\
+      W &= \frac{b h^2}{6} = \frac{2{,}5 \cdot 0{,}3^2}{6} = 0{,}0375\text{ cm}^3 \\
+      \sigma_{\text{tt}} &= \frac{M}{W} = \frac{18{,}30}{0{,}0375} = 488{,}0\text{ kG/cm}^2 < \sigma_{\text{cp}} = 1400\text{ kG/cm}^2 \quad (\text{Thỏa mãn})
+   \end{align*}
+   Chọn sứ đỡ đặt trong nhà cấp $35\text{ kV}$ từ Bảng 1-46 \cite{SoTay} loại \textbf{ОФ-35-375} ($U_{\text{đm}} = 35\text{ kV}$, điện áp phóng điện khô $110\text{ kV}$, lực phá hoại $F_{\text{ph}} = 375\text{ kG} \Rightarrow F_{\text{cp}} = 0{,}6 F_{\text{ph}} = 225\text{ kG} \gg F_{\text{tt}} = 1{,}83\text{ kG}$).
+\end{itemize}
+
+\subsubsection*{2. Thiết bị phân phối tại 6 Trạm biến áp phân xưởng (B1--B6)}
+\begin{itemize}
+   \item \textbf{Cầu chì cao áp $35\text{ kV}$:} Bảo vệ ngắn mạch cho từng MBA, chọn dòng định mức dây chảy theo dòng quá tải sự cố $I_{\text{cb}} = \frac{1{,}4 \cdot S_{\text{đmB}}}{\sqrt{3}\cdot 35}$. Tra Bảng 1-57 và Bảng 1-58 \cite{SoTay} chọn loại cầu chì ống đặt trong nhà \textbf{ПК-35} ($U_{\text{đm}} = 35\text{ kV}$, dòng cắt giới hạn $I_{N\max} = 3{,}5\text{ kA} > I_{N2,\max} = 2{,}522\text{ kA}$, công suất cắt $S_{\text{cắt}} = \sqrt{3}\cdot 35 \cdot 3{,}5 = 212{,}18\text{ MVA} > S_{N2,\max} = 160{,}53\text{ MVA}$).
+   \item \textbf{Dao cách ly cao áp $35\text{ kV}$:} Dùng đồng bộ loại \textbf{РВЗ-1/35/400} (Bảng 1-43 \cite{SoTay}: $U_{\text{đm}} = 35\text{ kV}$, $I_{\text{đm}} = 400\text{ A} \gg I_{\text{cb},\max} = 28{,}87\text{ A}$, $i_{\text{xk}} = 42\text{ kA} > 6{,}420\text{ kA}$, $I_{\text{ôđn},10\text{s}} = 10\text{ kA} > I_{N2,\max}\sqrt{0{,}5/10} = 0{,}564\text{ kA}$).
+   \item \textbf{Chống sét van $35\text{ kV}$:} Dùng đồng bộ loại \textbf{3EG5} (Siemens, Bảng 1-94 \cite{SoTay}).
+   \item \textbf{Aptomat tổng và aptomat phân đoạn phía hạ áp $0{,}4\text{ kV}$:} Chọn theo $I_{\text{đmA}} \ge I_{\text{lv,max}} = \frac{1{,}4\cdot S_{\text{đmB}}}{\sqrt{3}\cdot 0{,}4}$ và khả năng cắt $I_{\text{cđm}} \ge I_{N3}$ (Bảng \ref{tab:ketqua_nm_ha}). Tra Phụ lục PL17 \cite{Quang} chọn aptomat không khí 4 cực $415\text{ V}$ loại S do Clipsal chế tạo (dùng đồng bộ cho ATM1, ATM2 và $\text{ATM}_{\text{PĐ}}$ trong từng trạm).
+\end{itemize}
+
+Kết quả lựa chọn thiết bị cao áp và aptomat hạ áp cho cả 6 TBAPX được tổng hợp tại Bảng \ref{tab:tonghop_tb_tbapx}.
+
+\begin{table}[H]
+   \centering
+   \caption{Lựa chọn cầu chì $35\text{ kV}$, dao cách ly $35\text{ kV}$ và aptomat hạ áp $0{,}4\text{ kV}$ cho 6 TBAPX}
+   \label{tab:tonghop_tb_tbapx}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,0.9cm] Q[c,m,1.4cm] Q[c,m,1.3cm] Q[c,m,1.9cm] Q[c,m,2.0cm] Q[c,m,1.45cm] Q[c,m,2.1cm] Q[c,m,1.7cm]},
+      colsep = 1.6pt,
+      cells = {font=\footnotesize},
+      hlines, vlines,
+      row{1} = {font=\footnotesize\bfseries, bg=gray!15, c}
+   }
+      Trạm & {$n\times S_{\text{đmB}}$\\(kVA)} & {$I_{\text{cb},35\text{kV}}$\\(A)} & Cầu chì $35\text{ kV}$ (2 bộ) & DCL $35\text{ kV}$ (2 bộ) & {$I_{\text{lv,max HA}}$\\(A)} & ATM tổng \& PĐ ($0{,}4\text{ kV}$, 3 cái) & {$I_{\text{cđm}}$ / $I_{N3,\max}$\\(kA)} \\
+      B1 & $2\times 1000$ & 23,09 & ПК-35 ($40\text{ A}$) & РВЗ-1/35/400 & 2020,7 & S2500/F3 ($2500\text{ A}$) & 70 / 47,46 \\
+      B2 & $2\times 1250$ & 28,87 & ПК-35 ($40\text{ A}$) & РВЗ-1/35/400 & 2525,9 & S3200/F3 ($3200\text{ A}$) & 85 / 54,72 \\
+      B3 & $2\times 560$ & 12,93 & ПК-35 ($20\text{ A}$) & РВЗ-1/35/400 & 1131,6 & S1250/F3 ($1250\text{ A}$) & 55 / 31,73 \\
+      B4 & $2\times 630$ & 14,55 & ПК-35 ($20\text{ A}$) & РВЗ-1/35/400 & 1273,1 & S1600/F3 ($1600\text{ A}$) & 55 / 32,55 \\
+      B5 & $2\times 400$ & 9,24 & ПК-35 ($10\text{ A}$) & РВЗ-1/35/400 & 808,3 & S1000/F3 ($1000\text{ A}$) & 55 / 22,51 \\
+      B6 & $2\times 400$ & 9,24 & ПК-35 ($10\text{ A}$) & РВЗ-1/35/400 & 808,3 & S1000/F3 ($1000\text{ A}$) & 55 / 22,51 \\
+   \end{tblr}
+\end{table}
+
+\subsubsection*{3. Sơ đồ nguyên lí mạng điện cao áp toàn nhà máy}
+Tổng hợp toàn bộ các phần tử đã lựa chọn từ nguồn $35\text{ kV}$ qua TPPTT đến 6 TBAPX (B1--B6), sơ đồ nguyên lí cung cấp điện cao áp của toàn nhà máy được trình bày trên Hình \ref{fig:sodo_nguyenly_ca_daydu}.
+
+\begin{figure}[htbp]
+   \centering
+   \begin{tikzpicture}[x=1mm, y=1mm, >=Stealth]
+      \newcommand{\mcSym}[2]{%
+         \filldraw[fill=white, draw=black, line width=0.55pt] (#1-1.3,#2-1.3) rectangle (#1+1.3,#2+1.3);
+         \draw[line width=0.35pt] (#1-1.3,#2-1.3) -- (#1+1.3,#2+1.3);
+      }
+      \newcommand{\biSym}[2]{%
+         \draw[line width=0.45pt] (#1,#2+0.5) circle[radius=0.75mm];
+         \draw[line width=0.45pt] (#1,#2-0.5) circle[radius=0.75mm];
+      }
+      \newcommand{\clSym}[2]{%
+         \draw[fill=white] (#1,#2+0.9) circle[radius=0.42mm];
+         \draw[fill=white] (#1,#2-0.9) circle[radius=0.42mm];
+         \draw[line width=0.55pt] (#1,#2-0.9) -- (#1+1.3,#2+0.7);
+      }
+      \newcommand{\ccSym}[2]{%
+         \filldraw[fill=white, draw=black, line width=0.45pt] (#1-0.8,#2-1.7) rectangle (#1+0.8,#2+1.7);
+         \draw[line width=0.45pt] (#1,#2-1.7) -- (#1,#2+1.7);
+      }
+
+      \node[above, font=\scriptsize\bfseries] at (75, 108) {Nguồn $35\text{ kV}$ ($S_N=250\text{ MVA}$) -- Lộ kép AC-50 ($L=11\text{ km}$)};
+      \foreach \sx/\lbl in {42/Lộ 1, 108/Lộ 2} {
+         \draw[line width=0.7pt, ->] (\sx, 106) -- (\sx, 100);
+         \draw[line width=0.7pt] (\sx, 100) -- (\sx, 78);
+         \node[left, font=\tiny] at (\sx-1.5, 103) {\lbl};
+         \draw[line width=0.4pt] (\sx, 97) -- (\sx+3.2, 97) -- (\sx+3.2, 95);
+         \draw[fill=white, line width=0.4pt] (\sx+2.4, 95) rectangle (\sx+4.0, 92.6);
+         \draw[line width=0.4pt] (\sx+3.2, 92.6) -- (\sx+3.2, 91.5);
+         \draw[line width=0.4pt] (\sx+2.2, 91.5) -- (\sx+4.2, 91.5);
+         \node[right, font=\fontsize{4.2pt}{4.5pt}\selectfont] at (\sx+4.2, 93.8) {3EG5};
+         \clSym{\sx}{92}
+         \node[left, font=\fontsize{4.2pt}{4.5pt}\selectfont] at (\sx-1.2, 92) {РВЗ-1};
+         \biSym{\sx}{87.2}
+         \node[left, font=\fontsize{4.2pt}{4.5pt}\selectfont] at (\sx-1.2, 87.2) {4ME16};
+         \mcSym{\sx}{82.5}
+         \node[left, font=\fontsize{4.2pt}{4.5pt}\selectfont] at (\sx-1.6, 82.5) {36GI-E16};
+      }
+
+      \draw[line width=2.0pt, blue!75!black] (4, 78) -- (67, 78);
+      \draw[line width=2.0pt, blue!75!black] (83, 78) -- (146, 78);
+      \node[above, font=\tiny\bfseries, text=blue!75!black] at (16, 79) {TG1 -- M$25\times 3$ ($35\text{ kV}$)};
+      \node[above, font=\tiny\bfseries, text=blue!75!black] at (134, 79) {TG2 -- M$25\times 3$ ($35\text{ kV}$)};
+      \draw[line width=0.65pt] (67, 78) -- (83, 78);
+      \mcSym{75}{78}
+      \node[above, font=\tiny\bfseries] at (75, 80) {MC$_{\text{PĐ}}$};
+      \node[below, font=\fontsize{4.3pt}{4.6pt}\selectfont, text=red!70!black] at (75, 76.2) {36GI-E16 (ATS)};
+
+      \foreach \bx in {62, 88} {
+         \draw[line width=0.45pt] (\bx, 78) -- (\bx, 84.5);
+         \draw[fill=white, line width=0.45pt] (\bx, 85.8) circle[radius=1.3mm];
+         \draw[fill=white, line width=0.45pt] (\bx, 87.6) circle[radius=1.3mm];
+         \node[above, font=\fontsize{4.2pt}{4.5pt}\selectfont] at (\bx, 89.2) {НОМ-35};
+      }
+
+      \foreach \i/\cx/\name/\mba/\atm/\len/\fuse/\sub in {
+         1/14/B1/1000/S2500/405/40A/PX1,
+         2/38/B2/1250/S3200/365/40A/{PX2,5},
+         3/62/B3/560/S1250/240/20A/PX3,
+         4/88/B4/630/S1600/105/20A/PX4,
+         5/112/B5/400/S1000/195/10A/{PX6,9},
+         6/136/B6/400/S1000/175/10A/{PX7,8}
+      } {
+         \pgfmathsetmacro{\xa}{\cx - 5.5}
+         \pgfmathsetmacro{\xb}{\cx + 5.5}
+         \pgfmathsetmacro{\ta}{6.0 + (\i - 1)*9.2}
+         \pgfmathsetmacro{\tb}{86.5 + (\i - 1)*9.2}
+         \pgfmathsetmacro{\ya}{64 - (\i-1)*2.0}
+         \pgfmathsetmacro{\yb}{63 - (6-\i)*2.0}
+         \draw[line width=0.45pt] (\ta, 78) -- (\ta, \ya) -- (\xa, \ya) -- (\xa, 34);
+         \mcSym{\ta}{72}
+         \biSym{\ta}{67.2}
+
+         \draw[line width=0.45pt] (\tb, 78) -- (\tb, \yb) -- (\xb, \yb) -- (\xb, 34);
+         \mcSym{\tb}{72}
+         \biSym{\tb}{67.2}
+
+         \draw[dashed, blue!60!black, line width=0.4pt] (\cx-10.2, 14) rectangle (\cx+10.2, 46);
+         \node[above, font=\fontsize{4.3pt}{4.6pt}\selectfont\bfseries, text=blue!75!black, fill=white, inner sep=0.7pt] at (\cx, 46.2) {\name\ ($2\times\mba$)};
+
+         \foreach \px in {\xa, \xb} {
+            \clSym{\px}{42.5}
+            \ccSym{\px}{37.0}
+            \draw[fill=white, line width=0.55pt] (\px, 31.2) circle[radius=2.2mm];
+            \draw[fill=white, line width=0.55pt] (\px, 27.8) circle[radius=2.2mm];
+            \draw[line width=0.5pt] (\px, 25.6) -- (\px, 20.5);
+            \draw[line width=0.5pt] (\px-1.0,23.5) -- (\px+1.0,21.5);
+            \draw[line width=0.5pt] (\px+1.0,23.5) -- (\px-1.0,21.5);
+         }
+         \draw[line width=1.4pt, green!50!black] (\cx-9.0, 20.5) -- (\cx-1.8, 20.5);
+         \draw[line width=1.4pt, green!50!black] (\cx+1.8, 20.5) -- (\cx+9.0, 20.5);
+         \draw[line width=0.45pt] (\cx-1.8, 20.5) -- (\cx+1.8, 20.5);
+         \draw[line width=0.5pt] (\cx-0.8, 21.3) -- (\cx+0.8, 19.7);
+         \draw[line width=0.5pt] (\cx+0.8, 21.3) -- (\cx-0.8, 19.7);
+
+         \draw[line width=0.5pt, ->] (\cx-5.5, 20.5) -- (\cx-5.5, 11.5);
+         \draw[line width=0.5pt, ->] (\cx+5.5, 20.5) -- (\cx+5.5, 11.5);
+         \node[below, font=\fontsize{4.3pt}{4.8pt}\selectfont, align=center] at (\cx, 11.3) {\sub\\[-1pt]{\fontsize{4.0pt}{4.4pt}\selectfont \atm}};
+         \node[font=\fontsize{3.8pt}{4.2pt}\selectfont, text=gray!70!black] at (\cx, 16.5) {ПК-35 (\fuse)};
+      }
+
+      \draw[fill=gray!4, draw=black!45, line width=0.45pt] (3, -3.5) rectangle (147, 5.2);
+      \node[font=\fontsize{5.4pt}{6.6pt}\selectfont, align=center] at (75, 0.85) {
+         \textbf{TPPTT:} 15 MC 36GI-E16 ($36\text{ kV}$--$1250\text{ A}$), BI 4ME16, BU НОМ-35, CSV 3EG5, CL РВЗ-1/35/400, TG M$25\times 3$\\
+         \textbf{Cáp TA:} $12\times$(Cu/XLPE $3\times 35\text{ mm}^2$) \quad|\quad
+         \textbf{TBAPX:} CL РВЗ-1/35/400, CC ПК-35, CSV 3EG5, ATM Clipsal loại S
+      };
+   \end{tikzpicture}
+   \caption{Sơ đồ nguyên lí mạng điện cao áp $35\text{ kV}$ toàn nhà máy (Phương án 2 -- TPPTT dẫn sâu)}
+   \label{fig:sodo_nguyenly_ca_daydu}
+\end{figure}
 
 \section{Tính toán bù công suất phản kháng}
-Tính toán dung lượng bù $Q_{\text{bù}}$ để nâng hệ số công suất của toàn nhà máy đạt $\cos\varphi \ge 0{,}9$.
+
+\subsection{Xác định dung lượng bù và vị trí đặt thiết bị bù}
+Theo kết quả tính toán ở Chương 1 (Bảng \ref{tab:tonghop_nhamay}), hệ số công suất tự nhiên của toàn nhà máy trước khi bù là:
+\begin{equation}
+   \cos\varphi_1 = \frac{P_{\text{nm}}}{S_{\text{nm}}} = \frac{3417{,}69}{4947{,}46} = 0{,}69 \implies \tan\varphi_1 = \frac{Q_{\text{nm}}}{P_{\text{nm}}} = 1{,}047
+\end{equation}
+Giá trị này nhỏ hơn nhiều so với yêu cầu $\cos\varphi \ge 0{,}90$ của ngành điện, gây tốn kém tổn thất điện áp và tổn thất điện năng trên cả đường dây trên không $35\text{ kV}$ dài $11\text{ km}$ lẫn trong các TBAPX.
+
+Để bảo đảm hệ số công suất luôn đạt trên $0{,}90$ (kể cả sau khi tính đến lượng công suất phản kháng tiêu thụ trong các máy biến áp), ta chọn mục tiêu nâng hệ số công suất của từng trạm biến áp phân xưởng lên $\cos\varphi_2 = 0{,}92$ ($\tan\varphi_2 = 0{,}426$).
+
+Trong các thiết bị bù, \textbf{tụ điện bù tĩnh} có ưu điểm cấu tạo đơn giản, vốn đầu tư thấp, tổn thất tác dụng nhỏ ($\Delta P \approx 0{,}2 \div 0{,}5\%\,Q_b$), dễ đóng cắt tự động theo bậc bằng bộ điều khiển tự động \cite{Quang}. Do nhà máy có 6 TBAPX phân tán, phương án hợp lí nhất là \textbf{bù phân tán tại thanh cái hạ áp $0{,}4\text{ kV}$ của từng TBAPX} (chia đều sang hai phân đoạn TG1 và TG2), vừa giảm tổn thất trên ĐDK $35\text{ kV}$, cáp ngầm $35\text{ kV}$, vừa giảm dòng tải và tổn thất đồng trong cả 6 TBAPX.
+
+Dung lượng công suất phản kháng cần bù tại trạm biến áp phân xưởng thứ $i$ được xác định theo công thức (6.1) \cite{Quang}:
+\begin{equation}
+   Q_{\text{b}i} = P_{\text{trạm},i} \cdot (\tan\varphi_{1i} - \tan\varphi_2) = Q_{\text{trạm},i} - P_{\text{trạm},i} \cdot \tan\varphi_2
+\end{equation}
+(Tổng dung lượng cần bù trên thanh cái 6 trạm là $\sum_{i=1}^6 Q_{\text{b}i} = 2495{,}67\text{ kVAr}$; khi kể đến hệ số đồng thời $K_{\text{đt}} = 0{,}85$, tổng công suất phản kháng cần bù cho toàn nhà máy là $Q_{\text{b,nm}} = 3417{,}69\cdot(1{,}047 - 0{,}426) = 2122{,}39\text{ kVAr}$.)
+
+\subsection{Lựa chọn tụ bù và phân bố tại 6 TBAPX}
+Tra bảng thông số tụ bù ba pha điện áp $380\text{ V}$, tần số $50\text{ Hz}$ do hãng \textbf{DAE YEONG} chế tạo (Bảng 1-111, trang 134 \cite{SoTay} và Phụ lục PL34, trang 211 \cite{Quang}), ta chọn các bộ tụ bù tiêu chuẩn phân bố đối xứng trên 2 phân đoạn thanh cái hạ áp $0{,}4\text{ kV}$ của từng TBAPX (kết hợp bộ điều khiển bù tự động nhiều cấp để tránh bù thừa khi non tải). Kết quả tính chọn được tổng hợp ở Bảng \ref{tab:chon_tubu}.
+
+\textit{Lưu ý bảo vệ tủ bù:} Tại đầu vào mỗi cấp tụ bù đặt aptomat hoặc MCCB phối hợp với công tắc tơ chuyên dùng đóng cắt tụ, có dòng điện định mức thỏa mãn $I_{\text{đmA}} \ge 1{,}3 \cdot I_{\text{đm,tụ}}$ để chịu được dòng nạp và sóng hài bậc cao.
+
+\begin{table}[H]
+   \centering
+   \caption{Kết quả tính toán và lựa chọn tụ bù DAE YEONG ($380\text{ V}$ -- $50\text{ Hz}$, 3 pha) tại 6 TBAPX}
+   \label{tab:chon_tubu}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[c,m,0.9cm] *{4}{X[c,m]} Q[l,m,3.5cm] Q[c,m,1.35cm] Q[c,m,1.25cm] Q[c,m,1.15cm]},
+      colsep = 1.6pt,
+      cells = {font=\footnotesize},
+      hlines, vlines,
+      row{1} = {font=\footnotesize\bfseries, bg=gray!15, c},
+      row{8} = {font=\footnotesize\bfseries, bg=gray!10}
+   }
+      Trạm & {$P_{\text{trạm}}$\\(kW)} & {$Q_{\text{trạm}}$\\(kVAr)} & {$\cos\varphi_1$} & {$Q_{\text{b,tt}}$\\(kVAr)} & Mã hiệu và số lượng tụ chọn (chia đều TG1 / TG2) & {$Q_{\text{b,chọn}}$\\(kVAr)} & {$Q'_{\text{trạm}}$\\(kVAr)} & {$\cos\varphi_2$} \\
+      B1 & 845,77 & 1073,07 & 0,62 & 712,77 & $6 \times$ DLE-3H125K5T ($125\text{ kVAr}$) & 750 & 323,07 & 0,934 \\
+      B2 & 1147,37 & 1257,79 & 0,67 & 769,01 & $4 \times$ DLE-3H150K5T + $2 \times$ DLE-3H100K5T & 800 & 457,79 & 0,929 \\
+      B3 & 396,77 & 466,55 & 0,65 & 297,53 & $2 \times$ DLE-3H150K5T ($150\text{ kVAr}$) & 300 & 166,55 & 0,922 \\
+      B4 & 498,50 & 606,52 & 0,63 & 394,16 & $4 \times$ DLE-3H100K5T ($100\text{ kVAr}$) & 400 & 206,52 & 0,924 \\
+      B5 & 592,96 & 423,75 & 0,81 & 171,15 & $2 \times$ DLE-3H100K5T ($100\text{ kVAr}$) & 200 & 223,75 & 0,936 \\
+      B6 & 539,44 & 380,85 & 0,82 & 151,05 & $2 \times$ DLE-3H75K6T$^*$ ($75\text{ kVAr}$) & 150 & 230,85 & 0,919 \\
+      Tổng & 4020,81 & 4208,53 & - & 2495,67 & Tổng cộng 22 bộ tụ (1300 / 1300) & 2600 & 1608,53 & $\approx 0{,}93$ \\
+   \end{tblr}
+\end{table}
+{\footnotesize \textit{$^*$Ghi chú:} Mã hiệu \texttt{DLE-3H75K6T} lấy từ cột điện áp $380\text{ V}$ của Phụ lục PL34 \cite{Quang} ($Q_b = 75\text{ kVAr}$, $I_{\text{đm}} = 114{,}0\text{ A}$); các mã $100, 125, 150\text{ kVAr}$ lấy trực tiếp từ Bảng 1-111 \cite{SoTay} ($I_{\text{đm}}$ lần lượt là $151{,}9\text{ A}$, $189{,}9\text{ A}$ và $227{,}9\text{ A}$). Riêng trạm B6 sau bù đạt $\cos\varphi_2 = 0{,}919 \approx 0{,}92$, vẫn cao hơn yêu cầu $\ge 0{,}90$.}
+
+\subsection{Hiệu quả kinh tế -- kĩ thuật và kiểm tra thiết bị sau khi bù}
+Sau khi lắp đặt tổng dung lượng tụ bù $Q_{\text{b}\Sigma} = 2600\text{ kVAr}$ tại thanh cái $0{,}4\text{ kV}$ của 6 TBAPX (ứng với $K_{\text{đt}} = 0{,}85$ trên toàn nhà máy):
+\begin{align*}
+   Q'_{\text{nm}} &= 0{,}85 \cdot (4208{,}53 - 2600) = 1367{,}25\text{ kVAr} \\
+   S'_{\text{nm}} &= \sqrt{P_{\text{nm}}^2 + (Q'_{\text{nm}})^2} = \sqrt{3417{,}69^2 + 1367{,}25^2} = 3681{,}03\text{ kVA} \\
+   \cos\varphi'_{\text{nm}} &= \frac{P_{\text{nm}}}{S'_{\text{nm}}} = \frac{3417{,}69}{3681{,}03} = 0{,}928 \approx 0{,}93 > 0{,}90 \quad (\text{Đạt yêu cầu})
+\end{align*}
+
+Công suất biểu kiến $S'_{\text{trạm}}$ và mức giảm tổn thất điện năng hàng năm ($\tau = 3410{,}93\text{ giờ/năm}$) trên đường dây trên không $35\text{ kV}$, cáp ngầm $35\text{ kV}$ và tổn thất đồng trong 6 TBAPX được tổng hợp ở Bảng \ref{tab:hieuqua_sau_bu}.
+
+\begin{table}[H]
+   \centering
+   \caption{So sánh công suất biểu kiến và tổn thất điện năng hàng năm trước và sau khi bù}
+   \label{tab:hieuqua_sau_bu}
+   \begin{tblr}{
+      width = \textwidth,
+      colspec = {Q[l,m,2.4cm] *{5}{X[c,m]} Q[c,m,2.1cm]},
+      colsep = 2pt,
+      cells = {font=\small},
+      hlines, vlines,
+      row{1} = {font=\small\bfseries, bg=gray!15, c},
+      row{9} = {font=\small\bfseries, bg=gray!10}
+   }
+      Phần tử & {$S$ trước bù\\(kVA)} & {$S'$ sau bù\\(kVA)} & {$K'_{\text{tải}}$} & {$\Delta A$ trước bù\\(kWh/năm)} & {$\Delta A'$ sau bù\\(kWh/năm)} & {Tiết kiệm\\(kWh/năm)} \\
+      ĐDK $2\times$AC-50 & 4947,46 & 3681,03 & - & 243655,70 & 134881,20 & 108774,50 \\
+      6 tuyến cáp $35\text{ kV}$ & - & - & - & 1567,47 & 804,34 & 763,13 \\
+      TBAPX B1 (Cu) & 1366,31 & 905,37 & 0,45 & 31837,47 & 13979,20 & 17858,27 \\
+      TBAPX B2 (Cu) & 1702,50 & 1235,33 & 0,49 & 43975,62 & 23152,72 & 20822,90 \\
+      TBAPX B3 (Cu) & 612,45 & 430,31 & 0,38 & 11158,24 & 5508,38 & 5649,86 \\
+      TBAPX B4 (Cu) & 785,09 & 539,59 & 0,43 & 16447,30 & 7769,05 & 8678,25 \\
+      TBAPX B5 (Cu) & 728,81 & 633,77 & 0,79 & 26044,10 & 19694,55 & 6349,55 \\
+      TBAPX B6 (Cu) & 660,33 & 586,76 & 0,73 & 21379,76 & 16881,24 & 4498,52 \\
+      Tổng cộng & - & - & - & 396065,66 & 222670,68 & \textbf{173394,98} \\
+   \end{tblr}
+\end{table}
+
+Với giá điện sản xuất công nghiệp $c = 1525\text{ đ/kWh}$, việc bù công suất phản kháng giúp nhà máy tiết kiệm được:
+\begin{equation}
+   \Delta C_{\text{tk}} = 173\,394{,}98 \cdot 1525 \cdot 10^{-6} = 264{,}43\text{ triệu đồng/năm}
+\end{equation}
+\textbf{Kiểm tra thiết bị sau khi bù:} Việc lắp đặt tụ bù làm giảm dòng điện làm việc trên toàn bộ đường dây $35\text{ kV}$, cáp ngầm $35\text{ kV}$ và máy biến áp (từ $S_{\text{nm}} = 4947{,}46\text{ kVA}$ xuống $3681{,}03\text{ kVA}$, giảm $25{,}6\%$) trong khi không làm tăng dòng ngắn mạch. Vì vậy, tất cả các thiết bị đã lựa chọn ở Mục 2.3 (dây AC-50, cáp XLPE $35\text{ kV}$, 15 MC 36GI-E16, BI 4ME16, BU НОМ-35, CSV 3EG5, DCL РВЗ-1/35/400, CC ПК-35, thanh góp M$25\times 3$, sứ ОФ-35-375 và aptomat hạ áp Clipsal loại S) đều tiếp tục làm việc hoàn toàn an toàn và có thêm dự phòng khả năng tải.
 
 % =========================================================
 % CHƯƠNG 3

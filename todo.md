@@ -22,12 +22,12 @@ So sánh [main.tex](main.tex) với `Bài mẫu.pdf` (mục lục, danh sách b�
 - [x] Chọn tiết diện dây trung áp, hạ áp cho 2 phương án
 - [x] Chọn máy cắt cao áp sơ bộ cho 2 phương án (ABB 3AF 154-4 & Schneider 36GI-E16)
 - [x] 2.2.3 So sánh kinh tế – kỹ thuật: tổn thất điện năng trên dây và trong các TBA, vốn đầu tư V, tổng kết chi phí quy đổi Z → chọn Phương án 2 (TPPTT 35 kV dẫn sâu)
-- [ ] Chi tiết phương án chọn: chọn dây từ nguồn về TBATG/TPPTT, sơ đồ trạm trung tâm và các TBAPX
-- [ ] Chọn máy cắt, BI (Bảng 26), BU (Bảng 27), chống sét van (Bảng 28), cầu chì (Bảng 29), cầu dao (Bảng 30), aptomat (Bảng 31), thanh góp, sứ
-- [ ] Thông số đường dây và cáp (Bảng 24–25)
-- [ ] Tính ngắn mạch (Bảng 25 bài mẫu): sơ đồ thay thế, các điểm N, I_N, i_xk, kiểm tra ổn định nhiệt/động cho thiết bị đã chọn
-- [ ] 2.4 Bù công suất phản kháng: tính Q_bù, chọn tụ, vị trí đặt (bài mẫu cũng có phần kiểm tra thiết bị sau bù)
-- [ ] Chọn dây dẫn 35 kV (mục 2.3.1) và cáp cao áp (2.3.2): hiện chỉ có đề bài, chưa tính
+- [x] Chi tiết phương án chọn: chọn dây từ nguồn về TBATG/TPPTT, sơ đồ trạm trung tâm và các TBAPX
+- [x] Chọn máy cắt, BI (Bảng 26), BU (Bảng 27), chống sét van (Bảng 28), cầu chì (Bảng 29), cầu dao (Bảng 30), aptomat (Bảng 31), thanh góp, sứ
+- [x] Thông số đường dây và cáp (Bảng 24–25)
+- [x] Tính ngắn mạch (Bảng 25 bài mẫu): sơ đồ thay thế, các điểm N, I_N, i_xk, kiểm tra ổn định nhiệt/động cho thiết bị đã chọn
+- [x] 2.4 Bù công suất phản kháng: tính Q_bù, chọn tụ, vị trí đặt (bài mẫu cũng có phần kiểm tra thiết bị sau bù)
+- [x] Chọn dây dẫn 35 kV (mục 2.3.1) và cáp cao áp (2.3.2): hiện chỉ có đề bài, chưa tính
 
 ## Chương 3 – Mạng hạ áp PXSCCK (gần như trống)
 - [ ] 3.1 Sơ đồ nối dây hạ áp + hình sơ đồ nguyên lý
