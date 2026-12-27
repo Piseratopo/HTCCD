@@ -1,0 +1,3050 @@
+         ĐẠI HỌC BÁCH KHOA HÀ NỘI
+           TRƯỜNG ĐIỆN – ĐIỆN TỬ
+
+
+
+
+            BÀI TẬP LỚN
+     HỆ THỐNG CUNG CẤP ĐIỆN
+
+
+                       ĐỀ TÀI:
+THIẾT KẾ CUNG CẤP ĐIỆN CHO MỘT NHÀ MÁY
+    CƠ KHÍ CÔNG NGHIỆP ĐỊA PHƯƠNG
+
+            (Đề số: 06 – Mã đề: 175762-027)
+
+
+
+
+          Giảng viên hướng dẫn: ........................................
+          Sinh viên thực hiện:            Bùi Nhật Minh
+          Mã số sinh viên:                20232585
+
+
+
+
+                   Hà Nội, năm 2026
+                                          Mục lục
+
+LỜI NÓI ĐẦU                                                                                          v
+
+1 XÁC ĐỊNH PHỤ TẢI TÍNH TOÁN CỦA PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ VÀ
+  TOÀN NHÀ MÁY                                                                                       1
+  1.1   Khái quát về nhà máy cơ khí công nghiệp địa phương . . . . . . . . . . . . . . . . .         1
+  1.2   Yêu cầu đề ra . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    2
+  1.3   Cơ sở lí thuyết các phương pháp xác định phụ tải tính toán . . . . . . . . . . . . . .       6
+        1.3.1   Xác định phụ tải tính toán theo công suất đặt và hệ số nhu cầu . . . . . . . .       7
+        1.3.2   Xác định phụ tải tính toán theo hệ số hình dáng và công suất trung bình . . .        7
+        1.3.3   Xác định phụ tải tính toán theo công suất trung bình và độ lệch khỏi giá trị
+                trung bình . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   8
+        1.3.4   Xác định phụ tải tính toán theo hệ số cực đại và công suất trung bình . . . .        8
+        1.3.5   Xác định phụ tải tính toán theo suất chi phí điện năng cho một đơn vị sản phẩm       9
+        1.3.6   Xác định phụ tải tính toán theo suất trang bị điện trên một đơn vị diện tích . .     9
+  1.4   Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí (PXSCCK) . . . . . . . .           10
+        1.4.1   Lựa chọn phương pháp tính toán phụ tải . . . . . . . . . . . . . . . . . . . .       10
+        1.4.2   Phân nhóm phụ tải cho PXSCCK . . . . . . . . . . . . . . . . . . . . . . .           10
+        1.4.3   Tính toán phụ tải động lực của PXSCCK . . . . . . . . . . . . . . . . . . .          14
+        1.4.4   Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK . . . . . . . . . .          18
+  1.5   Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy . . . . . . . .        19
+        1.5.1   Phương pháp tính và thông số tra bảng . . . . . . . . . . . . . . . . . . . . .      19
+        1.5.2   Tính toán phụ tải cho từng phân xưởng . . . . . . . . . . . . . . . . . . . .        20
+        1.5.3   Tổng hợp phụ tải tính toán toàn nhà máy . . . . . . . . . . . . . . . . . . .        21
+  1.6   Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy . . . . . . . . . . . . . . .        22
+        1.6.1   Xác định tâm phụ tải của các phân xưởng và toàn nhà máy . . . . . . . . . .          22
+        1.6.2   Biểu đồ phụ tải toàn nhà máy . . . . . . . . . . . . . . . . . . . . . . . . .       23
+
+2 THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ MÁY                                                         25
+  2.1   Chọn vị trí, số lượng và dung lượng trạm biến áp phân xưởng . . . . . . . . . . . . .        25
+        2.1.1   Xác định số lượng và vị trí các TBAPX và trạm trung tâm . . . . . . . . . .          25
+
+                                                  i
+Bài tập lớn: Cung cấp điện                                                            Đề 6 (175762-027)
+
+
+         2.1.2    Chọn số lượng, dung lượng và tra thông số MBA thực . . . . . . . . . . . .          26
+   2.2   Đề xuất và lựa chọn phương án cung cấp điện . . . . . . . . . . . . . . . . . . . . .        28
+         2.2.1    Các phương án cấp điện từ nguồn 35 kV . . . . . . . . . . . . . . . . . . . .       28
+         2.2.2    Chọn sơ bộ cáp và máy cắt cao áp cho 2 phương án . . . . . . . . . . . . . .        28
+         2.2.3    So sánh kinh tế – kĩ thuật và chọn phương án tối ưu . . . . . . . . . . . . . .     33
+   2.3   Tính toán chi tiết phương án đã chọn . . . . . . . . . . . . . . . . . . . . . . . . . .     37
+         2.3.1    Chọn dây dẫn đường dây trên không 35 kV từ nguồn về TPPTT . . . . . . .             37
+         2.3.2    Lựa chọn sơ đồ trạm phân phối trung tâm (TPPTT) và các TBAPX . . . . .              39
+         2.3.3    Chọn cáp cao áp trong nhà máy . . . . . . . . . . . . . . . . . . . . . . . .       41
+         2.3.4    Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động . . . . . . . .         42
+         2.3.5    Lựa chọn các thiết bị phân phối điện khác và sơ đồ nguyên lí mạng cao áp . .        46
+   2.4   Tính toán bù công suất phản kháng . . . . . . . . . . . . . . . . . . . . . . . . . . .      50
+         2.4.1    Xác định dung lượng bù và vị trí đặt thiết bị bù . . . . . . . . . . . . . . . .    50
+         2.4.2    Lựa chọn tụ bù và phân bố tại 6 TBAPX . . . . . . . . . . . . . . . . . . . .       50
+         2.4.3    Hiệu quả kinh tế – kĩ thuật và kiểm tra thiết bị sau khi bù . . . . . . . . . . .   51
+
+3 THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ                                             53
+   3.1   Lựa chọn sơ đồ nối dây mạng điện hạ áp . . . . . . . . . . . . . . . . . . . . . . . .       53
+   3.2   Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ . . . . . . . . . . . . . . . .      53
+         3.2.1    Chọn aptomat (MCCB/MCB) cho các lộ . . . . . . . . . . . . . . . . . . . .          53
+         3.2.2    Chọn cáp từ TBAPX đến TPP, TĐL và tới từng thiết bị . . . . . . . . . . . .         53
+   3.3   Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị . . . . . . . . . . . . . . . . . .      53
+   3.4   Tính toán nối đất an toàn và chiếu sáng (nếu có) . . . . . . . . . . . . . . . . . . . .     53
+
+KẾT LUẬN                                                                                              54
+
+TÀI LIỆU THAM KHẢO                                                                                    55
+
+
+
+
+                                                   ii
+                                Danh sách bảng
+
+1.1   Phụ tải của nhà máy cơ khí công nghiệp địa phương . . . . . . . . . . . . . . . . . .    3
+1.2   Danh sách thiết bị của phân xưởng sửa chữa cơ khí . . . . . . . . . . . . . . . . . .    4
+1.3   Bảng phân nhóm phụ tải phân xưởng sửa chữa cơ khí . . . . . . . . . . . . . . . . .      12
+1.4   Tổng hợp phụ tải động lực các nhóm của PXSCCK . . . . . . . . . . . . . . . . . .        18
+1.5   Tổng hợp phụ tải tính toán của các phân xưởng và toàn nhà máy . . . . . . . . . . .      22
+1.6   Diện tích, tọa độ tâm phụ tải và thông số biểu đồ phụ tải các phân xưởng . . . . . . .   24
+
+2.1   Tọa độ các trạm và chiều dài tuyến cáp trong mặt bằng nhà máy . . . . . . . . . . .      27
+2.2   Kết quả chọn dung lượng MBA và kiểm tra quá tải sự cố cho 6 TBAPX . . . . . . .          28
+2.3   Thông số kĩ thuật các MBA thực do Công ty Thiết bị điện Đông Anh chế tạo [4] . . .       29
+2.4   Lựa chọn tiết diện cáp trung áp và hạ áp cho Phương án 1 . . . . . . . . . . . . . . .   31
+2.5   Lựa chọn sơ bộ máy cắt cao áp cho Phương án 1 [4] . . . . . . . . . . . . . . . . . .    31
+2.6   Lựa chọn tiết diện cáp trung áp và hạ áp cho Phương án 2 . . . . . . . . . . . . . . .   32
+2.7   Lựa chọn sơ bộ máy cắt cao áp cho Phương án 2 [4] . . . . . . . . . . . . . . . . . .    32
+2.8   Tổn thất điện năng hàng năm trên các tuyến cáp của Phương án 1 và Phương án 2 . .        34
+2.9   Tổn thất điện năng hàng năm trong các trạm biến áp của Phương án 1 và Phương án 2        35
+2.10 Tính toán vốn đầu tư xây dựng mạng điện cho Phương án 1 và Phương án 2 . . . . .          35
+2.11 Bảng tổng hợp so sánh chỉ tiêu kinh tế – kĩ thuật giữa Phương án 1 và Phương án 2 .       36
+2.12 Thông số kĩ thuật và kết quả kiểm tra đường dây trên không 35 kV từ nguồn về TPPTT 39
+2.13 Tổng hợp cấu hình sơ đồ các Trạm biến áp phân xưởng (B1–B6) . . . . . . . . . . .         41
+2.14 Thông số điện trở và điện kháng của đường dây và cáp trung áp 35 kV . . . . . . . .       43
+2.15 Kết quả tính toán ngắn mạch phía cao áp 35 kV (N1 và N21 ÷ N26 ) . . . . . . . . . .      44
+2.16 Kết quả tính toán ngắn mạch phía hạ áp 0,4 kV tại thanh cái 6 TBAPX . . . . . . . .       45
+2.17 Bảng kiểm tra máy cắt 35 kV loại 36GI-E16 (Schneider) tại TPPTT . . . . . . . . .         46
+2.18 Lựa chọn BI, BU và chống sét van 35 kV tại TPPTT [4] . . . . . . . . . . . . . . . .      47
+2.19 Lựa chọn cầu chì 35 kV, dao cách ly 35 kV và aptomat hạ áp 0,4 kV cho 6 TBAPX .           48
+2.20 Kết quả tính toán và lựa chọn tụ bù DAE YEONG (380 V – 50 Hz, 3 pha) tại 6 TBAPX 51
+2.21 So sánh công suất biểu kiến và tổn thất điện năng hàng năm trước và sau khi bù . . .      52
+
+
+
+
+                                              iii
+                               Danh sách hình vẽ
+
+1.1   Sơ đồ mặt bằng nhà máy cơ khí công nghiệp địa phương . . . . . . . . . . . . . . .           2
+1.2   Sơ đồ mặt bằng bố trí thiết bị phân xưởng sửa chữa cơ khí . . . . . . . . . . . . . .        11
+1.3   Biểu đồ phụ tải điện toàn nhà máy . . . . . . . . . . . . . . . . . . . . . . . . . . .      24
+
+2.1   Sơ đồ bố trí trạm biến áp và tuyến cáp mạng cao áp – hạ áp cho Phương án 1 và Phương
+      án 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   30
+2.2   Sơ đồ nguyên lí Trạm phân phối trung tâm (TPPTT 35 kV) của nhà máy . . . . . . .             40
+2.3   Sơ đồ nguyên lí điển hình Trạm biến áp phân xưởng (TBAPX 35/0,4 kV – 2 MBA) .                41
+2.4   Sơ đồ nguyên lí và sơ đồ thay thế tính toán ngắn mạch mạng điện nhà máy . . . . . .          42
+2.5   Sơ đồ nguyên lí mạng điện cao áp 35 kV toàn nhà máy (Phương án 2 – TPPTT dẫn sâu) 49
+
+
+
+
+                                                iv
+                                    LỜI NÓI ĐẦU
+
+Viết lời nói đầu giới thiệu vai trò của hệ thống cung cấp điện trong xí nghiệp công nghiệp, mục tiêu
+của bài tập lớn và lời cảm ơn tới giảng viên hướng dẫn...
+
+
+
+
+                                                 v
+                                       Chương 1
+  XÁC ĐỊNH PHỤ TẢI TÍNH TOÁN CỦA PHÂN
+XƯỞNG SỬA CHỮA CƠ KHÍ VÀ TOÀN NHÀ MÁY
+
+1.1     Khái quát về nhà máy cơ khí công nghiệp địa phương
+
+Nhà máy cơ khí công nghiệp địa phương là cơ sở sản xuất công nghiệp giữ vai trò chế tạo, gia công
+chi tiết máy, lắp ráp thiết bị và sửa chữa phục hồi máy móc cơ – điện phục vụ sản xuất công nghiệp
+tại địa phương. Nhà máy hoạt động liên tục với chế độ làm việc 3 ca, thời gian sử dụng công suất lớn
+nhất là Tmax = 5000 giờ/năm.
+      Mặt bằng tổng thể của nhà máy (tỉ lệ 1/4000) được quy hoạch thành các phân xưởng sản xuất
+chính, các bộ phận phụ trợ và khu hành chính – kĩ thuật, cụ thể gồm 9 phân xưởng/phòng ban và hệ
+thống chiếu sáng:
+
+    • Khối sản xuất chính: Phân xưởng tiện cơ khí, Phân xưởng dập, Phân xưởng lắp ráp số 1 và
+      Phân xưởng lắp ráp số 2. Đây là các phân xưởng có quy mô công suất lớn, tập trung nhiều máy
+      móc gia công cơ khí và dây chuyền lắp ráp liên hoàn.
+
+    • Khối kĩ thuật và kiểm định: Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm,
+      đảm nhiệm công tác đo lường, kiểm tra chất lượng vật liệu và sản phẩm.
+
+    • Khối phụ trợ và thiết kế: Phân xưởng sửa chữa cơ khí (gồm các bộ phận: máy công cụ, lắp
+      ráp, hàn hơi, sửa chữa điện, đúc đồng và buồng nạp điện), Trạm bơm và Phòng thiết kế.
+
+      Xét về yêu cầu độ tin cậy cung cấp điện, phần lớn các phân xưởng sản xuất chính và phòng thí
+nghiệm, kiểm định (gồm PX tiện cơ khí, PX dập, PX lắp ráp số 1, PX lắp ráp số 2, Phòng thí nghiệm
+trung tâm và Phòng kiểm định thử nghiệm) đều thuộc hộ tiêu thụ loại I. Việc mất điện đột ngột tại các
+khu vực này có thể gây hư hỏng sản phẩm, ngưng trệ dây chuyền sản xuất hàng loạt và thiệt hại lớn
+về kinh tế, do đó đòi hỏi hệ thống cung cấp điện phải có độ tin cậy cao (được cấp từ hai nguồn độc lập
+hoặc có phương án dự phòng phù hợp). Các khu vực còn lại như PX sửa chữa cơ khí, Trạm bơm và
+Phòng thiết kế thuộc hộ tiêu thụ loại III, cho phép gián đoạn cung cấp điện trong thời gian sửa chữa,
+thay thế thiết bị sự cố.
+
+
+
+
+                                                  1
+      9     Phßng thiÕt kÕ                              100/200/300                     III
+      10    ChiÕu s¸ng ph©n x­ëng                       Theo diÖn tÝch
+Bài tập lớn: Cung cấp điện                                                             Đề 6 (175762-027)
+
+
+
+
+                                                               Tõ HÖ thèng ®iÖn ®Õn
+
+
+                                            3
+                 1                                         4
+                                                                                 8
+
+                 2
+
+                                                6
+                                                                                 7
+
+
+
+                        5
+                                                9
+
+
+                                                                                  Tû lÖ : 1/4000
+
+
+              H×nh 1. S¬ ®å mÆt b»ng toµn nhµ m¸y c¬ khÝ c«ng nghiÖp ®Þa ph­¬ng
+                 Hình 1.1: Sơ đồ mặt bằng nhà máy cơ khí công nghiệp địa phương
+
+
+1.2        Yêu cầu đề ra
+
+Dựa trên nhiệm vụ thiết kế được giao, hệ thống cung cấp điện cho nhà máy cần được thiết kế dựa trên
+các thông số và yêu cầu cụ thể sau:           2
+
+   1. Thông số nguồn điện và đường dây cung cấp:
+
+           • Điện áp nguồn cung cấp: Uđm = 35 kV.
+           • Công suất của nguồn điện: Vô cùng lớn.
+           • Dung lượng ngắn mạch về phía hạ áp của trạm biến áp khu vực: SN = 250 MVA.
+           • Kết cấu đường dây cấp điện cho nhà máy: Đường dây trên không dùng dây nhôm lõi thép
+             (AC).
+           • Khoảng cách từ nguồn (trạm biến áp khu vực) đến nhà máy: L = 11 km.
+           • Chế độ vận hành của nhà máy: Làm việc 3 ca, Tmax = 5000 giờ.
+
+   2. Số liệu phụ tải điện:
+
+           • Công suất đặt và phân loại hộ tiêu thụ của các phân xưởng trong nhà máy được cho ở Bảng
+             1.1, với vị trí phân bố theo sơ đồ mặt bằng ở Hình 1.1.
+           • Danh mục 70 thiết bị cụ thể và sơ đồ bố trí mặt bằng của Phân xưởng sửa chữa cơ khí
+             được cho ở Bảng 1.2 và Hình 1.2.
+
+                                                    2
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+          • Phụ tải chiếu sáng các phân xưởng được xác định theo diện tích trên mặt bằng.
+
+   3. Nội dung thuyết minh và tính toán yêu cầu:
+
+          • Phần 1: Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí và toàn nhà máy.
+          • Phần 2: Thiết kế mạng điện cao áp cho toàn nhà máy (chọn trạm biến áp, đề xuất và so
+            sánh kinh tế – kĩ thuật các phương án nối dây, tính toán chọn dây dẫn, tính ngắn mạch,
+            kiểm tra thiết bị cao áp và bù công suất phản kháng).
+          • Phần 3: Thiết kế mạng điện hạ áp cho phân xưởng sửa chữa cơ khí (vạch sơ đồ nối dây,
+            chọn thiết bị đóng cắt bảo vệ, chọn dây dẫn/cáp hạ áp và tính toán ngắn mạch phía hạ áp).
+
+   4. Các bản vẽ khổ A3 phục vụ bảo vệ:
+
+          • Bản vẽ 1: Biểu đồ phụ tải toàn nhà máy và các phương án thiết kế mạng điện cao áp của
+            nhà máy.
+          • Bản vẽ 2: Sơ đồ nguyên lí mạng điện cao áp của nhà máy.
+          • Bản vẽ 3: Sơ đồ nguyên lí và đi dây mạng điện hạ áp phân xưởng sửa chữa cơ khí.
+
+
+                   Bảng 1.1: Phụ tải của nhà máy cơ khí công nghiệp địa phương
+
+                                                           Công suất đặt
+     TT                 Tên phân xưởng                                         Loại hộ tiêu thụ
+                                                              (kW)
+      1     Phân xưởng (PX) tiện cơ khí                        2300                    I
+
+      2     PX dập                                             1800                    I
+
+      3     PX lắp ráp số 1                                    1000                    I
+
+      4     PX lắp ráp số 2                                    1300                    I
+
+      5     PX sửa chữa cơ khí                             Theo tính toán              III
+
+      6     Phòng thí nghiệm trung tâm                          500                    I
+
+      7     Phòng kiểm định thử nghiệm                          400                    I
+
+      8     Trạm bơm                                            250                    III
+
+      9     Phòng thiết kế                                      200                    III
+
+     10     Chiếu sáng phân xưởng                          Theo diện tích              -
+
+
+
+
+                                                  3
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+                    Bảng 1.2: Danh sách thiết bị của phân xưởng sửa chữa cơ khí
+                                                                                  Pđm (kW)
+  TT                    Tên thiết bị                SL    Nhãn máy
+                                                                           1 máy         Toàn bộ
+ BỘ PHẬN MÁY
+   1     Máy cưa kiểu đai                           1        8551            1               1
+   2     Bàn                                        2          -              -              -
+   3     Khoan bàn                                  1      MC-12A           0,65           0,65
+   4     Máy ép tay                                 1     ΓAPO-274            -              -
+   5     Máy mài thô                                1       3M634            2,8           2,8
+   6     Máy khoan đứng                             1       2A125            2,8           2,8
+   7     Máy bào ngang                              1         736            4,5           4,5
+   8     Máy xọc                                    1       7A420            2,8           2,8
+   9     Máy mài tròn vạn năng                      1       3A130            2,8           2,8
+  10     Máy phay răng                              1        5∆52            4,5           4,5
+  11     Máy phay vạn năng                          1        5M82            7               7
+  12     Máy tiện ren                               1        1A62            8,1           8,1
+  13     Máy tiện ren                               1        IX620           10              10
+  14     Máy tiện ren                               1         163            14              14
+  15     Máy tiện ren                               1        1616            4,5           4,5
+  16     Máy tiện ren                               1       1∆53Λ            10              10
+  17     Máy tiện ren                               1        163A            20              20
+ BỘ PHẬN LẮP RÁP
+  18     Máy khoan đứng                             1        2118           0,85           0,85
+  19     Cẩu trục                                   1       KH-204          24,2           24,2
+  20     Bàn lắp ráp                                2          -              -              -
+  21     Bàn                                        1          -            0,85           0,85
+  22     Máy khoan bàn                              1       HC-12A          0,85           0,85
+  23     Máy cân bằng tĩnh                          1          -              -              -
+  24     Bàn                                        1          -              -              -
+  25     Máy ép tay                                 1          -              -              -
+
+                                                                             Tiếp theo ở trang sau
+
+
+                                                4
+Bài tập lớn: Cung cấp điện                                                          Đề 6 (175762-027)
+
+
+               Bảng 1.2: Danh sách thiết bị của phân xưởng sửa chữa cơ khí (Tiếp theo)
+                                                                                   Pđm (kW)
+  TT                   Tên thiết bị                  SL     Nhãn máy
+                                                                            1 máy         Toàn bộ
+  26     Bể dầu có tăng nhiệt                        1           -            2,5           2,5
+  27     Máy cạo                                     1           -            0,1           0,1
+  28     Bể ngâm nước nóng                           1           -             -              -
+  29     Bể ngâm NaOH                                1           -             -              -
+  30     Máy mài khô                                 1       3M634            2,8           2,8
+ BỘ PHẬN HÀN HƠI
+  31     Máy nén cắt liên hợp                        1        Hb31            1,7           1,7
+  32     Bàn để hàn                                  1           -             -              -
+  33     Máy mài phá                                 1       3M634            2,8           2,8
+  34     Quạt lò rèn                                 1           -            1,5           1,5
+  35     Lò tròn                                     1           -             -              -
+  36     Máy ép tay                                  1      ΓAPO-274           -              -
+  37     Bàn                                         1           -             -              -
+  38     Máy khoan đứng                              1         2118          0,85           0,85
+  39     Bàn nắn                                     1           -             -              -
+  40     Bàn đánh dấu                                1           -             -              -
+ BỘ PHẬN SỬA CHỮA ĐIỆN
+  41     Bể ngâm dung dịch kiềm                      1           -             3              3
+  42     Bể ngâm nước nóng                           1           -             3              3
+  43     Bàn                                         3           -             -              -
+  44     Dao cắt vật liệu cách điện                  1           -             -              -
+  45     Máy ép tay                                  1      ΓAPO-274           -              -
+  46     Máy cuốn dây                                1           -            1,2           1,2
+  47     Máy cuốn dây                                1           -             1              1
+  48     Bể ngâm tẩm có tăng nhiệt                   1           -             3              3
+  49     Tủ sấy                                      1           -             3              3
+  50     Máy khoan bàn                               1       HC-12A          0,65           0,65
+
+                                                                              Tiếp theo ở trang sau
+
+
+                                                 5
+Bài tập lớn: Cung cấp điện                                                                Đề 6 (175762-027)
+
+
+               Bảng 1.2: Danh sách thiết bị của phân xưởng sửa chữa cơ khí (Tiếp theo)
+                                                                                         Pđm (kW)
+  TT                   Tên thiết bị                     SL      Nhãn máy
+                                                                                  1 máy         Toàn bộ
+  51     Máy cân bằng tĩnh                              1            -               -              -
+  52     Máy mài thô                                    1         3M634             2,8           2,8
+  53     Bàn thử nghiệm thiết bị                        1            -               7              7
+ BỘ PHẬN ĐÚC ĐỒNG
+  54     Dao cắt có tay đòn                             1       BMC-101              -              -
+  55     Bể khử dầu mỡ                                  1            -               3              3
+  56     Lò điện để luyện khuôn                         1            -               5              5
+  57     Lò điện để nấu chảy babit                      1            -              10              10
+  58     Lò điện để nạp thiếc                           1            -              3,5           3,5
+  59     Lò điện để đổ babit                            1            -               -              -
+  60     Quạt lò đúc đồng                               1            -              1,5           1,5
+  61     Bàn                                            1            -               -              -
+  62     Máy khoan bàn                                  1        HC-12A            0,65           0,65
+  63     Bàn nắn                                        1            -               -              -
+  64     Máy uốn các tấm nóng                           1         C-237             1,7           1,7
+  65     Máy mài phá                                    1         3M634             2,8           2,8
+  66     Máy hàn điểm                                   1      MTΠ-25M              25              25
+ BUỒNG NẠP ĐIỆN
+  67     Tủ nạp ắc quy                                  1        ΠI I-022            -              -
+  68     Giá đỡ thiết bị                                1        ΠI I-022            -              -
+  69     Chỉnh lưu Sêlênium                             1       BCA-bM              0,6           0,6
+  70     Bàn                                            1            -               -              -
+
+
+
+1.3     Cơ sở lí thuyết các phương pháp xác định phụ tải tính toán
+
+Phụ tải tính toán (Ptt , Qtt , Stt ) là giá trị phụ tải giả định lâu dài không đổi, tương đương với phụ tải
+thực tế biến đổi theo thời gian về mặt hiệu ứng phát nóng lớn nhất đối với các phần tử của hệ thống
+cung cấp điện. Trong thiết kế cung cấp điện cho xí nghiệp công nghiệp, tùy thuộc vào giai đoạn thiết
+kế và số liệu ban đầu mà ta áp dụng một trong các phương pháp xác định phụ tải tính toán sau:
+
+
+                                                    6
+Bài tập lớn: Cung cấp điện                                                               Đề 6 (175762-027)
+
+
+
+1.3.1     Xác định phụ tải tính toán theo công suất đặt và hệ số nhu cầu
+
+Phương pháp này thường được dùng để xác định phụ tải tính toán cho cả phân xưởng hoặc toàn nhà
+máy khi chỉ biết công suất đặt của các thiết bị:
+
+                                                                   ∑
+                                                                   n
+                                      Ptt = knc · Pđ = knc ·             Pđi                         (1.1)
+                                                                   i=1
+
+
+Trong đó:
+
+    • knc : hệ số nhu cầu của thiết bị hoặc nhóm thiết bị (tra trong sổ tay kĩ thuật).
+
+    • Pđ : tổng công suất đặt của thiết bị hoặc nhóm thiết bị (kW); trong tính toán kĩ thuật có thể xem
+      gần đúng Pđ ≈ Pđm .
+
+Phụ tải phản kháng và phụ tải toàn phần tính toán được xác định theo công thức:
+
+                                               Qtt = Ptt · tan φ                                     (1.2)
+                                               √                    Ptt
+                                       Stt =       Ptt2 + Q2tt =                                     (1.3)
+                                                                   cos φ
+
+
+1.3.2     Xác định phụ tải tính toán theo hệ số hình dáng và công suất trung bình
+
+Phương pháp này được áp dụng khi đã biết đồ thị phụ tải theo thời gian hoặc điện năng tiêu thụ của
+thiết bị:
+                                        Ptt = khd · Ptb                                      (1.4)
+
+Trong đó:
+
+    • khd : hệ số hình dáng của đồ thị phụ tải (tra sổ tay).
+
+    • Ptb : công suất trung bình của một thiết bị hoặc nhóm thiết bị (kW):
+                                                      ∫ t
+                                                            P (t) dt
+                                                       0                   A
+                                            Ptb =                      =                             (1.5)
+                                                             t             t
+
+        với A là điện năng tiêu thụ (kWh) trong khoảng thời gian khảo sát t (giờ).
+
+
+
+
+                                                       7
+Bài tập lớn: Cung cấp điện                                                           Đề 6 (175762-027)
+
+
+
+1.3.3    Xác định phụ tải tính toán theo công suất trung bình và độ lệch khỏi giá
+         trị trung bình
+
+Khi xét đến sự dao động ngẫu nhiên của đồ thị phụ tải quanh giá trị trung bình, phụ tải tính toán được
+xác định theo công thức:
+                                        Ptt = Ptb + β · σ                                         (1.6)
+
+Trong đó:
+
+    • Ptb : công suất trung bình của thiết bị hoặc nhóm thiết bị (kW).
+
+    • σ: độ lệch bình phương trung bình (độ lệch chuẩn) của đồ thị phụ tải khỏi giá trị trung bình
+      (kW).
+
+    • β: hệ số tán xạ.
+
+
+1.3.4    Xác định phụ tải tính toán theo hệ số cực đại và công suất trung bình
+
+Phương pháp này (còn gọi là phương pháp số thiết bị hiệu quả nhq ) cho độ chính xác cao, thường dùng
+cho các nhóm thiết bị ở lưới hạ áp phân xưởng khi đã biết cụ thể từng máy:
+
+                                                                  ∑
+                                                                  n
+                                Ptt = kmax · Ptb = kmax · ksd ·         Pđmi                      (1.7)
+                                                                  i=1
+
+
+Trong đó:
+
+    • Pđmi : công suất định mức của thiết bị thứ i (kW).
+
+    • ksd : hệ số sử dụng của nhóm thiết bị (tra sổ tay theo loại máy).
+
+    • nhq : số thiết bị dùng điện hiệu quả của nhóm.
+
+    • kmax : hệ số cực đại, tra trong sổ tay theo quan hệ kmax = f (nhq , ksd ) hoặc tính gần đúng theo
+      công thức:                                          √
+                                                            1 − ksd
+                                           kmax = 1 + 1,3                                         (1.8)
+                                                            nhq · ksd
+
+      Trình tự xác định số thiết bị hiệu quả nhq gồm 4 bước:
+
+   1. Xác định n1 là số thiết bị có công suất định mức lớn hơn hoặc bằng một nửa công suất của thiết
+      bị lớn nhất trong nhóm (Pđmi ≥ 0,5 Pđm,max ).
+
+   2. Tính các đại lượng tương đối:
+                                                             ∑n1
+                                       n1               P1        Pđmi
+                                   n∗ = ,          P∗ =    = ∑i=1
+                                                              n                                   (1.9)
+                                       n                P     i=1 Pđmi
+
+                                                   8
+Bài tập lớn: Cung cấp điện                                                          Đề 6 (175762-027)
+
+
+   3. Tra n∗hq = f (n∗ , P∗ ) trong bảng tra sổ tay kĩ thuật hoặc tính gần đúng:
+
+                                                         0,95
+                                           n∗hq =                                              (1.10)
+                                                    P∗2  (1 − P∗ )2
+                                                       +
+                                                    n∗     1 − n∗
+
+        (Chú ý: Nếu P∗ nhỏ và n∗ nhỏ không có trong bảng tra thì cho phép lấy n∗hq = 1.)
+
+   4. Tính số thiết bị hiệu quả: nhq = n∗hq · n (làm tròn về số nguyên gần nhất).
+
+
+1.3.5     Xác định phụ tải tính toán theo suất chi phí điện năng cho một đơn vị sản
+          phẩm
+
+Phương pháp này thường dùng trong giai đoạn thiết kế sơ bộ khi biết sản lượng kế hoạch của nhà máy:
+
+                                                     a0 · M
+                                             Ptb =                                             (1.11)
+                                                      Tmax
+
+Trong đó:
+
+    • a0 : suất chi phí điện năng cho một đơn vị sản phẩm (kWh/đvsp).
+
+    • M : sản lượng sản phẩm sản xuất ra trong năm (đvsp/năm).
+
+    • Tmax : thời gian sử dụng công suất lớn nhất trong năm (giờ).
+
+
+1.3.6     Xác định phụ tải tính toán theo suất trang bị điện trên một đơn vị diện
+          tích
+
+Phương pháp này thường được áp dụng để tính phụ tải chiếu sáng phân xưởng hoặc ước lượng phụ
+tải động lực phân bố đều theo diện tích mặt bằng:
+
+                                              Ptt = p0 · S                                     (1.12)
+
+Trong đó:
+
+    • p0 : suất phụ tải (suất trang bị điện hoặc suất chiếu sáng) trên một đơn vị diện tích (W/m2 hoặc
+      kW/m2 ).
+
+    • S: diện tích đặt thiết bị hoặc diện tích mặt bằng phân xưởng (m2 ).
+
+
+
+
+                                                     9
+Bài tập lớn: Cung cấp điện                                                           Đề 6 (175762-027)
+
+
+
+1.4     Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí
+        (PXSCCK)
+
+1.4.1    Lựa chọn phương pháp tính toán phụ tải
+
+Phân xưởng sửa chữa cơ khí là phân xưởng số 5 trên sơ đồ mặt bằng toàn nhà máy (Hình 1.1), thuộc
+hộ tiêu thụ điện loại III. Theo Bảng 1.2 và sơ đồ mặt bằng Hình 1.2, phân xưởng gồm tổng cộng 70
+hạng mục thiết bị, trong đó có 25 hạng mục là bàn nguội, giá đỡ, dụng cụ cầm tay hoặc bể ngâm không
+                                                                    ∑
+dùng điện, và 45 thiết bị tiêu thụ điện với tổng công suất định mức Pđm = 212,85 kW.
+      Đặc điểm phụ tải của phân xưởng là công suất của các thiết bị chênh lệch khá lớn: thiết bị có
+công suất nhỏ nhất là máy cạo (0,1 kW), trong khi các thiết bị có công suất lớn nhất là máy hàn điểm
+(25 kW), cẩu trục (24,2 kW) và máy tiện ren (20 kW). Phần lớn các máy công cụ, lò điện và bể gia
+nhiệt làm việc ở chế độ dài hạn; riêng cẩu trục và máy hàn điểm làm việc ở chế độ ngắn hạn lặp lại.
+      Vì đã biết đầy đủ số lượng, công suất định mức và vị trí bố trí cụ thể của từng thiết bị trên mặt
+bằng, ta áp dụng phương pháp tính phụ tải theo hệ số cực đại kmax và công suất trung bình Ptb (phương
+pháp số thiết bị hiệu quả nhq ) để xác định phụ tải tính toán cho từng nhóm và toàn phân xưởng.
+
+
+1.4.2    Phân nhóm phụ tải cho PXSCCK
+
+Việc phân nhóm thiết bị dùng điện trong phân xưởng được thực hiện tuân theo ba nguyên tắc cơ bản
+sau:
+
+    • Các thiết bị trong cùng một nhóm nên đặt gần nhau trên mặt bằng để giảm chiều dài dây dẫn hạ
+      áp, tiết kiệm vốn đầu tư và giảm tổn thất điện áp, tổn thất điện năng.
+
+    • Các thiết bị trong cùng nhóm nên có chế độ làm việc và tính chất công nghệ tương đồng để
+      thuận tiện cho việc tra hệ số sử dụng ksd , hệ số công suất cos φ và lựa chọn phương thức cấp
+      điện.
+
+    • Tổng công suất giữa các nhóm cần tương đối đồng đều nhau và số đầu ra của mỗi nhóm không
+      nên quá nhiều (thường không quá 10 ÷ 12 thiết bị để phù hợp với số lộ ra của một tủ động lực
+      tiêu chuẩn).
+
+     Căn cứ vào sơ đồ mặt bằng Hình 1.2, 45 thiết bị dùng điện của phân xưởng sửa chữa cơ khí
+được chia thành 5 nhóm phụ tải như sau:
+
+    • Nhóm 1: Gồm 6 máy công cụ đặt tập trung ở góc phía Tây Bắc của Bộ phận máy công cụ (các
+      thiết bị số 9, 10, 11, 12, 13, 14), tổng công suất 46,40 kW.
+
+    • Nhóm 2: Gồm 9 máy công cụ đặt ở khu vực giữa và dãy dọc phía Nam của Bộ phận máy công
+      cụ (các thiết bị số 1, 3, 5, 6, 7, 8, 15, 16, 17), tổng công suất 49,05 kW.
+
+                                                  10
+                         10          11                                                                                                                 39                  37             35
+                                                                                                        21              23        24          26
+                                                      15        16                                                                                                38              36
+                                                                                        18
+                                                                                                              22                       25
+                                                                                                                                              27
+                                                                                                                                                        40
+                                                                                                                                                                                                Bài tập lớn: Cung cấp điện
+
+
+
+
+                                                                              17                                                                                  Bé phËn
+                                     12          13            14                                            Bé phËn l¾p r¸p
+               Phßng         9                                                                                                                                    hµn h¬i                  34
+             sinh ho¹t                                                                                  20                   20                    28
+
+                                                                                                                                       Khu                   31             32
+                                                                                                                                       th¸o        29                                 33
+                                                                                                                                        dì
+
+                                                                                                   19
+                          8      Bé phËn m¸y c«ng cô
+     Phßng sinh ho¹t
+
+
+
+
+11
+                                                                4                       3
+                                      6          5                                                                                                                     30
+                         7                                                                                              1
+                                                           2                       2
+
+
+                                                                                              51                   53                                                                      67
+                                      63                                                                                               41                              Buång
+                                                      65                                                52
+                                                64                  66             54                                                                                   n¹p
+                         Tr¹m b¬m                                                                                                             Kho vËt liÖu
+                                           62                                                50          Bé phËn söa                   42
+                            n­íc                                                                                                               phô tïng                 ®iÖn               68
+                                      61                                                     43           ch÷a ®IÖn
+                          ng­ng tô                                                                                                                                               69
+                                           Bé phËn ®óc ®ång
+                                                                                       55                                    45        44
+                                                                                             49    48   47     46                                                           70
+                                           60         59   58            57   56                                        43        43
+
+
+
+
+                                  Hình 1.2:
+                                        H×nh       mặt
+                                            Sơ2.đồS¬ ®åbằng
+                                                        mÆt bố trí thiết
+                                                            b»ng          phân xưởng
+                                                                   ph©nbịx­ëng söa ch÷a  chữa
+                                                                                     sửa c¬ khÝcơ khí
+                                                                                                                                                                                                Đề 6 (175762-027)
+
+
+
+
+                                                                              Trang 6
+Bài tập lớn: Cung cấp điện                                                            Đề 6 (175762-027)
+
+
+    • Nhóm 3: Gồm 10 thiết bị thuộc Bộ phận lắp ráp và Bộ phận hàn hơi nằm liền kề nhau ở khu vực
+      phía Đông Bắc (các thiết bị số 18, 19, 21, 22, 26, 27, 31, 33, 34, 38), tổng công suất 36,20 kW.
+
+    • Nhóm 4: Gồm 11 thiết bị thuộc Bộ phận sửa chữa điện cùng máy mài khô (số 30) ở hành lang
+      ngay sát phía trên và chỉnh lưu Sêlênium (số 69) ở Buồng nạp điện liền kề phía Đông Nam (các
+      thiết bị số 30, 41, 42, 46, 47, 48, 49, 50, 52, 53, 69), tổng công suất 28,05 kW.
+
+    • Nhóm 5: Gồm 9 thiết bị thuộc Bộ phận đúc đồng nằm tập trung trong khu vực phía Tây Nam
+      (các thiết bị số 55, 56, 57, 58, 60, 62, 64, 65, 66), tổng công suất 53,15 kW.
+
+       Chi tiết các thiết bị trong từng nhóm được thống kê ở Bảng 1.3.
+
+                    Bảng 1.3: Bảng phân nhóm phụ tải phân xưởng sửa chữa cơ khí
+
+                                                                 Kí hiệu             Pđm (kW)
+  TT                         Tên thiết bị                 SL
+                                                                  (ID)        1 máy         Toàn bộ
+                         Nhóm 1 (Bộ phận máy công cụ – Khu vực Tây Bắc)
+   1      Máy mài tròn vạn năng                            1        9           2,8           2,8
+   2      Máy phay răng                                    1        10          4,5           4,5
+   3      Máy phay vạn năng                                1        11           7              7
+   4      Máy tiện ren                                     1        12          8,1           8,1
+   5      Máy tiện ren                                     1        13          10              10
+   6      Máy tiện ren                                     1        14          14              14
+                      Tổng nhóm 1                          6         -           -           46,40
+                    Nhóm 2 (Bộ phận máy công cụ – Khu vực giữa và dãy Nam)
+   1      Máy cưa kiểu đai                                 1        1            1              1
+   2      Khoan bàn                                        1        3          0,65           0,65
+   3      Máy mài thô                                      1        5           2,8           2,8
+   4      Máy khoan đứng                                   1        6           2,8           2,8
+   5      Máy bào ngang                                    1        7           4,5           4,5
+   6      Máy xọc                                          1        8           2,8           2,8
+   7      Máy tiện ren                                     1        15          4,5           4,5
+   8      Máy tiện ren                                     1        16          10              10
+   9      Máy tiện ren                                     1        17          20              20
+                      Tổng nhóm 2                          9         -           -           49,05
+
+                                                                                Tiếp theo ở trang sau
+
+                                                 12
+Bài tập lớn: Cung cấp điện                                                      Đề 6 (175762-027)
+
+
+            Bảng 1.3: Bảng phân nhóm phụ tải phân xưởng sửa chữa cơ khí (Tiếp theo)
+
+                                                             Kí hiệu           Pđm (kW)
+  TT                         Tên thiết bị             SL
+                                                              (ID)       1 máy        Toàn bộ
+              Nhóm 3 (Bộ phận lắp ráp và Bộ phận hàn hơi – Khu vực Đông Bắc)
+   1     Máy khoan đứng                                1       18        0,85           0,85
+   2     Cẩu trục                                      1       19        24,2           24,2
+   3     Bàn (có trang bị điện)                        1       21        0,85           0,85
+   4     Máy khoan bàn                                 1       22        0,85           0,85
+   5     Bể dầu có tăng nhiệt                          1       26         2,5           2,5
+   6     Máy cạo                                       1       27         0,1           0,1
+   7     Máy nén cắt liên hợp                          1       31         1,7           1,7
+   8     Máy mài phá                                   1       33         2,8           2,8
+   9     Quạt lò rèn                                   1       34         1,5           1,5
+  10     Máy khoan đứng                                1       38        0,85           0,85
+                       Tổng nhóm 3                    10        -          -           36,20
+           Nhóm 4 (Bộ phận sửa chữa điện và Buồng nạp điện – Khu vực Đông Nam)
+   1     Máy mài khô                                   1       30         2,8           2,8
+   2     Bể ngâm dung dịch kiềm                        1       41          3              3
+   3     Bể ngâm nước nóng                             1       42          3              3
+   4     Máy cuốn dây                                  1       46         1,2           1,2
+   5     Máy cuốn dây                                  1       47          1              1
+   6     Bể ngâm tẩm có tăng nhiệt                     1       48          3              3
+   7     Tủ sấy                                        1       49          3              3
+   8     Máy khoan bàn                                 1       50        0,65           0,65
+   9     Máy mài thô                                   1       52         2,8           2,8
+  10     Bàn thử nghiệm thiết bị                       1       53          7              7
+  11     Chỉnh lưu Sêlênium                            1       69         0,6           0,6
+                       Tổng nhóm 4                    11        -          -           28,05
+                         Nhóm 5 (Bộ phận đúc đồng – Khu vực Tây Nam)
+   1     Bể khử dầu mỡ                                 1       55          3              3
+
+                                                                          Tiếp theo ở trang sau
+
+
+                                              13
+Bài tập lớn: Cung cấp điện                                                                 Đề 6 (175762-027)
+
+
+            Bảng 1.3: Bảng phân nhóm phụ tải phân xưởng sửa chữa cơ khí (Tiếp theo)
+
+                                                                          Kí hiệu         Pđm (kW)
+  TT                         Tên thiết bị                      SL
+                                                                           (ID)     1 máy        Toàn bộ
+   2     Lò điện để luyện khuôn                                    1        56        5              5
+   3     Lò điện để nấu chảy babit                                 1        57       10              10
+   4     Lò điện để nạp thiếc                                      1        58       3,5           3,5
+   5     Quạt lò đúc đồng                                          1        60       1,5           1,5
+   6     Máy khoan bàn                                             1        62      0,65           0,65
+   7     Máy uốn các tấm nóng                                      1        64       1,7           1,7
+   8     Máy mài phá                                               1        65       2,8           2,8
+   9     Máy hàn điểm                                              1        66       25              25
+                     Tổng nhóm 5                                   9         -        -           53,15
+                Tổng toàn phân xưởng                           45            -        -           212,85
+
+
+1.4.3    Tính toán phụ tải động lực của PXSCCK
+
+Áp dụng phương pháp xác định phụ tải tính toán theo hệ số cực đại và số thiết bị hiệu quả nhq :
+
+                                                             ∑
+                                                             n
+                                        Ptt = Kmax · Ksd ·         Pqđi                                  (1.13)
+                                                             i=1
+
+
+                                            Qtt = Ptt · tan φtb                                          (1.14)
+                                                 √
+                                            Stt = Ptt2 + Q2tt                                            (1.15)
+
+
+Quy đổi công suất ngắn hạn lặp lại và thiết bị 1 pha
+
+Trong 5 nhóm phụ tải ở Bảng 1.3, hai thiết bị làm việc ở chế độ ngắn hạn lặp lại được quy đổi về chế
+độ dài hạn (ε = 100%) trước khi tính nhq :
+
+    • Cẩu trục KH-204 (ID 19, Nhóm 3), động cơ 3 pha, chọn hệ số tiếp điện εđm = 25%:
+
+                                               √          √
+                                Pqđ,19 = Pđm,19 εđm = 24,2 0,25 = 12,10 kW
+
+
+    • Máy hàn điểm MTΠ-25M (ID 66, Nhóm 5), thiết bị 1 pha đấu điện áp dây 380 V, chọn εđm =
+      20%:
+                             √          √      √        √
+                     Pqđ,66 = 3 · Pđm,66 εđm = 3 · 25 0,20 = 19,36 kW
+
+
+                                                    14
+Bài tập lớn: Cung cấp điện                                                          Đề 6 (175762-027)
+
+
+Tra thông số thiết bị theo phụ lục
+
+Tra các bảng trong Sổ tay tra cứu thiết bị cung cấp điện (tổng hợp từ [1, 3]):
+
+     • Máy công cụ thuộc phân xưởng sửa chữa cơ khí (Bảng 1-6, trang 16): chọn Ksd = 0,15; cos φ =
+       0,60.
+
+     • Động cơ ngắn hạn lặp lại – cẩu trục với εđm = 25% (Bảng 1-1, trang 11; Bảng 1-6, trang 16):
+       chọn Ksd = 0,05; cos φ = 0,50.
+
+     • Động cơ làm việc liên tục – quạt gió (Bảng 1-1, trang 11; Bảng 1-6, trang 16): chọn Ksd = 0,65;
+       cos φ = 0,80.
+
+     • Lò điện trở làm việc liên tục và bể gia nhiệt (Bảng 1-2, trang 13; Bảng 1-6, trang 16): chọn
+       Ksd = 0,70; cos φ = 0,95.
+
+     • Thiết bị hàn tiếp xúc – máy hàn điểm (Bảng 1-1, trang 10; Bảng 1-6, trang 16): chọn Ksd = 0,35;
+       cos φ = 0,60.
+
+     • Bàn thử nghiệm và chỉnh lưu Sêlênium (Bảng 1-8, trang 18): chọn Ksd = 0,50; cos φ = 0,80.
+
+      Với các nhóm gồm nhiều loại thiết bị (Nhóm 3, 4, 5), hệ số sử dụng và hệ số công suất trung
+bình được xác định theo:
+                             ∑n                                    ∑n
+                                   K ·P                                 cos φ · P
+                               ∑n sdi qđi ,
+                     Ksd,tb = i=1                      cos φtb =      ∑n i qđi
+                                                                    i=1
+
+                                  i=1 Pqđi                              i=1 Pqđi
+
+
+
+Tính phụ tải tính toán cho từng nhóm
+                                                                             ∑
+Nhóm 1 (Bộ phận máy công cụ – Khu vực Tây Bắc): Gồm n = 6 máy công cụ, Pđm = 46,40 kW;
+Ksd1 = 0,15; cos φ1 = 0,60 (tan φ1 = 1,333). Có Pđm,max = 14 kW, số thiết bị có Pđmi ≥ 0,5 · 14 =
+7 kW là n1 = 4 (ID 11, 12, 13, 14) với P1 = 39,10 kW.
+
+                                     4                      39,10
+                              n∗ =     = 0,67,      P∗ =          = 0,84
+                                     6                      46,40
+
+Tra bảng Bảng 1-10 (trang 19–20) được n∗hq = 0,76 ⇒ nhq = 0,76 · 6 = 4,56 ≈ 5. Tra bảng Bảng
+1-11 (trang 20–21) tại nhq = 5, Ksd1 = 0,15 được Kmax 1 = 2,87.
+
+         Ptt1 = 2,87 · 0,15 · 46,40 = 19,98 kW,             Qtt1 = 19,98 · 1,333 = 26,63 kVAr
+                √                                                    33,29
+         Stt1 = 19,982 + 26,632 = 33,29 kVA,                Itt1 = √          = 50,58 A
+                                                                     3 · 0,38
+
+      Nhóm 2 (Bộ phận máy công cụ – Khu vực giữa và dãy Nam): Gồm n = 9 máy công cụ,
+∑
+    Pđm = 49,05 kW; Ksd2 = 0,15; cos φ2 = 0,60 (tan φ2 = 1,333). Có Pđm,max = 20 kW, số thiết bị
+
+                                                  15
+Bài tập lớn: Cung cấp điện                                                                Đề 6 (175762-027)
+
+
+có Pđmi ≥ 10 kW là n1 = 2 (ID 16, 17) với P1 = 30,00 kW.
+
+                                         2                        30,00
+                                  n∗ =     = 0,22,     P∗ =             = 0,61
+                                         9                        49,05
+
+Tra bảng Bảng 1-10 (trang 19–20) được n∗hq = 0,50 ⇒ nhq = 0,50 · 9 = 4,50 ≈ 5. Tra bảng Bảng
+1-11 (trang 20–21) tại nhq = 5, Ksd2 = 0,15 được Kmax 2 = 2,87.
+
+        Ptt2 = 2,87 · 0,15 · 49,05 = 21,12 kW,                    Qtt2 = 21,12 · 1,333 = 28,15 kVAr
+               √                                                           35,19
+        Stt2 = 21,122 + 28,152 = 35,19 kVA,                       Itt2 = √          = 53,47 A
+                                                                           3 · 0,38
+
+       Nhóm 3 (Bộ phận lắp ráp và Bộ phận hàn hơi – Khu vực Đông Bắc): Gồm n = 10 thiết bị,
+∑
+    Pqđ = 8,00 + 12,10 + 2,50 + 1,50 = 24,10 kW.
+
+                         0,15 · 8,00 + 0,05 · 12,10 + 0,70 · 2,50 + 0,65 · 1,50   4,530
+             Ksd,tb3 =                                                          =       ≈ 0,19
+                                                 24,10                            24,10
+
+             0,60 · 8,00 + 0,50 · 12,10 + 0,95 · 2,50 + 0,80 · 1,50   14,425
+cos φtb3 =                                                          =        ≈ 0,60 ⇒ tan φtb3 = 1,333
+                                     24,10                             24,10
+Có Pqđ,max = 12,10 kW, số thiết bị có Pqđi ≥ 6,05 kW là n1 = 1 (ID 19) với P1 = 12,10 kW.
+
+                                          1                       12,10
+                                 n∗ =       = 0,10,        P∗ =         = 0,50
+                                         10                       24,10
+
+Tra Bảng 1-10 (trang 19) tại n∗ = 0,10, P∗ = 0,50 được n∗hq = 0,31 ⇒ nhq = 0,31 · 10 = 3,10 ≈ 3.
+Do Bảng 1-11 (trang 20) chỉ liệt kê từ nhq = 4, áp dụng công thức gần đúng (1.8):
+                                                       √
+                                                           1 − 0,19
+                                    Kmax 3 = 1 + 1,3                 = 2,55
+                                                            3 · 0,19
+
+
+        Ptt3 = 2,55 · 0,19 · 24,10 = 11,68 kW,                    Qtt3 = 11,68 · 1,333 = 15,57 kVAr
+               √                                                           19,46
+        Stt3 = 11,682 + 15,572 = 19,46 kVA,                       Itt3 = √          = 29,57 A
+                                                                           3 · 0,38
+
+       Nhóm 4 (Bộ phận sửa chữa điện và Buồng nạp điện – Khu vực Đông Nam): Gồm n = 11
+         ∑
+thiết bị, Pđm = 8,45 + 12,00 + 7,60 = 28,05 kW.
+
+                               0,15 · 8,45 + 0,70 · 12,00 + 0,50 · 7,60   13,468
+                   Ksd,tb4 =                                            =        ≈ 0,48
+                                                28,05                      28,05
+
+                    0,60 · 8,45 + 0,95 · 12,00 + 0,80 · 7,60   22,55
+       cos φtb4 =                                            =       ≈ 0,80 ⇒ tan φtb4 = 0,750
+                                     28,05                     28,05
+
+
+
+                                                      16
+Bài tập lớn: Cung cấp điện                                                          Đề 6 (175762-027)
+
+
+Có Pđm,max = 7,00 kW, số thiết bị có Pđmi ≥ 3,50 kW là n1 = 1 (ID 53) với P1 = 7,00 kW.
+
+                                      1                         7,00
+                              n∗ =      = 0,091,        P∗ =         = 0,25
+                                     11                        28,05
+
+Tra bảng Bảng 1-10 (trang 19–20) (nội suy giữa hai hàng n∗ = 0,08 và 0,10 tại P∗ = 0,25) được
+n∗hq = 0,72 ⇒ nhq = 0,72 · 11 = 7,92 ≈ 8. Tra bảng Bảng 1-11 (trang 20–21) tại hàng nhq = 8 (nội
+suy giữa Ksd = 0,4 và 0,5) được Kmax 4 = 1,42.
+
+        Ptt4 = 1,42 · 0,48 · 28,05 = 19,12 kW,             Qtt4 = 19,12 · 0,750 = 14,34 kVAr
+               √                                                    23,90
+        Stt4 = 19,122 + 14,342 = 23,90 kVA,                Itt4 = √          = 36,31 A
+                                                                    3 · 0,38
+                                                                                   ∑
+      Nhóm 5 (Bộ phận đúc đồng – Khu vực Tây Nam): Gồm n = 9 thiết bị,                 Pqđ = 21,50 +
+1,50 + 5,15 + 19,36 = 47,51 kW.
+
+                     0,70 · 21,50 + 0,65 · 1,50 + 0,15 · 5,15 + 0,35 · 19,36   23,574
+         Ksd,tb5 =                                                           =        ≈ 0,50
+                                              47,51                             47,51
+
+             0,95 · 21,50 + 0,80 · 1,50 + 0,60 · 5,15 + 0,60 · 19,36   36,331
+cos φtb5 =                                                           =        ≈ 0,76 ⇒ tan φtb5 = 0,855
+                                      47,51                             47,51
+Có Pqđ,max = 19,36 kW, số thiết bị có Pqđi ≥ 9,68 kW là n1 = 2 (ID 57 và ID 66) với P1 = 10,00 +
+19,36 = 29,36 kW.
+                                    2                   29,36
+                             n∗ = = 0,22,         P∗ =        = 0,62
+                                    9                   47,51
+Tra bảng Bảng 1-10 (trang 19–20) (nội suy giữa hai hàng n∗ = 0,20 và 0,25) được n∗hq = 0,49 ⇒
+nhq = 0,49 · 9 = 4,41 ≈ 4. Tra thẳng bảng Bảng 1-11 (trang 20–21) tại nhq = 4, Ksd,tb5 = 0,50 được
+Kmax 5 = 1,65.
+
+        Ptt5 = 1,65 · 0,50 · 47,51 = 39,20 kW,             Qtt5 = 39,20 · 0,855 = 33,52 kVAr
+               √                                                    51,58
+        Stt5 = 39,202 + 33,522 = 51,58 kVA,                Itt5 = √          = 78,37 A
+                                                                    3 · 0,38
+
+      Kết quả tính toán phụ tải động lực của 5 nhóm được tổng hợp trong Bảng 1.4.
+      Chọn hệ số đồng thời giữa 5 nhóm phụ tải động lực là Kđt = 0,85, phụ tải động lực tính toán
+
+
+
+
+                                                   17
+Bài tập lớn: Cung cấp điện                                                                Đề 6 (175762-027)
+
+
+                     Bảng 1.4: Tổng hợp phụ tải động lực các nhóm của PXSCCK
+                 ∑
+                    Pqđ                                                  Ptt       Qtt       Stt     Itt
+ Nhóm       n                Ksd,tb     cos φtb      nhq       Kmax
+                  (kW)                                                  (kW)     (kVAr)    (kVA)    (A)
+ Nhóm 1     6     46,40      0,15        0,60         5        2,87     19,98     26,63    33,29   50,58
+ Nhóm 2     9     49,05      0,15        0,60         5        2,87     21,12     28,15    35,19   53,47
+ Nhóm 3    10     24,10      0,19        0,60         3        2,55     11,68     15,57    19,46   29,57
+ Nhóm 4    11     28,05      0,48        0,80         8        1,42     19,12     14,34    23,90   36,31
+ Nhóm 5     9     47,51      0,50        0,76         4        1,65     39,20     33,52    51,58   78,37
+  Tổng     45    195,11        -           -          -         -       111,10   118,21      -       -
+
+
+của toàn PXSCCK bằng:
+
+                                        ∑
+                                        5
+                          Pđl = Kđt ·          Pttj = 0,85 · 111,10 = 94,44 kW
+                                        j=1
+
+                                        ∑
+                                        5
+                          Qđl = Kđt ·          Qttj = 0,85 · 118,21 = 100,48 kVAr
+                                        j=1
+                               √             √
+                          Sđl = Pđl2 + Q2đl = 94,442 + 100,482 = 137,90 kVA
+                                   Pđl    94,44
+                     cos φđl =         =        = 0,68
+                                   Sđl   137,90
+
+
+1.4.4     Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK
+
+Tra bảng suất chiếu sáng theo tài liệu [1], đối với phân xưởng sửa chữa cơ khí sử dụng đèn sợi đốt,
+chọn suất chiếu sáng p0 = 15 W/m2 = 0,015 kW/m2 và cos φcs = 1 (tan φcs = 0).
+     Đo diện tích mặt bằng PXSCCK (phân xưởng số 5) từ sơ đồ mặt bằng nhà máy Hình 1.1 ở tỉ lệ
+1/4000 (làm tròn đến 1 m2 ) được S5 = 1477 m2 , phụ tải chiếu sáng của phân xưởng là:
+
+            Pcs = p0 · S5 = 0,015 · 1477 = 22,16 kW,                Qcs = Pcs · tan φcs = 0 kVAr
+
+
+      Tổng hợp phụ tải động lực và phụ tải chiếu sáng, thu được phụ tải tính toán toàn phân xưởng
+
+
+
+
+                                                          18
+Bài tập lớn: Cung cấp điện                                                             Đề 6 (175762-027)
+
+
+sửa chữa cơ khí:
+
+                        Ppx = Pđl + Pcs = 94,44 + 22,16 = 116,60 kW
+                        Qpx = Qđl + Qcs = 100,48 + 0 = 100,48 kVAr
+                              √             √
+                        Spx = Ppx 2 + Q2 =     116,602 + 100,482 = 153,92 kVA
+                                        px
+
+                                Ppx    116,60
+                    cos φpx =        =         = 0,76
+                                Spx    153,92
+                                   Spx        153,92
+                       Itt,px = √         =√            = 233,86 A
+                                  3 · Uđm      3 · 0,38
+
+
+1.5     Xác định phụ tải tính toán của các phân xưởng còn lại và toàn
+        nhà máy
+
+1.5.1    Phương pháp tính và thông số tra bảng
+
+Với các phân xưởng còn lại (TT 1–4 và TT 6–9) đã biết công suất đặt Pđ trong Bảng 1.1, áp dụng
+phương pháp xác định phụ tải động lực theo hệ số nhu cầu Knc và phụ tải chiếu sáng theo suất chiếu
+sáng trên đơn vị diện tích p0 (dùng đèn sợi đốt có cos φcs = 1 ⇒ Qcs = 0):
+
+         Pđli = Knci · Pđi ,            Qđli = Pđli · tan φi                                      (1.16)
+         Pcsi = p0i · Si · 10−3 ,       Qcsi = 0                                                  (1.17)
+                                                                           √
+         Ptti = Pđli + Pcsi ,           Qtti = Qđli ,                Stti = Ptti2 + Q2tti         (1.18)
+
+
+      Tra các bảng trong Sổ tay tra cứu thiết bị cung cấp điện (tổng hợp từ [1, 3]):
+
+    • Hệ số nhu cầu Knc và cos φ động lực: PX tiện cơ khí và PX lắp ráp số 1, 2 tra Bảng 1-8 (trang
+      18, mục “Phân xưởng cơ khí lắp ráp”: Knc = 0,3 ÷ 0,4, cos φ = 0,5 ÷ 0,6), chọn Knc = 0,35,
+      cos φ = 0,60; PX dập tra Bảng 1-8 (trang 18, “Phân xưởng rèn, dập”), chọn Knc = 0,55,
+      cos φ = 0,65; Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm tra Bảng 1-8 (trang
+      18, “Phòng thí nghiệm, nghiên cứu khoa học”), chọn Knc = 0,75, cos φ = 0,75; Trạm bơm tra
+      Bảng 1-1 (trang 11, mục “Máy bơm, máy nén khí...”), lấy Knc = 0,75, cos φ = 0,85; Phòng
+      thiết kế tra Bảng 1-8 (trang 18, “Nhà hành chính, quản lí”), chọn Knc = 0,75, cos φ = 0,85.
+
+    • Suất phụ tải chiếu sáng đèn sợi đốt p0 tra Bảng 1-5 (trang 15) và Bảng 1-7 (trang 17): PX tiện
+      cơ khí và PX lắp ráp số 1, 2 lấy 15 W/m2 (mục “Phân xưởng cơ khí và hàn”, 13 ÷ 16 W/m2 );
+      PX dập lấy 15 W/m2 (“Phân xưởng rèn dập và nhiệt luyện”); Phòng thí nghiệm trung tâm và
+      Phòng kiểm định thử nghiệm lấy 20 W/m2 (“Phòng thí nghiệm trung tâm của nhà máy”); Trạm
+      bơm chọn 12 W/m2 (“Trạm bơm và trạm khí nén”, 10 ÷ 15 W/m2 ); Phòng thiết kế lấy 15 W/m2
+
+
+                                                   19
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+        (“Phòng làm việc”).
+
+
+1.5.2     Tính toán phụ tải cho từng phân xưởng
+
+Diện tích mặt bằng các phân xưởng được đo trực tiếp từ sơ đồ mặt bằng Hình 1.1 theo tỉ lệ 1/4000
+(1 mm trên bản vẽ ứng với 4 m thực tế) và làm tròn đến 1 m2 :
+
+   1. PX tiện cơ khí (Pđ1 = 2300 kW, S1 = 2718 m2 ): Knc1 = 0,35, cos φ1 = 0,60 (tan φ1 = 1,333),
+      p01 = 15 W/m2 .
+
+           Pđl1 = 0,35 · 2300 = 805,00 kW,         Qđl1 = 805,00 · 1,333 = 1073,07 kVAr
+           Pcs1 = 15 · 2718 · 10−3 = 40,77 kW,     Ptt1 = 805,00 + 40,77 = 845,77 kW
+                                                          √
+           Qtt1 = 1073,07 kVAr,                    Stt1 = 845,772 + 1073,072 = 1366,31 kVA
+
+
+   2. PX dập (Pđ2 = 1800 kW, S2 = 2718 m2 ): Knc2 = 0,55, cos φ2 = 0,65 (tan φ2 = 1,169),
+      p02 = 15 W/m2 .
+
+           Pđl2 = 0,55 · 1800 = 990,00 kW,        Qđl2 = 990,00 · 1,169 = 1157,31 kVAr
+           Pcs2 = 15 · 2718 · 10−3 = 40,77 kW,     Ptt2 = 990,00 + 40,77 = 1030,77 kW
+                                                          √
+           Qtt2 = 1157,31 kVAr,                    Stt2 = 1030,772 + 1157,312 = 1549,79 kVA
+
+
+   3. PX lắp ráp số 1 (Pđ3 = 1000 kW, S3 = 3118 m2 ): Knc3 = 0,35, cos φ3 = 0,60 (tan φ3 =
+      1,333), p03 = 15 W/m2 .
+
+            Pđl3 = 0,35 · 1000 = 350,00 kW,            Qđl3 = 350,00 · 1,333 = 466,55 kVAr
+            Pcs3 = 15 · 3118 · 10−3 = 46,77 kW,        Ptt3 = 350,00 + 46,77 = 396,77 kW
+                                                              √
+            Qtt3 = 466,55 kVAr,                        Stt3 = 396,772 + 466,552 = 612,45 kVA
+
+
+   4. PX lắp ráp số 2 (Pđ4 = 1300 kW, S4 = 2900 m2 ): Knc4 = 0,35, cos φ4 = 0,60 (tan φ4 =
+      1,333), p04 = 15 W/m2 .
+
+            Pđl4 = 0,35 · 1300 = 455,00 kW,            Qđl4 = 455,00 · 1,333 = 606,52 kVAr
+            Pcs4 = 15 · 2900 · 10−3 = 43,50 kW,        Ptt4 = 455,00 + 43,50 = 498,50 kW
+                                                              √
+            Qtt4 = 606,52 kVAr,                        Stt4 = 498,502 + 606,522 = 785,09 kVA
+
+
+   5. Phòng thí nghiệm trung tâm (Pđ6 = 500 kW, S6 = 1477 m2 ): Knc6 = 0,75, cos φ6 = 0,75
+
+
+
+
+                                                  20
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+        (tan φ6 = 0,882), p06 = 20 W/m2 .
+
+            Pđl6 = 0,75 · 500 = 375,00 kW,             Qđl6 = 375,00 · 0,882 = 330,75 kVAr
+            Pcs6 = 20 · 1477 · 10−3 = 29,54 kW,        Ptt6 = 375,00 + 29,54 = 404,54 kW
+                                                              √
+            Qtt6 = 330,75 kVAr,                        Stt6 = 404,542 + 330,752 = 522,54 kVA
+
+
+   6. Phòng kiểm định thử nghiệm (Pđ7 = 400 kW, S7 = 1481 m2 ): Knc7 = 0,75, cos φ7 = 0,75
+      (tan φ7 = 0,882), p07 = 20 W/m2 .
+
+            Pđl7 = 0,75 · 400 = 300,00 kW,             Qđl7 = 300,00 · 0,882 = 264,60 kVAr
+            Pcs7 = 20 · 1481 · 10−3 = 29,62 kW,        Ptt7 = 300,00 + 29,62 = 329,62 kW
+                                                              √
+            Qtt7 = 264,60 kVAr,                        Stt7 = 329,622 + 264,602 = 422,68 kVA
+
+
+   7. Trạm bơm (Pđ8 = 250 kW, S8 = 1860 m2 ): Knc8 = 0,75, cos φ8 = 0,85 (tan φ8 = 0,620),
+      p08 = 12 W/m2 .
+
+            Pđl8 = 0,75 · 250 = 187,50 kW,             Qđl8 = 187,50 · 0,620 = 116,25 kVAr
+            Pcs8 = 12 · 1860 · 10−3 = 22,32 kW,        Ptt8 = 187,50 + 22,32 = 209,82 kW
+                                                              √
+            Qtt8 = 116,25 kVAr,                        Stt8 = 209,822 + 116,252 = 239,87 kVA
+
+
+   8. Phòng thiết kế (Pđ9 = 200 kW, S9 = 2561 m2 ): Knc9 = 0,75, cos φ9 = 0,85 (tan φ9 = 0,620),
+      p09 = 15 W/m2 .
+
+            Pđl9 = 0,75 · 200 = 150,00 kW,             Qđl9 = 150,00 · 0,620 = 93,00 kVAr
+            Pcs9 = 15 · 2561 · 10−3 = 38,42 kW,         Ptt9 = 150,00 + 38,42 = 188,42 kW
+                                                               √
+            Qtt9 = 93,00 kVAr,                          Stt9 = 188,422 + 93,002 = 210,12 kVA
+
+
+1.5.3     Tổng hợp phụ tải tính toán toàn nhà máy
+
+Kết hợp kết quả của PXSCCK ở mục 1.4 với 8 phân xưởng trên, ta lập được bảng tổng hợp phụ tải
+của toàn nhà máy (Bảng 1.5).
+      Xét hệ số đồng thời của 9 phân xưởng trong toàn nhà máy là Kđt = 0,85, phụ tải tính toán toàn
+
+
+
+
+                                                  21
+Bài tập lớn: Cung cấp điện                                                                     Đề 6 (175762-027)
+
+
+               Bảng 1.5: Tổng hợp phụ tải tính toán của các phân xưởng và toàn nhà máy
+
+                                  Pđ                                Pđl      Pcs        Ptt        Qtt      Stt
+TT       Tên phân xưởng                           Knc     cos φ
+                                 (kW)                              (kW)     (kW)       (kW)      (kVAr)   (kVA)
+ 1    PX tiện cơ khí                2300         0,35     0,60    805,00    40,77     845,77    1073,07 1366,31
+ 2    PX dập                        1800         0,55     0,65    990,00    40,77     1030,77 1157,31 1549,79
+ 3    PX lắp ráp số 1               1000         0,35     0,60    350,00    46,77     396,77     466,55   612,45
+ 4    PX lắp ráp số 2               1300         0,35     0,60    455,00    43,50     498,50     606,52   785,09
+ 5    PX sửa chữa cơ khí        212,85             -        -      94,44    22,16     116,60     100,48   153,92
+ 6    Phòng TN trung tâm            500          0,75     0,75    375,00    29,54     404,54     330,75   522,54
+ 7    Phòng kiểm định TN            400          0,75     0,75    300,00    29,62     329,62     264,60   422,68
+ 8    Trạm bơm                      250          0,75     0,85    187,50    22,32     209,82     116,25   239,87
+ 9    Phòng thiết kế                200          0,75     0,85    150,00    38,42     188,42     93,00    210,12
+     Cộng 9 phân xưởng          7962,85            -        -     3706,94   313,87    4020,81 4208,53 5862,77
+Toàn nhà máy (Kđt = 0,85)            -             -      0,69       -        -       3417,69 3577,25 4947,46
+
+
+nhà máy (chưa kể tổn thất trong các trạm biến áp phân xưởng) được xác định như sau:
+
+                                      ∑
+                                      9
+                        Pnm = Kđt ·            Ptti = 0,85 · 4020,81 = 3417,69 kW
+                                      i=1
+                                      ∑9
+                        Qnm = Kđt ·            Qtti = 0,85 · 4208,53 = 3577,25 kVAr
+                                         i=1
+                                √          √
+                        Snm =   2 + Q2 =
+                              Pnm            3417,692 + 3577,252 = 4947,46 kVA
+                                      nm
+                            Pnm    3417,69
+                  cos φnm =      =         = 0,69
+                            Snm    4947,46
+
+      Đối chiếu với Bảng 1-9 (trang 18) trong Sổ tay tra cứu [1], xí nghiệp cơ khí chế tạo máy có
+Tmax = 4500 ÷ 5000 giờ và cos φ = 0,60 ÷ 0,70. Trị số tính toán cos φnm = 0,69 phù hợp với khoảng
+tra bảng và cần được tính toán bù công suất phản kháng ở Chương 2 để nâng lên cos φ ≥ 0,9.
+
+
+
+1.6      Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy
+
+1.6.1    Xác định tâm phụ tải của các phân xưởng và toàn nhà máy
+
+Chọn hệ trục tọa độ Đề-các vuông góc Oxy trên mặt bằng tổng thể nhà máy (Hình 1.1, tỉ lệ 1/4000),
+với gốc O(0; 0) đặt tại góc dưới bên trái khung viền mặt bằng, trục Ox nằm ngang hướng sang phải và
+trục Oy thẳng đứng hướng lên trên (khung bao ngoài 146,94 mm × 91,61 mm, tương ứng kích thước
+thực tế 587,76 m × 366,44 m).
+
+
+                                                          22
+Bài tập lớn: Cung cấp điện                                                            Đề 6 (175762-027)
+
+
+      Coi phụ tải của từng phân xưởng phân bố đều trên diện tích mặt bằng nên tâm phụ tải (xi ; yi )
+của mỗi phân xưởng lấy trùng với trọng tâm hình học của đa giác mặt bằng phân xưởng đó (với PX
+lắp ráp số 1 hình chữ L và Phòng thiết kế hình chữ U, trọng tâm được xác định theo tổng mô-men diện
+tích các hình chữ nhật thành phần). Tọa độ tâm phụ tải điện của toàn nhà máy M (X0 ; Y0 ) được xác
+định theo công thức:               ∑9                        ∑9
+                                     i=1 Stti · xi             i=1 Stti · yi
+                            X0 = ∑9                ,   Y0 = ∑    9                           (1.19)
+                                        i=1 S tti                i=1 S tti
+
+                                               ∑9
+      Thay số liệu tổng hợp từ Bảng 1.6 (với     i=1 Stti = 5862,77 kVA), thu được tọa độ tâm phụ tải
+toàn nhà máy:
+
+                       1 167 327,73                              1 343 896,22
+                X0 =                = 199,11 m,           Y0 =                = 229,23 m
+                          5862,77                                   5862,77
+
+Quy đổi sang bản vẽ tỉ lệ 1/4000 (1 mm ứng với 4 m thực tế), tâm phụ tải toàn nhà máy nằm tại
+M (49,78 mm; 57,31 mm). Đây là vị trí tối ưu về mô-men phụ tải để xem xét đặt trạm biến áp trung
+gian hoặc trạm phân phối trung tâm ở Chương 2.
+
+
+1.6.2    Biểu đồ phụ tải toàn nhà máy
+
+Theo tài liệu [1], biểu đồ phụ tải của mỗi phân xưởng thứ i là một hình tròn có tâm đặt tại tâm phụ tải
+(xi ; yi ) và diện tích tỉ lệ với công suất biểu kiến tính toán Stti theo tỉ lệ xích m:
+                                                    √
+                                                          Stti
+                                            Ri =                                                 (1.20)
+                                                         π·m
+
+Chọn tỉ lệ xích công suất m = 10 kVA/mm2 để các vòng tròn phụ tải hiển thị rõ nét trên mặt bằng tỉ
+lệ 1/4000 mà không chồng lấn lên nhau.
+      Mỗi hình tròn được chia thành hai hình quạt: phần hình quạt để trắng biểu diễn phụ tải chiếu
+sáng (vẽ thuận chiều kim đồng hồ kể từ tia thẳng đứng hướng 12h) và phần hình quạt gạch chéo biểu
+diễn phụ tải động lực. Góc ở tâm của phần phụ tải chiếu sáng được xác định theo tỉ lệ công suất tác
+dụng:
+                                                360◦ · Pcsi
+                                         αcsi =                                             (1.21)
+                                                   Ptti
+
+      Kết quả tính toán tọa độ tâm phụ tải, bán kính Ri và góc chiếu sáng αcsi của 9 phân xưởng được
+tổng hợp trong Bảng 1.6, và biểu đồ phụ tải toàn nhà máy được thể hiện trên Hình 1.3.
+
+
+
+
+                                                    23
+Bài tập lớn: Cung cấp điện                                                                                               Đề 6 (175762-027)
+
+
+
+
+           Bảng 1.6: Diện tích, tọa độ tâm phụ tải và thông số biểu đồ phụ tải các phân xưởng
+
+                                        Si        Pcs            Ptt           Stt          xi             yi              Ri           αcs
+TT       Tên phân xưởng
+                                       (m2 )     (kW)           (kW)         (kVA)         (m)            (m)             (mm)         (độ)
+ 1      PX tiện cơ khí                 2718      40,77         845,77       1366,31       73,07          273,90            6,59        17,35
+ 2      PX dập                         2718      40,77        1030,77 1549,79             73,07          216,66            7,02        14,24
+ 3      PX lắp ráp số 1                3118      46,77         396,77        612,45      246,65          282,24            4,42        42,44
+ 4      PX lắp ráp số 2                2900      43,50         498,50        785,09      339,34          268,99            5,00        31,41
+ 5      PX sửa chữa cơ khí             1477      22,16         116,60        153,92      113,79          98,55             2,21        68,42
+ 6      Phòng TN trung tâm             1477      29,54         404,54        522,54      274,66          177,97            4,08        26,29
+ 7      Phòng kiểm định TN             1481      29,62         329,62        422,68      480,99          155,79            3,67        32,35
+ 8      Trạm bơm                       1860      22,32         209,82        239,87      482,60          248,41            2,76        38,30
+ 9      Phòng thiết kế                 2561      38,42         188,42        210,12      269,72          77,32             2,59        73,41
+ Tổng / Tâm phụ tải M              20 310        313,87       4020,81 5862,77            199,11          229,23              -           -
+
+
+
+
+ y (m)
+
+
+                                                                                  Từ Hệ thống điện đến
+                 (1) 1366,31                          (3) 612,45
+  300
+
+
+
+                                                                                                                         (8) 239,87
+
+                                                                           (4) 785,09
+                                        M (199,11; 229,23)
+  200
+
+                 (2) 1549,79
+                                                                                                                          (7) 422,68
+                                                             (6) 522,54
+
+                          (5) 153,92
+
+  100
+                                                                                                Phụ tải động lực
+                                                                                                Phụ tải chiếu sáng
+                                                          (9) 210,12
+                                                                                                Tâm phụ tải nhà máy
+                                                                                         Tỉ lệ: 1/4000; m = 10 kVA/mm2 (kVA)
+
+
+     O                    100                  200                   300                  400                      500                  x (m)
+
+                                       Hình 1.3: Biểu đồ phụ tải điện toàn nhà máy
+
+
+
+
+                                                                    24
+                                      Chương 2
+THIẾT KẾ MẠNG ĐIỆN CAO ÁP CHO TOÀN NHÀ
+                 MÁY
+
+Theo nhiệm vụ thiết kế được giao, nguồn cấp điện cho nhà máy là đường dây trên không dây nhôm lõi
+thép (AC) dài L = 11 km xuất tuyến từ trạm biến áp khu vực với cấp điện áp định mức Uđm = 35 kV,
+dung lượng ngắn mạch SN = 250 MVA. Kiểm nghiệm lại cấp điện áp nguồn theo công thức kinh
+nghiệm Still với phụ tải tác dụng toàn nhà máy Pnm = 3417,69 kW:
+                          √                      √
+             Ukt = 4,34    L + 0,016 · Pnm = 4,34 11 + 0,016 · 3417,69 = 35,17 kV             (2.1)
+
+Giá trị tính toán Ukt = 35,17 kV gần như trùng khớp với cấp điện áp tiêu chuẩn Uđm = 35 kV, khẳng
+định cấp điện áp nguồn đề bài giao là hợp lí về mặt kinh tế và kĩ thuật.
+
+
+
+2.1     Chọn vị trí, số lượng và dung lượng trạm biến áp phân xưởng
+
+2.1.1   Xác định số lượng và vị trí các TBAPX và trạm trung tâm
+
+Việc lựa chọn số lượng và vị trí các trạm biến áp phân xưởng (TBAPX) phải đồng thời thỏa mãn các
+nguyên tắc kĩ thuật sau:
+
+   • Đặt gần tâm phụ tải của các phân xưởng có công suất lớn để rút ngắn chiều dài cáp hạ áp 0,4 kV
+     (tránh kéo dòng tải hàng nghìn ampe đi xa gây tổn thất điện năng và sụt áp ∆U > 5%).
+
+   • Thuận tiện cho vận chuyển, lắp đặt, bảo dưỡng máy biến áp, thông gió, phòng chống cháy nổ
+     và không cản trở giao thông nội bộ.
+
+   • Bảo đảm yêu cầu độ tin cậy cung cấp điện theo phân loại hộ tiêu thụ (Bảng 1.1): 6 phân xưởng
+     hộ loại I (PX1–PX4, PX6, PX7) cần cấp điện từ trạm 2 máy biến áp làm việc song song; 3 phân
+     xưởng hộ loại III công suất nhỏ (PX5: 153,92 kVA, PX8: 239,87 kVA, PX9: 210,12 kVA) không
+     đặt trạm biến áp riêng gây lãng phí vốn đầu tư cao áp mà ghép vào TBAPX gần nhất bằng cáp
+     ngầm hạ áp 0,4 kV.
+
+     Căn cứ vào phân bố hình học trên mặt bằng (Hình 1.1) và số liệu phụ tải ở Bảng 1.5, toàn nhà
+máy được bố trí 6 TBAPX kí hiệu từ B1 đến B6 đặt ngay sát tường ngoài của 6 phân xưởng hộ loại I
+như sau:
+
+                                               25
+Bài tập lớn: Cung cấp điện                                                             Đề 6 (175762-027)
+
+
+    • Trạm B1 (đặt sát tường Đông PX1 tại (116,0; 274,0) m): Cấp điện cho PX1 (PX tiện cơ khí,
+      loại I).
+
+    • Trạm B2 (đặt sát góc Đông Nam PX2 tại (114,0; 198,0) m): Cấp điện cho PX2 (PX dập, loại
+      I) và kéo cáp ngầm hạ áp 0,4 kV đi thẳng xuống phía Nam cấp cho PX5 (PX sửa chữa cơ khí,
+      loại III, chiều dài tuyến L = 95 m). Cách ghép này rút ngắn hơn một nửa chiều dài cáp hạ áp
+      so với kéo từ PX6 (245 m) và tận dụng sẵn dự trữ dung lượng của 2 MBA trạm B2 mà không
+      phải nâng cấp công suất MBA.
+
+    • Trạm B3 (đặt tại góc lõm Đông Nam PX3 tại (266,0; 270,6) m): Cấp điện cho PX3 (PX lắp ráp
+      số 1, loại I).
+
+    • Trạm B4 (đặt sát tường Nam PX4 tại (339,0; 227,4) m): Cấp điện cho PX4 (PX lắp ráp số 2,
+      loại I).
+
+    • Trạm B5 (đặt sát tường Đông PX6 tại (308,0; 178,0) m): Cấp điện cho PX6 (Phòng thí nghiệm
+      trung tâm, loại I) và kéo cáp ngầm hạ áp 0,4 kV thẳng xuống phía Nam cấp cho PX9 (Phòng
+      thiết kế, loại III, L = 85 m).
+
+    • Trạm B6 (đặt sát tường Bắc PX7 tại (481,0; 172,0) m): Cấp điện cho PX7 (Phòng kiểm định
+      thử nghiệm, loại I) và kéo cáp ngầm hạ áp 0,4 kV thẳng lên phía Bắc cấp cho PX8 (Trạm bơm,
+      loại III, L = 65 m).
+
+       Vị trí đặt Trạm trung tâm (TBATG hoặc TPPTT): Theo sơ đồ mặt bằng đề bài giao (Hình
+1.1), vị trí đường dây trên không 35 kV từ hệ thống điện đi vào nhà máy đã được ấn định ở khu đất
+trống phía Đông PX4 (giữa PX4 và PX8). Để đón trực tiếp đường dây trên không từ hệ thống về mà
+không phải kéo dây trần cao áp băng qua nóc các phân xưởng, trạm trung tâm được đặt ngay sát dưới
+đầu mũi tên nguồn đến với tâm trạm tại tọa độ (401,0; 260,0) m. Toàn bộ 6 tuyến cáp ngầm trung áp
+từ trạm trung tâm tới 6 TBAPX và 3 tuyến cáp hạ áp liên xưởng đều đi dọc theo các hành lang giao
+thông giữa các phân xưởng (không cắt qua công trình), chiều dài thực tế Lcáp được tính từ chiều dài
+đi vuông góc theo hành lang cộng thêm 6 ÷ 11 m dự phòng uốn cáp và đấu nối tủ (Bảng 2.1).
+
+
+2.1.2    Chọn số lượng, dung lượng và tra thông số MBA thực
+
+Do cả 6 trạm biến áp phân xưởng (B1–B6) đều cấp điện cho các phân xưởng thuộc hộ tiêu thụ loại I,
+mỗi trạm đều được bố trí n = 2 máy biến áp làm việc song song. Công suất tính toán của mỗi trạm
+được xác định bằng phép cộng vectơ từ phụ tải các phân xưởng thành phần (Bảng 1.5):
+                           ∑                      ∑                      √
+                                                                            2
+                 Ptrạm =       Ptti ,   Qtrạm =       Qtti ,   Strạm =    Ptrạm + Q2trạm           (2.2)
+
+
+      Dung lượng định mức SđmB của mỗi MBA (chọn loại MBA dầu ba pha hai cuộn dây do Công
+ty Thiết bị điện Đông Anh chế tạo, đã nhiệt đới hóa nên hệ số hiệu chỉnh nhiệt độ khc = 1) phải đồng
+
+                                                  26
+Bài tập lớn: Cung cấp điện                                                               Đề 6 (175762-027)
+
+
+             Bảng 2.1: Tọa độ các trạm và chiều dài tuyến cáp trong mặt bằng nhà máy
+
+                                                                                Khoảng
+                                                                Tọa độ đích                  Chiều dài đi
+ TT      Tuyến cáp            Điểm đầu – Điểm cuối                             cách thẳng
+                                                                   (m)                        cáp L (m)
+                                                                                  (m)
+  1   Trung tâm – B1    TT – Tường Đông PX1                  (116,0; 274,0)      285,34          405
+  2   Trung tâm – B2    TT – Góc ĐN PX2                      (114,0; 198,0)      293,62          365
+  3   Trung tâm – B3    TT – Góc lõm ĐN PX3                  (266,0; 270,6)      135,42          240
+  4   Trung tâm – B4    TT – Tường Nam PX4                   (339,0; 227,4)      70,05           105
+  5   Trung tâm – B5    TT – Tường Đông PX6                  (308,0; 178,0)      123,99          195
+  6   Trung tâm – B6    TT – Tường Bắc PX7                   (481,0; 172,0)      118,93          175
+         Tổng chiều dài 6 tuyến trung áp (1 mạch / lộ kép 2 mạch)                  -          1485 / 2970
+  7   Hạ áp B2 – PX5    B2 – Tường Bắc PX5                   (114,0; 111,1)      86,90            95
+  8   Hạ áp B5 – PX9    B5 – Tường ĐB PX9                    (308,0; 100,9)      77,10            85
+  9   Hạ áp B6 – PX8    B6 – Tường Nam PX8                   (481,0; 227,9)      55,90            65
+               Tổng chiều dài 3 tuyến cáp hạ áp liên xưởng                         -             245
+
+
+thời thỏa mãn hai điều kiện theo giáo trình Cung cấp điện [1, 2]:
+
+   1. Chế độ làm việc bình thường (n = 2 MBA chạy song song):
+
+                                                        Strạm
+                                               SđmB ≥                                                  (2.3)
+                                                         2
+
+   2. Chế độ quá tải sự cố khi nghỉ 1 MBA: Cho phép cắt phụ tải loại III dùng chung trạm (nếu có);
+      máy biến áp còn lại được phép quá tải sự cố tối đa kqt = 1,4 trong thời gian không quá 5 ngày
+      đêm (mỗi ngày không quá 6 giờ với hệ số điền kín trước sự cố ≤ 0,75):
+
+                                                                       Stt,I
+                                    1,4 · SđmB ≥ Stt,I =⇒ SđmB ≥                                       (2.4)
+                                                                       1,4
+
+      Kết quả chọn dung lượng MBA và kiểm tra hệ số tải bình thường Ktải = Strạm /(2SđmB ) cùng hệ
+số quá tải sự cố kqt,sc = Stt,I /SđmB ≤ 1,40 cho 6 TBAPX được lập ở Bảng 2.2. Đối với Trạm biến áp
+trung gian (TBATG 35/10,5 kV trong Phương án 1), phụ tải toàn nhà máy Snm = 4947,46 kVA (riêng
+hộ loại I có SI,nm = 4456,82 kVA); kiểm tra điều kiện quá tải sự cố 4947,46
+                                                                        1,4
+                                                                            = 3533,90 kVA (hoặc kể
+cả 3% tổn thất các TBAPX là 3640 kVA), ta chọn 2 × 4000 kVA (MBA trung gian 35/10,5 kV Đông
+Anh, Ktải = 0,62, kqt,sc = 1,24 ≤ 1,40 ngay cả khi chưa cắt hộ loại III).
+       Toàn bộ các máy biến áp phân phối (400, 560, 630, 1000, 1250 kVA ở cả hai cấp 10/0,4 kV và
+35/0,4 kV) được tra từ Phụ lục PL6 (giáo trình Cung cấp điện) / Bảng 1-20 trong Sổ tay tra cứu thiết
+bị [4], còn máy biến áp trung gian 4000 kVA − 35/10,5 kV được tra từ Bảng 1-21 [4] (Công ty Thiết
+bị điện Đông Anh chế tạo), tổng hợp tại Bảng 2.3.
+
+                                                 27
+Bài tập lớn: Cung cấp điện                                                               Đề 6 (175762-027)
+
+
+          Bảng 2.2: Kết quả chọn dung lượng MBA và kiểm tra quá tải sự cố cho 6 TBAPX
+
+                                                                                      Chọn
+     Phân xưởng       Ptrạm     Qtrạm     Strạm      Stt,I   Strạm /2   Stt,I /1,4    MBA
+Trạm                                                                                            Ktải   kqt,sc
+      cấp điện        (kW)     (kVAr)    (kVA)      (kVA)    (kVA)       (kVA)        (n ×
+                                                                                      SđmB )
+ B1     PX1           845,77   1073,07   1366,31   1366,31   683,16     975,94       2 × 1000   0,68   1,37
+ B2     PX2 + PX5    1147,37   1257,79   1702,50   1549,79   851,25     1106,99      2 × 1250   0,68   1,24
+ B3     PX3           396,77   466,55    612,45     612,45   306,23     437,46       2 × 560    0,55   1,09
+ B4     PX4           498,50   606,52    785,09     785,09   392,55     560,78       2 × 630    0,62   1,25
+ B5     PX6 + PX9     592,96   423,75    728,81     522,54   364,41     373,24       2 × 400    0,91   1,31
+ B6     PX7 + PX8     539,44   380,85    660,33     422,68   330,17     301,91       2 × 400    0,83   1,06
+                                                                                                        ≤
+  Tổng 6 TBAPX       4020,81   4208,53      -           -       -           -        8480 kVA    -
+                                                                                                       1,40
+
+
+
+2.2      Đề xuất và lựa chọn phương án cung cấp điện
+
+2.2.1     Các phương án cấp điện từ nguồn 35 kV
+
+Với cùng hệ thống 6 TBAPX (B1–B6) đã xác định ở Mục 2.1, ta đề xuất 2 phương án thiết kế mạng
+cao áp bên trong nhà máy để so sánh kinh tế – kĩ thuật:
+
+   1. Phương án 1 (Dùng Trạm biến áp trung gian – TBATG 35/10,5 kV): Hai lộ đường dây trên
+      không 35 kV đi vào TBATG đặt 2 × 4000 kVA (35/10,5 kV) để hạ xuống cấp trung áp 10 kV.
+      Từ thanh góp 10 kV phân đoạn của TBATG, đi 6 tuyến cáp ngầm XLPE lộ kép 10 kV theo sơ
+      đồ hình tia cấp tới 6 TBAPX B1–B6 (10/0,4 kV).
+
+   2. Phương án 2 (Dùng Trạm phân phối trung tâm – TPPTT 35 kV, dẫn sâu 35 kV): Hai lộ
+      đường dây trên không 35 kV đi trực tiếp vào thanh góp 35 kV phân đoạn của TPPTT (không
+      qua cấp biến áp trung gian). Từ thanh góp 35 kV của TPPTT, đi 6 tuyến cáp ngầm XLPE lộ kép
+      35 kV dẫn sâu theo sơ đồ hình tia cấp thẳng tới 6 TBAPX B1–B6 (35/0,4 kV).
+
+       Sơ đồ bố trí mặt bằng và hướng đi cáp của Phương án 1 và Phương án 2 được thể hiện trên Hình
+2.1.
+
+
+2.2.2     Chọn sơ bộ cáp và máy cắt cao áp cho 2 phương án
+
+Để làm cơ sở tính toán tổn thất và vốn đầu tư khi so sánh kinh tế – kĩ thuật ở Mục 2.2.3, ta tiến hành
+chọn sơ bộ tiết diện cáp (trung áp, hạ áp liên phân xưởng) và máy cắt điện cao áp riêng cho từng
+phương án theo các điều kiện chung sau:
+
+
+
+                                                   28
+Bài tập lớn: Cung cấp điện                                                                    Đề 6 (175762-027)
+
+
+    Bảng 2.3: Thông số kĩ thuật các MBA thực do Công ty Thiết bị điện Đông Anh chế tạo [4]
+
+                   SđmB        Uđm        ∆P0               ∆PN           I0            UN          Trạm áp
+   Loại MBA
+                  (kVA)        (kV)       (kW)              (kW)         (%)            (%)          dụng
+                                                                                                    TBATG
+MBA trung gian     4000      35/10,5         4,70           29,40        0,7            7,0
+                                                                                                     (PA1)
+MBA phân phối       400       10/0,4         0,84            4,46        1,5            4,0       B5, B6 (PA1)
+MBA phân phối       560       10/0,4         0,94            5,21        1,5            4,0        B3 (PA1)
+MBA phân phối       630       10/0,4         1,10            6,01        1,4            4,5        B4 (PA1)
+MBA phân phối      1000       10/0,4         1,55            9,00        1,3            5,0        B1 (PA1)
+MBA phân phối      1250       10/0,4         1,71           12,80        1,2            5,5        B2 (PA1)
+MBA phân phối       400       35/0,4         0,92            4,60        1,5            5,0       B5, B6 (PA2)
+MBA phân phối       560       35/0,4         1,06            5,47        1,5            5,0        B3 (PA2)
+MBA phân phối       630       35/0,4         1,25            6,21        1,4            5,5        B4 (PA2)
+MBA phân phối      1000       35/0,4         1,68           10,00        1,3            6,0        B1 (PA2)
+MBA phân phối      1250       35/0,4         1,81           13,90        1,2            6,5        B2 (PA2)
+
+
+    • Cáp ngầm trung áp lộ kép: Chọn theo mật độ dòng điện kinh tế Jkt = 3,1 A/mm2 (tra Bảng
+      1-78 [4] ứng với cáp đồng cách điện XLPE và Tmax = 5000 giờ). Với n = 2 sợi cáp đồng 3 lõi
+      XLPE, đai thép, vỏ PVC đi song song trong cùng hào đất (nhiệt độ đất 25◦ C, khoảng cách giữa
+      hai cáp 100 mm), tra Bảng 1-76 và Bảng 1-77 [4] được k1 = 1,00, k2 = 0,90. Dòng làm việc
+      bình thường trên 1 sợi, tiết diện kinh tế và điều kiện phát nóng khi sự cố (đứt 1 cáp):
+
+                                 Strạm                      Ilv
+                          Ilv = √        ,          Fkt =       ,   Isc = 2 · Ilv ≤ k1 k2 Icp             (2.5)
+                               2 3 · Uđm                    Jkt
+
+      Kiểm tra tổn thất điện áp sự cố khi đứt 1 sợi cáp: ∆Usc % = (Ptrạm r10·U
+                                                                          0 +Qtrạm x0 )L
+                                                                               2         ≤ 10%.
+                                                                                   đm
+
+
+    • Cáp ngầm hạ áp 0,4 kV liên phân xưởng: Ba phân xưởng hộ loại III (PX5, PX8, PX9) được
+      cấp điện bằng cáp đơn lõi đồng cách điện PVC 4 lõi hãng LENS (tra Bảng 1-68 [4], k1 = k2 =
+      1,00, x0 = 0,08 Ω/km), chọn theo dòng phát nóng Icp ≥ Ilv = √3·0,38
+                                                                    Stt
+                                                                          và kiểm tra tổn thất điện
+      áp ∆U % ≤ 5%.
+
+    • Máy cắt cao áp: Chỉ đặt tại trạm trung tâm (sơ đồ 1 hệ thống thanh góp có phân đoạn), tại phía
+      cao áp của 6 TBAPX (SđmB ≤ 1250 kVA) dùng cầu dao cách ly kết hợp cầu chì cao áp. Điều
+      kiện chọn sơ bộ: UđmMC ≥ Uđm,m và IđmMC ≥ Ilv,max .
+
+
+1. Phương án 1 (TBATG 35/10,5 kV – mạng trung áp 10 kV)
+
+    • Chọn cáp trung áp 10 kV và hạ áp 0,4 kV: Tuyến trung áp mang tải lớn nhất là TBATG –
+      B2 (SB2 = 1702,50 kVA) có Ilv = 49,15 A ⇒ Fkt = 15,85 mm2 , Isc = 98,29 A. Tra Phụ lục
+
+
+                                                      29
+     9     Phßng thiÕt kÕ                                       100/200/300                                    III
+     10    ChiÕu s¸ng ph©n x­ëng                                Theo diÖn tÝch
+Bài tập lớn: Cung cấp điện                                                                                    Đề 6 (175762-027)
+
+
+
+
+                                                                           Tõ HÖ thèng ®iÖn ®Õn
+
+
+                          B1                      3
+                 1                                        B3           4        TBATG /
+
+                                                                                                   8
+                                                                                 TPPTT
+
+
+
+                                                                B4
+                 2
+                                                                                                       0,4 kV (65 m)
+                     B2
+                                                      6           B5                          B6
+
+                                                                                                   7
+                          0,4 kV (95 m)
+                                                                0,4 kV (85 m)
+
+
+
+                          5
+                                                      9
+
+
+                                                                                                   Tû lÖ : 1/4000
+
+
+             H×nh 1. S¬ ®å mÆt b»ng toµn nhµ m¸y c¬ khÝ c«ng nghiÖp ®Þa ph­¬ng
+            PA1: TBATG 35/10,5 kV (2 × 4000 kVA) | PA2: TPPTT 35 kV
+            TBAPX (B1–B6, 2 MBA)                  Cáp lộ kép (10 / 35 kV)                 Cáp hạ áp 0,4 kV
+
+
+Hình 2.1: Sơ đồ bố trí trạm biến áp và tuyến cáp mạng cao áp – hạ áp cho Phương án 1 và Phương án
+2
+
+
+      PL23 (cáp đồng 3 lõi XLPE 12 ÷ 24 kV2hãng Furukawa [1]), cỡ cáp tiêu chuẩn nhỏ nhất bảo
+      đảm ổn định nhiệt ngắn mạch (IN 1s = 5,00 kA) là 3 × 35 mm2 (Icp,đất = 170 A ⇒ k1 k2 Icp =
+      153,0 A > 98,29 A; r0 = 0,524 Ω/km, x0 = 0,130 Ω/km). Chọn đồng bộ cáp XLPE 10 kV
+      – 2 × (3 × 35 mm2 ) cho cả 6 tuyến trung áp; tổn thất điện áp sự cố lớn nhất trên tuyến B2
+      (L = 365 m) chỉ là ∆Usc = 0,279% ≪ 10%. Cùng với 3 tuyến cáp hạ áp LENS (B2–PX5 dùng
+      3 × 95 + 50 mm2 , r0 = 0,193 Ω/km; B5–PX9 dùng 3 × 120 + 70 mm2 , r0 = 0,153 Ω/km;
+      B6–PX8 dùng 3 × 150 + 70 mm2 , r0 = 0,124 Ω/km), kết quả chọn cáp cho Phương án 1 được
+      tổng hợp ở Bảng 2.4.
+
+    • Chọn sơ bộ máy cắt cao áp: Phương án 1 sử dụng 2 máy cắt 35 kV phía cao áp của 2 MBA
+      trung gian (Ilv,max = 4947,46
+                             √
+                               3·35
+                                    = 81,61 A khi nghỉ 1 MBA) và 15 máy cắt 10 kV phía thanh góp
+                                                 4947,46
+      phân đoạn (gồm 2 MC lộ tổng có Ilv,max = √   3·10,5
+                                                          = 272,04 A, 1 MC phân đoạn và 12 MC xuất
+      tuyến có Ilv,max = 98,29 A). Tra Bảng 1-36 (ABB 3AF) và Bảng 1-39 (Schneider SF6 ) [4], kết
+      quả chọn sơ bộ máy cắt cho Phương án 1 nêu ở Bảng 2.5.
+
+
+
+
+                                                           30
+Bài tập lớn: Cung cấp điện                                                                        Đề 6 (175762-027)
+
+
+                   Bảng 2.4: Lựa chọn tiết diện cáp trung áp và hạ áp cho Phương án 1
+
+                        Uđm       L       Stt      Ilv     Fkt     Isc                      k1 k2 Icp     ∆U
+             Nhánh                                                         Loại cáp chọn
+                        (kV)     (m)    (kVA)     (A)     (mm2 )   (A)                        (A)         (%)
+
+        Cáp ngầm trung áp 10 kV lộ kép – Furukawa Cu/XLPE (r0 = 0,524 Ω/km, x0 = 0,130 Ω/km)
+
+        TBATG – B1       10      405   1366,31   39,44    12,72    78,88 2×(3×35 mm2 ) 153,0              0,236
+
+        TBATG – B2       10      365   1702,50   49,15    15,85    98,29 2×(3×35 mm2 ) 153,0              0,279
+
+        TBATG – B3       10      240    612,45   17,68     5,70    35,36 2×(3×35 mm2 ) 153,0              0,064
+
+        TBATG – B4       10      105    785,09   22,66     7,31    45,33 2×(3×35 mm2 ) 153,0              0,036
+
+        TBATG – B5       10      195    728,81   21,04     6,79    42,08 2×(3×35 mm2 ) 153,0              0,071
+
+        TBATG – B6       10      175    660,33   19,06     6,15    38,12 2×(3×35 mm2 ) 153,0              0,058
+
+        Cáp ngầm hạ áp 0,4 kV liên phân xưởng (cáp đơn) – LENS Cu/PVC (x0 = 0,080 Ω/km)
+
+        B2 – PX5         0,4      95    153,92   233,86        -    -     3 × 95 + 50 mm2    301,0        2,01
+
+        B5 – PX9         0,4      85    210,12   319,24        -    -     3×120+70 mm2       343,0        2,13
+
+        B6 – PX8         0,4      65    239,87   364,44        -    -     3×150+70 mm2       387,0        1,59
+
+
+
+                     Bảng 2.5: Lựa chọn sơ bộ máy cắt cao áp cho Phương án 1 [4]
+
+                      Mã hiệu /        Ilv,max      Uđm             Iđm          IN cắt           IN max           Số
+   Vị trí đặt
+                       Hãng             (A)        (kV)             (A)          (kA)              (kA)           lượng
+
+Phía 35 kV         36GI-E16
+                                       81,61         36            1250            16                40            2
+TBATG              (Schneider)
+
+Phía 10 kV         3AF 154-4
+                                       272,04        12            1250            25                63            15
+TBATG              (ABB)
+
+
+
+2. Phương án 2 (TPPTT 35 kV – dẫn sâu 35 kV)
+
+    • Chọn cáp trung áp 35 kV và hạ áp 0,4 kV: Tuyến trung áp mang tải lớn nhất là TPPTT – B2
+      (SB2 = 1702,50 kVA) có Ilv = 14,04 A ⇒ Fkt = 4,53 mm2 , Isc = 28,08 A. Do quy phạm chế
+      tạo cáp cách điện XLPE cấp 20/35(40,5) kV (IEC 60502-2 [4]) yêu cầu tiết diện tối thiểu bảo
+      đảm cường độ điện trường và ổn định nhiệt là 35 mm2 , ta chọn đồng bộ cáp đồng XLPE 35 kV
+      – 2 × (3 × 35 mm2 ) (Icp,đất = 165 A ⇒ k1 k2 Icp = 148,5 A > 28,08 A; r0 = 0,524 Ω/km,
+      x0 = 0,145 Ω/km) cho cả 6 tuyến trung áp; tổn thất điện áp sự cố lớn nhất trên tuyến B2 chỉ
+      còn ∆Usc = 0,023% ≪ 10%. Các tuyến hạ áp liên phân xưởng giữ nguyên như Phương án 1,
+      tổng hợp tại Bảng 2.6.
+
+    • Chọn sơ bộ máy cắt cao áp: Do bỏ cấp biến áp trung gian, toàn trạm TPPTT chỉ dùng đồng bộ
+
+                                                          31
+Bài tập lớn: Cung cấp điện                                                                            Đề 6 (175762-027)
+
+
+       15 máy cắt 35 kV loại SF6 (2 MC lộ tổng ĐDK nguồn có Ilv,max = 81,61 A, 1 MC phân đoạn
+       thanh góp và 12 MC xuất tuyến có Ilv,max = 28,08 A). Chọn máy cắt 36GI-E16 (Schneider) từ
+       Bảng 1-39 [4] như tổng hợp ở Bảng 2.7 (sẽ kiểm tra ổn định động và ổn định nhiệt chi tiết sau
+       khi tính ngắn mạch ở Mục 2.3).
+
+
+                   Bảng 2.6: Lựa chọn tiết diện cáp trung áp và hạ áp cho Phương án 2
+
+                        Uđm      L      Stt       Ilv         Fkt     Isc                       k1 k2 Icp     ∆U
+           Nhánh                                                               Loại cáp chọn
+                        (kV)    (m)   (kVA)      (A)         (mm2 )   (A)                         (A)         (%)
+
+        Cáp ngầm trung áp 35 kV lộ kép – Cu/XLPE 20/35 kV (r0 = 0,524 Ω/km, x0 = 0,145 Ω/km)
+
+        TPPTT – B1       35     405   1366,31   11,27         3,64    22,54 2×(3×35 mm2 ) 148,5             0,020
+
+        TPPTT – B2       35     365   1702,50   14,04         4,53    28,08 2×(3×35 mm2 ) 148,5             0,023
+
+        TPPTT – B3       35     240   612,45     5,05         1,63    10,10 2×(3×35 mm2 ) 148,5             0,005
+
+        TPPTT – B4       35     105   785,09     6,48         2,09    12,95 2×(3×35 mm2 ) 148,5             0,003
+
+        TPPTT – B5       35     195   728,81     6,01         1,94    12,02 2×(3×35 mm2 ) 148,5             0,006
+
+        TPPTT – B6       35     175   660,33     5,45         1,76    10,89 2×(3×35 mm2 ) 148,5             0,005
+
+        Cáp ngầm hạ áp 0,4 kV liên phân xưởng (cáp đơn) – LENS Cu/PVC (x0 = 0,080 Ω/km)
+
+        B2 – PX5         0,4    95    153,92    233,86         -       -      3 × 95 + 50 mm2    301,0        2,01
+
+        B5 – PX9         0,4    85    210,12    319,24         -       -      3×120+70 mm2       343,0        2,13
+
+        B6 – PX8         0,4    65    239,87    364,44         -       -      3×150+70 mm2       387,0        1,59
+
+
+
+                     Bảng 2.7: Lựa chọn sơ bộ máy cắt cao áp cho Phương án 2 [4]
+
+                       Mã hiệu /      Ilv,max       Uđm                Iđm            IN cắt          IN max          Số
+    Vị trí đặt
+                         Hãng           (A)         (kV)                (A)           (kA)             (kA)          lượng
+
+Lộ tổng & phân      36GI-E16
+                                       81,61            36             1250            16                40           3
+đoạn                (Schneider)
+
+Xuất tuyến đi       36GI-E16
+                                       28,08            36             1250            16                40           12
+TBAPX               (Schneider)
+
+
+
+
+                                                         32
+Bài tập lớn: Cung cấp điện                                                            Đề 6 (175762-027)
+
+
+
+2.2.3    So sánh kinh tế – kĩ thuật và chọn phương án tối ưu
+
+1. Tính tổn thất điện năng hàng năm (∆A)
+
+Với thời gian sử dụng công suất lớn nhất Tmax = 5000 giờ/năm, thời gian tổn thất công suất lớn nhất
+τ được xác định theo công thức kinh nghiệm [1]:
+                (                   )2
+             τ = 0,124 + Tmax · 10−4 · 8760 = (0,124 + 0,5)2 · 8760 = 3410,93 giờ                 (2.6)
+
+
+      Tổn thất điện năng trên từng tuyến cáp (với tuyến cáp trung áp lộ kép gồm n = 2 sợi song song
+có điện trở tương đương Rtđ = r02·L ; tuyến cáp hạ áp đơn n = 1 có R = r0 · L) và trong mỗi trạm biến
+áp gồm NB = 2 MBA giống nhau làm việc song song được tính theo:
+
+                                       Stt2
+                             ∆Acáp =    2
+                                            · Rtđ · τ · 10−3    (kWh/năm)                         (2.7)
+                                       Uđm
+                                                    (          )2
+                                            1            Stt
+                 ∆ATBA = NB · ∆P0 · 8760 +                          ∆PN · τ   (kWh/năm)           (2.8)
+                                           NB           SđmB
+Kết quả tính tổn thất điện năng trên toàn bộ các tuyến cáp và trong các trạm biến áp của 2 phương án
+được trình bày ở Bảng 2.8 và Bảng 2.9.
+
+
+
+
+                                                  33
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+    Bảng 2.8: Tổn thất điện năng hàng năm trên các tuyến cáp của Phương án 1 và Phương án 2
+
+                       L             Stt           r0          Rtđ     ∆A – PA1        ∆A – PA2
+   Tuyến cáp
+                     (km)          (kVA)         (Ω/km)        (Ω)     (kWh/năm)       (kWh/năm)
+
+Trung tâm – B1
+                     0,405        1366,31         0,524       0,1061    6756,59          551,56
+(lộ kép)
+
+Trung tâm – B2
+                     0,365        1702,50         0,524       0,0956    9454,56          771,80
+(lộ kép)
+
+Trung tâm – B3
+                     0,240         612,45         0,524       0,0629     804,50           65,67
+(lộ kép)
+
+Trung tâm – B4
+                     0,105         785,09         0,524       0,0275     578,37           47,21
+(lộ kép)
+
+Trung tâm – B5
+                     0,195         728,81         0,524       0,0511     925,63           75,56
+(lộ kép)
+
+Trung tâm – B6
+                     0,175         660,33         0,524       0,0459     681,92           55,67
+(lộ kép)
+
+                 Cộng tổn thất cáp trung áp (∆Acáp TA )                 19201,57        1567,47
+
+Hạ áp B2 – PX5
+                     0,095         153,92         0,193       0,0183    10260,69        10260,69
+(cáp đơn)
+
+Hạ áp B5 – PX9
+                     0,085         210,12         0,153       0,0130    13562,84        13562,84
+(cáp đơn)
+
+Hạ áp B6 – PX8
+                     0,065         239,87         0,124       0,0081    10954,50        10954,50
+(cáp đơn)
+
+                  Cộng tổn thất cáp hạ áp (∆Acáp HA )                   34778,03        34778,03
+
+            Tổng tổn thất điện năng trên đường dây (∆Adây )             53979,60        36345,50
+
+
+
+
+                                                  34
+Bài tập lớn: Cung cấp điện                                                                     Đề 6 (175762-027)
+
+
+  Bảng 2.9: Tổn thất điện năng hàng năm trong các trạm biến áp của Phương án 1 và Phương án 2
+
+             n × SđmB      Stt     ∆P0 PA1     ∆PN PA1       ∆P0 PA2    ∆PN PA2     ∆ATBA PA1         ∆ATBA PA2
+  Trạm
+              (kVA)      (kVA)      (kW)        (kW)          (kW)       (kW)       (kWh/năm)         (kWh/năm)
+
+     B1      2 × 1000   1366,31         1,55     9,00         1,68       10,00        55809,72         61271,07
+
+     B2      2 × 1250   1702,50         1,71    12,80         1,81       13,90        70454,73         75686,82
+
+     B3       2 × 560    612,45         0,94     5,21         1,06        5,47        27096,67         29729,44
+
+     B4       2 × 630    785,09         1,10     6,01         1,25        6,21        35189,51         38347,21
+
+     B5       2 × 400    728,81         0,84     4,46         0,92        4,60        39968,26         42162,50
+
+     B6       2 × 400    660,33         0,84     4,46         0,92        4,60        35445,87         37498,16
+
+ TBATG       2 × 4000   4947,46         4,70    29,40           -             -      159050,95           0,00
+
+                  Tổng tổn thất điện năng trong các TBA (∆ATBA )                     423015,71        284695,20
+
+
+
+2. Tính vốn đầu tư (V ) và hàm chi phí quy đổi hàng năm (Z)
+
+Chi phí đầu tư ban đầu cho các hạng mục thiết bị chính khác nhau giữa hai phương án (máy biến áp,
+cáp trung áp lộ kép tổng chiều dài 2 × 1,485 = 2,97 km, cáp hạ áp liên xưởng và máy cắt cao áp) được
+thống kê ở Bảng 2.10.
+
+          Bảng 2.10: Tính toán vốn đầu tư xây dựng mạng điện cho Phương án 1 và Phương án 2
+                                                              Đơn giá    SL       Tiền PA1      SL     Tiền PA2
+ TT                 Hạng mục thiết bị               ĐVT
+                                                               (tr.đ)    PA1        (tr.đ)      PA2      (tr.đ)
+
+ 1    MBA trung gian 35/10,5 kV – 4000 kVA          Máy         650       2       1300,00        0        0,00
+
+ 2    MBA Đông Anh 10/0,4 kV – 1250 kVA             Máy         305       2        610,00        0        0,00
+
+ 3    MBA Đông Anh 10/0,4 kV – 1000 kVA             Máy         270       2        540,00        0        0,00
+
+ 4    MBA Đông Anh 10/0,4 kV – 630 kVA              Máy         200       2        400,00        0        0,00
+
+ 5    MBA Đông Anh 10/0,4 kV – 560 kVA              Máy         185       2        370,00        0        0,00
+
+ 6    MBA Đông Anh 10/0,4 kV – 400 kVA              Máy         150       4        600,00        0        0,00
+
+ 7    MBA Đông Anh 35/0,4 kV – 1250 kVA             Máy         340       0         0,00         2       680,00
+
+ 8    MBA Đông Anh 35/0,4 kV – 1000 kVA             Máy         300       0         0,00         2       600,00
+
+ 9    MBA Đông Anh 35/0,4 kV – 630 kVA              Máy         230       0         0,00         2       460,00
+
+ 10 MBA Đông Anh 35/0,4 kV – 560 kVA                Máy         215       0         0,00         2       430,00
+
+ 11 MBA Đông Anh 35/0,4 kV – 400 kVA                Máy         175       0         0,00         4       700,00
+
+                                                                                            Tiếp theo ở trang sau
+
+
+                                                        35
+Bài tập lớn: Cung cấp điện                                                                   Đề 6 (175762-027)
+
+
+Bảng 2.10: Tính toán vốn đầu tư xây dựng mạng điện cho Phương án 1 và Phương án 2 (Tiếp theo)
+                                                          Đơn giá      SL        Tiền PA1    SL        Tiền PA2
+ TT              Hạng mục thiết bị                ĐVT
+                                                           (tr.đ)      PA1         (tr.đ)    PA2         (tr.đ)
+
+ 12 Cáp đồng XLPE 10 kV – 3 × 35 mm2               km       220        2,97       653,40      0          0,00
+
+ 13 Cáp đồng XLPE 35 kV – 3 × 35 mm2               km       300         0           0,00     2,97       891,00
+
+ 14 Cáp hạ áp PVC 3 × 95 + 50 mm2 (B2–PX5)         km       130        0,095       12,35     0,095       12,35
+
+ 15 Cáp hạ áp PVC 3 × 120 + 70 mm2 (B5–PX9)        km       160        0,085       13,60     0,085       13,60
+
+ 16 Cáp hạ áp PVC 3 × 150 + 70 mm2 (B6–PX8)        km       195        0,065       12,68     0,065       12,68
+
+ 17 Máy cắt cao áp 10 kV – 1250 A (3AF 154-4)     Chiếc     370         15        5550,00     0          0,00
+
+ 18 Máy cắt cao áp 35 kV – 1250 A (36GI-E16)      Chiếc     520         2         1040,00     15        7800,00
+
+                       Tổng vốn đầu tư (V )                              -        11102,03     -       11599,63
+
+
+
+       Hàm chi phí tính toán quy đổi hàng năm Z được xác định theo công thức [1]:
+
+                                      Z = (avh + atc ) · V + ∆A · c                                           (2.9)
+
+Trong đó: hệ số khấu hao, vận hành cáp và trạm biến áp avh = 0,1; hệ số tiêu chuẩn thu hồi vốn
+đầu tư atc = T1tc = 0,2 (Ttc = 5 năm); giá thành tổn thất điện năng cho sản xuất công nghiệp c =
+1525 đ/kWh = 1,525 · 10−3 triệu đồng/kWh. Kết quả tổng hợp so sánh kinh tế – kĩ thuật hai phương
+án được thể hiện ở Bảng 2.11.
+
+   Bảng 2.11: Bảng tổng hợp so sánh chỉ tiêu kinh tế – kĩ thuật giữa Phương án 1 và Phương án 2
+
+                                                                             Phương án 1
+                                                                                              Phương án 2
+                   Chỉ tiêu so sánh                        Đơn vị              (TBATG
+                                                                                             (TPPTT 35 kV)
+                                                                             35/10,5 kV)
+
+  Tổn thất điện năng trên cáp (∆Adây )                    kWh/năm              53979,60            36345,50
+
+  Tổn thất điện năng trong các TBA (∆ATBA )               kWh/năm              423015,71       284695,20
+
+  Tổng tổn thất điện năng (∆A)                            kWh/năm              476995,31       321040,70
+
+  Vốn đầu tư ban đầu (V )                                 triệu đồng           11102,03            11599,63
+
+  Chi phí khấu hao và thu hồi vốn (avh + atc )V           tr.đ/năm              3330,61            3479,89
+
+  Chi phí tổn thất điện năng hàng năm (∆A · c)            tr.đ/năm              727,42              489,59
+
+  Hàm chi phí quy đổi hàng năm (Z)                        tr.đ/năm              4058,03            3969,48
+
+
+       Nhận xét và kết luận chọn phương án:
+
+      • Về kinh tế: Mặc dù vốn đầu tư ban đầu của Phương án 2 cao hơn Phương án 1 là ∆V =
+
+                                                    36
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+        497,60 triệu đồng (do 15 máy cắt và cáp 35 kV có đơn giá cao hơn cấp 10 kV), nhưng nhờ loại
+        bỏ hoàn toàn cấp biến áp trung gian 35/10,5 kV và giảm dòng điện trên cáp 3,5 lần, Phương án 2
+        giảm được 155954,61 kWh/năm (giảm 32,7%) tổn thất điện năng, tiết kiệm 237,83 triệu đồng/năm
+                                                                   497,60
+        tiền điện tổn thất (thời gian hoàn vốn tăng thêm chỉ Thv = 237,83 ≈ 2,09 năm ≪ Ttc = 5 năm).
+        Tổng chi phí quy đổi hàng năm của Phương án 2 nhỏ hơn Phương án 1 là 88,55 triệu đồng/năm
+        (Z2 = 3969,48 < Z1 = 4058,03 tr.đ/năm).
+
+    • Về kĩ thuật và vận hành: Phương án 2 có sơ đồ đơn giản hơn (ít hơn một cấp điện áp trung
+      gian), tổn thất điện áp mạng cao áp cực nhỏ (∆Usc,max = 0,023%), giảm diện tích đất xây dựng
+      và khối lượng bảo dưỡng do không cần lắp đặt 2 MBA trung gian 4000 kVA ngoài trời.
+
+Từ các phân tích trên, ta quyết định chọn Phương án 2 (dùng Trạm phân phối trung tâm 35 kV dẫn
+sâu trực tiếp tới 6 TBAPX 35/0,4 kV) để tiến hành tính toán thiết kế chi tiết ở các mục tiếp theo.
+
+
+
+2.3      Tính toán chi tiết phương án đã chọn
+
+2.3.1     Chọn dây dẫn đường dây trên không 35 kV từ nguồn về TPPTT
+
+Theo nhiệm vụ thiết kế, nguồn điện cung cấp cho Trạm phân phối trung tâm (TPPTT 35 kV) của nhà
+máy là đường dây trên không lộ kép (2 mạch song song) xuất tuyến từ trạm biến áp khu vực, chiều dài
+L = 11 km, dùng dây nhôm lõi thép (AC), điện áp định mức Uđm = 35 kV, thời gian sử dụng công
+suất lớn nhất Tmax = 5000 giờ/năm.
+     Phụ tải toàn nhà máy đặt tại thanh góp 35 kV của TPPTT (theo kết quả Chương 1, Bảng 1.5)
+gồm Pnm = 3417,69 kW, Qnm = 3577,25 kVAr và Snm = 4947,46 kVA.
+
+   1. Chọn tiết diện theo mật độ dòng điện kinh tế (Jkt ): Vì đường dây cao áp 35 kV dài 11 km
+      và có Tmax = 5000 giờ/năm, tiết diện dây được chọn theo mật độ dòng điện kinh tế. Tra bảng
+      mật độ dòng điện kinh tế trong tài liệu [1, 4] đối với dây nhôm lõi thép (AC) ở Tmax = 3000 ÷
+      5000 giờ/năm, ta được Jkt = 1,1 A/mm2 .
+        Dòng điện làm việc bình thường trên mỗi mạch của đường dây lộ kép:
+
+                                          Snm       4947,46
+                                   Ilv = √        = √       = 40,81 A                          (2.10)
+                                        2 3 · Uđm  2 3 · 35
+
+        Tiết diện kinh tế tính toán của mỗi dây dẫn:
+
+                                              Ilv   40,81
+                                      Fkt =       =       = 37,10 mm2                          (2.11)
+                                              Jkt    1,1
+
+        Chọn dây nhôm lõi thép tiêu chuẩn có tiết diện gần nhất bảo đảm F ≥ Fkt và đồng thời có
+        biên độ dự trữ tổn thất tốt trên tuyến dài 11 km là AC-50 (thông số tra sổ tay [4]: tiết diện
+
+                                                   37
+Bài tập lớn: Cung cấp điện                                                           Đề 6 (175762-027)
+
+
+      nhôm 50 mm2 , r0 = 0,65 Ω/km, x0 = 0,395 Ω/km ứng với khoảng cách trung bình hình học
+      Dtb ≈ 2 m, dòng điện cho phép lâu dài ở điều kiện tiêu chuẩn 25◦ C là Icp = 210 A).
+      Ghi chú so sánh với AC-35: Nếu chọn AC-35 (35 mm2 < Fkt , r0 = 0,85 Ω/km), tổn thất
+      điện năng hàng năm trên đường dây lộ kép dài 11 km là ∆AAC-35 = 318 626,7 kWh/năm, cao
+      hơn AC-50 (∆AAC-50 = 243 655,7 kWh/năm) tới 74 971,0 kWh/năm (tương đương khoảng
+      114,33 triệu đồng/năm). Do đó chọn dây AC-50 là hợp lí hơn cả về kinh tế vận hành lẫn dự
+      phòng phụ tải phát triển.
+
+   2. Kiểm tra điều kiện độ bền cơ học và vầng quang: Theo quy phạm trang bị điện đối với đường
+      dây trên không 35 kV, tiết diện tối thiểu của dây nhôm lõi thép theo yêu cầu độ bền cơ học là
+      Fmin,cơ = 35 mm2 . Dây AC-50 có F = 50 mm2 > 35 mm2 nên thỏa mãn điều kiện độ bền cơ
+      học và không xảy ra hiện tượng phóng điện vầng quang ở cấp điện áp 35 kV.
+
+   3. Kiểm tra điều kiện phát nóng lâu dài khi sự cố (đứt 1 mạch): Khi sự cố cắt 1 mạch, mạch
+      còn lại mang toàn bộ phụ tải nhà máy:
+
+                                    Isc = 2 · Ilv = 2 · 40,81 = 81,61 A                         (2.12)
+
+      Xét hệ số hiệu chỉnh theo nhiệt độ môi trường không khí Việt Nam tmt = 35◦ C (nhiệt độ tiêu
+      chuẩn t0 = 25◦ C, nhiệt độ phát nóng cho phép của dây trần nhôm tcp = 70◦ C):
+                                         √                 √
+                                             tcp − tmt         70 − 35
+                                  k1 =                 =               = 0,882                  (2.13)
+                                             tcp − t0          70 − 25
+
+      Dòng điện cho phép đã hiệu chỉnh của dây AC-50:
+
+                  Icp,hc = k1 · Icp = 0,882 · 210 = 185,2 A > Isc = 81,61 A      (Thỏa mãn)
+
+
+   4. Kiểm tra điều kiện tổn thất điện áp (∆U ): Điện trở và điện kháng của 1 mạch đường dây trên
+      không dài L = 11 km:
+
+                                   Rđd = r0 · L = 0,65 · 11 = 7,150 Ω
+                                   Xđd = x0 · L = 0,395 · 11 = 4,345 Ω
+
+         • Chế độ làm việc bình thường (2 mạch song song, mỗi mạch truyền Pnm /2 và Qnm /2):
+
+                       Pnm       Qnm
+                           Rđd +     Xđd   1708,85 · 7,150 + 1788,63 · 4,345
+                 ∆Ubt = 2         2      =                                   = 571,14 V
+                              Uđm                          35
+
+                                  571,14
+                       ∆Ubt % =          · 100% = 1,63% < ∆Ucp,bt = 5% (Thỏa mãn)
+                                  35000
+
+
+                                                    38
+Bài tập lớn: Cung cấp điện                                                            Đề 6 (175762-027)
+
+
+         • Chế độ sự cố (đứt 1 mạch, 1 mạch truyền toàn bộ Pnm và Qnm ):
+
+                             Pnm Rđd + Qnm Xđd   3417,69 · 7,150 + 3577,25 · 4,345
+                 ∆Usc =                        =                                   = 1142,28 V
+                                    Uđm                          35
+
+                                     1142,31
+                      ∆Usc % =               · 100% = 3,26% < ∆Ucp,sc = 10%      (Thỏa mãn)
+                                      35000
+      Vậy đường dây trên không 35 kV cấp điện từ trạm biến áp khu vực về TPPTT của nhà máy được
+chọn là đường dây lộ kép dùng dây AC-50 (2 × 3 dây AC-50, tổng hợp thông số ở Bảng 2.12).
+
+Bảng 2.12: Thông số kĩ thuật và kết quả kiểm tra đường dây trên không 35 kV từ nguồn về TPPTT
+
+                                                                Rđd / Xđd    Isc /    ∆Ubt /
+                              Loại        L      r0     x0
+           Đường dây                                              (Ω/1      Icp,hc    ∆Usc
+                              dây       (km)   (Ω/km) (Ω/km)
+                                                                 mạch)       (A)       (%)
+         Nguồn – TPPTT                                           7,150 /    81,61 /    1,63 /
+                       AC-50            11,0    0,65    0,395
+         (lộ kép)                                                 4,345      185,2      3,26
+
+
+
+2.3.2    Lựa chọn sơ đồ trạm phân phối trung tâm (TPPTT) và các TBAPX
+
+1. Sơ đồ nguyên lí Trạm phân phối trung tâm (TPPTT 35 kV)
+
+Trạm phân phối trung tâm là đầu mối nhận điện từ hệ thống điện quốc gia (35 kV) và phân phối đến
+toàn bộ 6 trạm biến áp phân xưởng. Do phần lớn phụ tải của nhà máy thuộc hộ tiêu thụ loại I (6/9 phân
+xưởng, chiếm 90,1% tổng công suất biểu kiến), sơ đồ nối dây của TPPTT phải bảo đảm tính liên tục
+cung cấp điện, an toàn, linh hoạt khi thao tác, bảo dưỡng và dễ cô lập sự cố.
+      Theo đó, ta lựa chọn sơ đồ một hệ thống thanh góp 35 kV có phân đoạn bằng máy cắt với
+cấu hình thiết bị như sau (Hình 2.2):
+
+    • Hai lộ đường dây trên không 35 kV (Lộ 1, Lộ 2 – dây AC-50) đi vào hai phân đoạn thanh góp
+      TG1 và TG2. Trên mỗi lộ nguồn vào trang bị: chống sét van (CSV) bảo vệ quá điện áp khí
+      quyển lan truyền từ đường dây vào trạm, dao cách ly (CL), máy biến dòng điện (BI) đo lường
+      – bảo vệ rơ-le và máy cắt tổng (MC1, MC2 – loại 36GI-E16 của Schneider).
+
+    • Hai phân đoạn thanh góp TG1 và TG2 liên lạc qua máy cắt phân đoạn (MCPĐ – loại 36GI-E16)
+      có trang bị thiết bị tự động đóng nguồn dự phòng (ATS). Ở chế độ vận hành bình thường, MCPĐ
+      có thể mở (hai phân đoạn làm việc độc lập để giảm dòng ngắn mạch) hoặc đóng tùy yêu cầu
+      vận hành; khi mất 1 lộ nguồn, MC tổng lộ sự cố cắt và MCPĐ tự động đóng để cấp điện liên tục
+      cho toàn bộ nhà máy.
+
+    • Trên mỗi phân đoạn thanh góp đặt một bộ máy biến điện áp đo lường (BU) nối sao – sao –
+      tam giác hở (giám sát điện áp và phát tín hiệu báo chạm đất 1 pha ở mạng trung tính cách điện
+      35 kV) và bộ chống sét van thanh góp.
+
+                                                   39
+Bài tập lớn: Cung cấp điện                                                                                     Đề 6 (175762-027)
+
+
+    • Phía xuất tuyến gồm 12 lộ cáp ngầm 35 kV (Cu/XLPE 3 × 35 mm2 ) chia đều sang 2 phân đoạn
+      (6 lộ trên TG1 và 6 lộ trên TG2) để cấp theo sơ đồ hình tia lộ kép tới 6 TBAPX (mỗi TBAPX
+      nhận 1 mạch từ TG1 và 1 mạch từ TG2). Mỗi lộ xuất tuyến được bảo vệ bằng 1 máy cắt (MC –
+      loại 36GI-E16) và 1 bộ biến dòng (BI). Tổng cộng toàn trạm sử dụng đúng 15 máy cắt 35 kV
+      36GI-E16 (đồng nhất với Bảng 2.7 và Bảng 2.10).
+
+
+                           Từ Trạm biến áp khu vực 35 kV – Đường dây trên không lộ kép AC-50 (L = 11 km)
+
+                             Lộ 1                                                                    Lộ 2
+
+
+                                        CSV                                                             CSV
+                              CL1                                                             CL2
+                                                      BU1                       BU2
+                              BI1                                                             BI2
+
+                                     MC1                                                             MC2
+          TG1 (35 kV)                                            MCPĐ                                         TG2 (35 kV)
+
+                                                                  (ATS)
+
+
+
+
+                                                               TPPTT 35 kV
+                                                             (15 MC 36GI-E16)
+
+
+
+
+            B1      B2        B3      B4      B5      B6                        B1     B2     B3     B4       B5     B6
+            (M1)    (M1)      (M1)    (M1)    (M1)    (M1)                      (M2)   (M2)   (M2)   (M2)     (M2)   (M2)
+
+
+
+  12 lộ cáp ngầm Cu/XLPE 35 kV (3 × 35 mm2 ) đi lộ kép tới 6 TBAPX (B1–B6); mỗi trạm nhận 1 mạch từ TG1 (M1) và 1 mạch từ TG2 (M2)
+
+
+          Hình 2.2: Sơ đồ nguyên lí Trạm phân phối trung tâm (TPPTT 35 kV) của nhà máy
+
+
+
+2. Sơ đồ nguyên lí các Trạm biến áp phân xưởng (TBAPX 35/0,4 kV)
+
+Cả 6 trạm biến áp phân xưởng (B1–B6) đều cấp điện cho hộ tiêu thụ loại I nên đều có cấu trúc trạm
+2 máy biến áp làm việc song song, sử dụng sơ đồ nối dây điển hình như Hình 2.3:
+
+    • Phía cao áp 35 kV: Mỗi MBA nhận một lộ cáp ngầm 35 kV độc lập từ hai phân đoạn thanh
+      góp khác nhau của TPPTT (một mạch từ TG1, một mạch từ TG2). Do dung lượng mỗi MBA
+      không lớn (SđmB = 400 ÷ 1250 kVA ≤ 1600 kVA), phía cao áp không đặt máy cắt đắt tiền mà
+      dùng bộ cầu dao cách ly (CL) kết hợp cầu chì cao áp (CC) để đóng cắt khi không tải và bảo
+      vệ ngắn mạch MBA; trước MBA đặt chống sét van (CSV) bảo vệ quá điện áp.
+
+    • Phía hạ áp 0,4 kV: Sử dụng sơ đồ một hệ thống thanh góp 0,4 kV có phân đoạn liên lạc
+      qua aptomat phân đoạn (ATMPĐ có khóa liên động/ATS). Đầu ra mỗi MBA qua aptomat tổng
+      (ATM1, ATM2) cấp vào từng phân đoạn TG1, TG2. Từ hai phân đoạn hạ áp, các aptomat nhánh
+      cấp điện cho các tủ phân phối phân xưởng chính (hộ loại I). Riêng ba trạm B2, B5, B6 có thêm
+      lộ cáp ngầm hạ áp cấp cho các phân xưởng hộ loại III liền kề (PX5, PX9, PX8).
+
+
+                                                                  40
+Bài tập lớn: Cung cấp điện                                                                                              Đề 6 (175762-027)
+
+
+                     Cáp 35 kV từ TG1 – TPPTT (M1)                              Cáp 35 kV từ TG2 – TPPTT (M2)
+
+
+                                                           TBAPX 35/0,4 kV (B1–B6)
+
+                                                 CSV1                                                  CSV2
+                                   CL1                                                    CL2
+
+                                   CC1                                                    CC2
+
+
+
+                                               MBA 1                                                   MBA 2
+
+                  TG1 (0,4 kV)                 ATM1                ATMPĐ                  ATM2          TG2 (0,4 kV)
+
+                                                                    (ATS)
+
+
+
+
+                     Lộ PX chính (1)     Lộ chiếu sáng                               Lộ PX chính (2) PX loại III (nếu có)
+                                                                                                (B2→PX5, B5→PX9, B6→PX8)
+
+
+
+   Hình 2.3: Sơ đồ nguyên lí điển hình Trạm biến áp phân xưởng (TBAPX 35/0,4 kV – 2 MBA)
+
+
+       Cấu hình chi tiết của từng TBAPX được tổng hợp tại Bảng 2.13.
+
+            Bảng 2.13: Tổng hợp cấu hình sơ đồ các Trạm biến áp phân xưởng (B1–B6)
+
+          n × SđmB       Thiết bị phía Thiết bị phía
+ Trạm                                                                                             Phụ tải cấp điện
+         (35/0,4 kV)           35 kV                     0,4 kV
+
+                          2 bộ (CSV +                    TG phân
+  B1     2×1000 kVA                                                     PX1 (PX tiện cơ khí – Loại I)
+                            CL + CC)              đoạn, ATMPĐ
+
+                          2 bộ (CSV +                    TG phân
+  B2     2×1250 kVA                                                     PX2 (Loại I) + cáp đi PX5 (Loại III)
+                            CL + CC)              đoạn, ATMPĐ
+
+                          2 bộ (CSV +                    TG phân
+  B3     2 × 560 kVA                                                    PX3 (PX lắp ráp 1 – Loại I)
+                            CL + CC)              đoạn, ATMPĐ
+
+                          2 bộ (CSV +                    TG phân
+  B4     2 × 630 kVA                                                    PX4 (PX lắp ráp 2 – Loại I)
+                            CL + CC)              đoạn, ATMPĐ
+
+                          2 bộ (CSV +                    TG phân
+  B5     2 × 400 kVA                                                    PX6 (Loại I) + cáp đi PX9 (Loại III)
+                            CL + CC)              đoạn, ATMPĐ
+
+                          2 bộ (CSV +                    TG phân
+  B6     2 × 400 kVA                                                    PX7 (Loại I) + cáp đi PX8 (Loại III)
+                            CL + CC)              đoạn, ATMPĐ
+
+
+
+2.3.3    Chọn cáp cao áp trong nhà máy
+
+Như đã chọn sơ bộ ở Bảng 2.6 (Mục 2.2.2), toàn bộ 6 tuyến cáp ngầm trung áp từ TPPTT 35 kV
+đến 6 TBAPX (B1–B6) đều dùng đồng bộ cáp đồng 3 lõi cách điện XLPE cấp 20/35(40,5) kV, đi lộ
+kép 2 × (3 × 35 mm2 ) (trong đó r0 = 0,524 Ω/km, x0 = 0,145 Ω/km, dòng cho phép hiệu chỉnh
+k1 k2 Icp = 148,5 A > Isc,max = 28,08 A, tổn thất điện áp sự cố lớn nhất ∆Usc,max = 0,023% ≪ 10%).
+
+                                                                      41
+Bài tập lớn: Cung cấp điện                                                                          Đề 6 (175762-027)
+
+
+       Điều kiện ổn định nhiệt khi xảy ra ngắn mạch của các tuyến cáp này được kiểm tra ngay sau khi
+tính toán ngắn mạch ở Mục 2.3.4.
+
+
+2.3.4    Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động
+
+1. Sơ đồ tính toán và thông số quy đổi
+
+Theo yêu cầu thiết kế, nguồn điện có công suất vô cùng lớn và dung lượng ngắn mạch về phía hạ áp
+của trạm biến áp khu vực là SN = 250 MVA tại cấp điện áp định mức Uđm = 35 kV. Ta tiến hành tính
+toán ngắn mạch 3 pha đối xứng (dạng ngắn mạch nguy hiểm nhất) ở chế độ vận hành nặng nề nhất
+(máy cắt phân đoạn MCPĐ đóng, 2 lộ ĐDK AC-50 làm việc song song) để kiểm tra bảo đảm an toàn
+cho toàn bộ thiết bị.
+      Các điểm ngắn mạch cần tính toán (minh họa trên Hình 2.4):
+
+    • Điểm N1 : Trên thanh góp 35 kV của TPPTT, dùng để kiểm tra máy cắt 35 kV, thanh góp, sứ
+      đỡ, dao cách ly và chống sét van.
+
+    • Các điểm N21 ÷ N26 : Tại thanh cái phía cao áp 35 kV của 6 TBAPX (B1–B6), dùng để kiểm
+      tra ổn định nhiệt cáp ngầm 35 kV, cầu chì cao áp và dao cách ly các trạm.
+
+    • Các điểm N31 ÷ N36 : Tại thanh cái phía hạ áp 0,4 kV của 6 TBAPX (B1–B6), dùng để kiểm
+      tra khả năng cắt của aptomat tổng và aptomat phân đoạn hạ áp trong từng trạm.
+
+                                          TPPTT 35 kV                                          TG 0,4 kV
+                                                                                    TBAPX Bi
+                         ĐDK 2×AC-50, 11 km                               2
+                                                         Cáp XLPE 3 × 35 mm
+              HT   ∼
+
+
+
+
+                             XHT       ZĐDK                  Zcáp i                     ZB,i
+
+
+
+                                                    N1                        N2i                    N3i
+
+
+
+        Hình 2.4: Sơ đồ nguyên lí và sơ đồ thay thế tính toán ngắn mạch mạng điện nhà máy
+
+      Điện áp trung bình của lưới 35 kV:
+
+                                   Utb = 1,05 · Uđm = 1,05 · 35 = 36,75 kV                                     (2.14)
+
+Điện kháng của hệ thống điện (quy đổi về cấp 35 kV):
+
+                                                Utb2   36,752
+                                      XHT =          =        = 5,402 Ω                                        (2.15)
+                                                SN      250
+
+
+
+
+                                                            42
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+Điện trở và điện kháng của đường dây trên không lộ kép AC-50 (L = 11 km, 2 mạch làm việc song
+song):
+
+                r0 · L   0,65 · 11                        x0 · L   0,395 · 11
+     RĐDK =            =           = 3,575 Ω,    XĐDK =          =            = 2,173 Ω         (2.16)
+                  2         2                               2          2
+
+Thông số điện trở và điện kháng của đường dây trên không và 6 tuyến cáp ngầm 35 kV được tổng hợp
+ở Bảng 2.14.
+
+           Bảng 2.14: Thông số điện trở và điện kháng của đường dây và cáp trung áp 35 kV
+
+  Tuyến đường                          L             r0         x0           R              X
+                   Loại dây / cáp
+    dây / cáp                        (km)       (Ω/km)       (Ω/km)         (Ω)             (Ω)
+
+Nguồn – TPPTT
+                   2×AC-50           11,000      0,650        0,395        3,575          2,173
+(lộ kép)
+
+TPPTT – B1 (1      Cu/XLPE
+                                     0,405       0,524        0,145        0,212          0,059
+mạch)              3 × 35
+
+TPPTT – B2 (1      Cu/XLPE
+                                     0,365       0,524        0,145        0,191          0,053
+mạch)              3 × 35
+
+TPPTT – B3 (1      Cu/XLPE
+                                     0,240       0,524        0,145        0,126          0,035
+mạch)              3 × 35
+
+TPPTT – B4 (1      Cu/XLPE
+                                     0,105       0,524        0,145        0,055          0,015
+mạch)              3 × 35
+
+TPPTT – B5 (1      Cu/XLPE
+                                     0,195       0,524        0,145        0,102          0,028
+mạch)              3 × 35
+
+TPPTT – B6 (1      Cu/XLPE
+                                     0,175       0,524        0,145        0,092          0,025
+mạch)              3 × 35
+
+
+
+2. Tính toán dòng điện ngắn mạch tại N1 và N21 ÷ N26
+
+Do mạng trung áp nhà máy ở xa nguồn, thành phần không chu kì tắt nhanh nên dòng ngắn mạch siêu
+quá độ bằng dòng ngắn mạch chu kì và dòng ngắn mạch xác lập (I ′′ = Ick = I∞ = IN ). Hệ số xung
+kích lấy kxk = 1,8 theo [1].
+
+
+
+
+                                                43
+Bài tập lớn: Cung cấp điện                                                                  Đề 6 (175762-027)
+
+
+    • Ngắn mạch tại điểm N1 (thanh góp 35 kV TPPTT):
+                         √                       √
+                           2
+                ZN 1 =    RĐDK + (XHT + XĐDK )2 = 3,5752 + (5,402 + 2,173)2 = 8,376 Ω
+                            Utb          36,75
+                 IN 1 = √           =√            = 2,533 kA
+                           3 · ZN 1     3 · 8,376
+                         √
+                 SN 1 = 3 · Utb · IN 1 = 161,24 MVA
+                            √               √
+               ixk,N 1 = 1,8 2 · IN 1 = 1,8 2 · 2,533 = 6,448 kA
+
+        (Lưu ý: Nếu MCPĐ mở và chỉ 1 lộ AC-50 cấp điện cho một phân đoạn thanh góp, tổng trở là
+                √
+        ZN′ 1 = 7,1502 + (5,402 + 4,345)2 = 12,089 Ω ⇒ IN′ 1 = 1,755 kA < 2,533 kA. Do đó ta
+        dùng giá trị lớn nhất IN 1 = 2,533 kA, ixk,N 1 = 6,448 kA để kiểm tra bảo đảm an toàn tuyệt đối.)
+
+    • Ngắn mạch tại các điểm N2i (phía cao áp 35 kV của 6 TBAPX):
+                                        √
+                              ZN 2i =    (RĐDK + Rci )2 + (XHT + XĐDK + Xci )2                         (2.17)
+
+                                             Utb                         √
+                                IN 2i = √             ,    ixk,N 2i = 1,8 2 · IN 2i                    (2.18)
+                                            3 · ZN 2i
+        Kết quả tính toán cho N1 và N21 ÷ N26 được tổng hợp ở Bảng 2.15.
+
+
+            Bảng 2.15: Kết quả tính toán ngắn mạch phía cao áp 35 kV (N1 và N21 ÷ N26 )
+
+  Điểm                          RΣ            XΣ           ZN            IN            SN            ixk
+                Vị trí
+  NM                            (Ω)            (Ω)         (Ω)          (kA)          (MVA)         (kA)
+
+           Thanh góp
+   N1                          3,575         7,575         8,376        2,533         161,24        6,448
+           TPPTT
+
+  N21      Phía 35 kV – B1     3,787         7,633         8,521        2,490         158,49        6,338
+
+  N22      Phía 35 kV – B2     3,766         7,628         8,507        2,494         158,76        6,349
+
+  N23      Phía 35 kV – B3     3,701         7,610         8,462        2,507         159,61        6,383
+
+  N24      Phía 35 kV – B4     3,630         7,590         8,413        2,522         160,53        6,420
+
+  N25      Phía 35 kV – B5     3,677         7,603         8,446        2,512         159,91        6,395
+
+  N26      Phía 35 kV – B6     3,667         7,600         8,438        2,514         160,05        6,401
+
+
+
+3. Tính toán dòng điện ngắn mạch phía hạ áp 0,4 kV của 6 TBAPX (N31 ÷ N36 )
+
+Áp dụng phương pháp tính ngắn mạch xa nguồn phía hạ áp [1], ta giả thiết điện áp phía cao áp 35 kV
+không đổi (bỏ qua tổng trở hệ thống và ĐDK quy đổi về phía 0,4 kV, vốn chỉ khoảng ZHT+ĐDK,qđ =
+ZN 1 · (0,4/35)2 ≈ 1,09 mΩ, nhỏ hơn nhiều so với tổng trở MBA ZB = 8,44 ÷ 20,52 mΩ). Giả thiết
+
+
+                                                      44
+Bài tập lớn: Cung cấp điện                                                           Đề 6 (175762-027)
+
+
+này vừa đơn giản hóa tính toán vừa thiên về an toàn vì cho trị số dòng ngắn mạch IN 3 lớn hơn thực
+tế một chút khi chọn khả năng cắt cho aptomat tổng và aptomat phân đoạn.
+      Với n máy biến áp giống nhau làm việc song song (bỏ qua tổng trở nhỏ của đoạn thanh dẫn nội
+bộ trạm), điện trở và điện kháng quy về phía 0,4 kV (với ∆PN tính bằng kW, UđmB bằng kV, SđmB
+bằng kVA, UN % là giá trị phần trăm):
+
+                      ∆PN · UđmB
+                              2
+                                                              (UN /100) · UđmB
+                                                                           2
+              RB =               · 106 (mΩ),         XB =                      · 106 (mΩ)       (2.19)
+                       n · SđmB
+                            2
+                                                                  n · SđmB
+                           √
+                                                         Uđm,ha     400
+                              2
+                       ZB = R B + XB2 ,          IN 3 = √        =√        (kA)                 (2.20)
+                                                          3 · ZB    3 · ZB
+Kết quả tính toán cho chế độ vận hành 1 MBA (tách phân đoạn) và chế độ 2 MBA song song (đóng
+ATMPĐ ) được nêu tại Bảng 2.16.
+
+         Bảng 2.16: Kết quả tính toán ngắn mạch phía hạ áp 0,4 kV tại thanh cái 6 TBAPX
+
+                                                                                             IN 3 (2
+           SđmB      ∆PN / UN %          RB1            XB1          ZB1      IN 3 (1 MBA)
+ Trạm                                                                                        MBA)
+          (kVA)       (kW / %)           (mΩ)        (mΩ)           (mΩ)          (kA)
+                                                                                              (kA)
+
+  B1       1000       10,00 / 6,0        1,600       9,600          9,732         23,73      47,46
+
+  B2       1250       13,90 / 6,5        1,423       8,320          8,441         27,36      54,72
+
+  B3       560         5,47 / 5,0        2,791       14,286         14,556        15,87      31,73
+
+  B4       630         6,21 / 5,5        2,503       13,968         14,191        16,27      32,55
+
+  B5       400         4,60 / 5,0        4,600       20,000         20,522        11,25      22,51
+
+  B6       400         4,60 / 5,0        4,600       20,000         20,522        11,25      22,51
+
+
+
+4. Kiểm tra ổn định nhiệt cáp trung áp và kiểm tra máy cắt 35 kV
+
+    • Kiểm tra ổn định nhiệt cáp ngầm 35 kV Cu/XLPE (3 × 35 mm2 ): Áp dụng công thức (5.33)
+      trong [1] với hệ số α = 6 đối với cáp lõi đồng, thời gian quy đổi cắt ngắn mạch lưới trung áp
+      tqđ = 0,5 s và lấy dòng ngắn mạch lớn nhất ngay đầu cáp (I∞ = IN 1 = 2,533 kA):
+                                    √                 √
+                 Fôđn = α · I∞ ·     tqđ = 6 · 2,533 · 0,5 = 10,75 mm2 < F = 35 mm2             (2.21)
+
+       (Ngay cả khi tính bảo thủ với α = 7 và tqđ = 1,0 s, ta có Fôđn = 17,73 mm2 < 35 mm2 ). Vậy
+       toàn bộ 6 tuyến cáp ngầm 35 kV đã chọn đều thỏa mãn điều kiện ổn định nhiệt ngắn mạch.
+
+    • Kiểm tra máy cắt cao áp 35 kV SF6 – 36GI-E16 (Schneider, 15 máy tại TPPTT): Theo
+      thông số tra Bảng 1-39 [4], đối chiếu các điều kiện kiểm tra tại Bảng 2.17.
+
+
+                                                   45
+Bài tập lớn: Cung cấp điện                                                         Đề 6 (175762-027)
+
+
+          Bảng 2.17: Bảng kiểm tra máy cắt 35 kV loại 36GI-E16 (Schneider) tại TPPTT
+
+                                                                      Thông số
+           Điều kiện chọn và kiểm tra           Trị số tính toán                       Kết luận
+                                                                      36GI-E16
+
+  Điện áp định mức: UđmMC ≥ Uđm,m                     35 kV             36 kV          Thỏa mãn
+
+  Dòng điện định mức: IđmMC ≥ Ilv,max                 81,61 A          1250 A          Thỏa mãn
+
+  Dòng cắt ngắn mạch: Icđm ≥ IN 1                  2,533 kA             16 kA          Thỏa mãn
+
+  Công suất cắt: Scđm ≥ SN 1                     161,24 MVA         997,66 MVA         Thỏa mãn
+
+  Ổn định động: Iôđđ ≥ ixk,N 1                     6,448 kA             40 kA          Thỏa mãn
+                               √
+  Ổn định nhiệt: Iôđn,3s ≥ IN 1 tqđ /3             1,034 kA             16 kA          Thỏa mãn
+
+
+
+2.3.5    Lựa chọn các thiết bị phân phối điện khác và sơ đồ nguyên lí mạng cao
+         áp
+
+1. Thiết bị phân phối tại Trạm phân phối trung tâm (TPPTT 35 kV)
+
+    • Máy biến dòng điện (BI): Chọn theo UđmBI ≥ 35 kV, I1đm ≥ Ilv,max , Iôđđ ≥ ixk,N 1 = 6,448 kA,
+                    √
+      Iôđn,1s ≥ IN 1 tqđ /1 = 1,791 kA. Tra Bảng 1-26 [4] chọn loại hình trụ do Siemens chế tạo
+      4ME16 (đặt trên 2 lộ nguồn tỉ số 100/5 A với Ilv,max = 81,61 A, và trên 12 lộ cáp xuất tuyến tỉ
+      số 50/5 A với Ilv,max = 28,08 A), tổng hợp tại Bảng 2.18.
+
+    • Máy biến điện áp đo lường (BU): Chọn loại máy biến điện áp 1 pha có cuộn tam giác hở báo
+      chạm đất 1 pha trên mạng trung tính cách điện 35 kV, tra Bảng 1-23 [4] chọn НОМ-35 (mỗi
+      phân đoạn thanh góp đặt 1 tổ 3 máy 1 pha nối Y0 /Y0 /∆hở , tổng 6 máy).
+
+    • Chống sét van (CSV): Tra Bảng 1-94 [4] chọn loại oxyt kim loại (MO) vỏ sứ do Siemens chế
+      tạo 3EG5 (đặt 2 bộ bảo vệ trên 2 lộ đường dây 35 kV vào TPPTT và 12 bộ trước 12 MBA của
+      6 TBAPX).
+
+    • Dao cách ly lộ vào (CL1, CL2): Tra Bảng 1-43 [4] chọn dao cách ly đặt trong nhà có dao
+      tiếp địa РВЗ-1/35/400 (Uđm = 35 kV, Iđm = 400 A > 81,61 A, ixk = 42 kA > 6,448 kA,
+                             √
+      Iôđn,10s = 10 kA > IN 1 0,5/10 = 0,566 kA).
+
+
+
+
+                                                 46
+Bài tập lớn: Cung cấp điện                                                                   Đề 6 (175762-027)
+
+
+                 Bảng 2.18: Lựa chọn BI, BU và chống sét van 35 kV tại TPPTT [4]
+
+                                Uđm
+   Thiết bị       Mã hiệu              Thông số chính               Kiểm tra ngắn mạch              Số lượng
+                                (kV)
+
+BI lộ tổng (Lộ    4ME16                    100/5 A;
+                                 36                         Iôđđ = 120 kA; Iôđn,1s = 80 kA           6 (2 bộ)
+1, 2)            (Siemens)             Uxung = 170 kV
+
+BI lộ ra (12      4ME16                    50/5 A;                                                    36 (12
+                                 36                         Iôđđ = 120 kA; Iôđn,1s = 80 kA
+tuyến)           (Siemens)              Uxung = 170 kV                                                 bộ)
+                                                √
+                                         35000/ 3 V
+                                           √
+BU thanh góp     НОМ-35          35    100/ 3 − 100 V; Báo chạm đất 1 pha (∆hở )                     6 (2 tổ)
+                                           150 VA
+
+                   3EG5                   MO, vỏ sứ;                                                   2 bộ
+Chống sét van                    36                         Iphóng đm = 10 kA
+                 (Siemens)             Ulv,max = 45 kV                                               (TPPTT)
+
+
+    • Thanh góp 35 kV và sứ đỡ trong nhà TPPTT: Với Ilv,max = 81,61 A, tra Phụ lục PL30 (Bảng
+      1-70 [4]) chọn thanh góp đồng hình chữ nhật cỡ M25 × 3 mm2 (F = 75 mm2 , Icp = 340 A ở
+      25◦ C), đặt đứng (K1 = 1), hiệu chỉnh nhiệt độ môi trường 35◦ C (K2 = 0,88 theo PL27):
+
+                             K1 K2 Icp = 1 · 0,88 · 340 = 299,2 A > Ilv,max = 81,61 A
+
+                                                             √
+        Kiểm tra ổn định nhiệt: F = 75 mm2 > Fôđn = 6 · 2,533 0,5 = 10,75 mm2 (thỏa mãn).
+        Kiểm tra ổn định động với khoảng cách giữa 2 sứ đỡ liền kề l = 100 cm và khoảng cách giữa
+        2 pha kề nhau a = 40 cm (công thức (5.27)–(5.29) [1]):
+
+                                       l 2                         100
+                 Ftt = 1,76 · 10−2 ·     · ixk,N 1 = 1,76 · 10−2 ·     · 6,4482 = 1,83 kG
+                                      a                             40
+                       Ftt · l    1,83 · 100
+                 M=            =               = 18,30 kG · cm
+                        10            10
+                       bh2      2,5 · 0,32
+                 W =         =              = 0,0375 cm3
+                        6           6
+                       M        18,30
+                 σtt =      =           = 488,0 kG/cm2 < σcp = 1400 kG/cm2 (Thỏa mãn)
+                       W       0,0375
+
+        Chọn sứ đỡ đặt trong nhà cấp 35 kV từ Bảng 1-46 [4] loại ОФ-35-375 (Uđm = 35 kV, điện
+        áp phóng điện khô 110 kV, lực phá hoại Fph = 375 kG ⇒ Fcp = 0,6Fph = 225 kG ≫ Ftt =
+        1,83 kG).
+
+
+2. Thiết bị phân phối tại 6 Trạm biến áp phân xưởng (B1–B6)
+
+    • Cầu chì cao áp 35 kV: Bảo vệ ngắn mạch cho từng MBA, chọn dòng định mức dây chảy theo
+      dòng quá tải sự cố Icb = 1,4·S
+                                √ đmB . Tra Bảng 1-57 và Bảng 1-58 [4] chọn loại cầu chì ống đặt trong
+                                  3·35
+
+
+                                                       47
+Bài tập lớn: Cung cấp điện                                                           Đề 6 (175762-027)
+
+
+      nhà ПК-35 (Uđm = 35 kV, dòng cắt giới hạn IN max = 3,5 kA > IN 2,max = 2,522 kA, công suất
+                √
+      cắt Scắt = 3 · 35 · 3,5 = 212,18 MVA > SN 2,max = 160,53 MVA).
+
+    • Dao cách ly cao áp 35 kV: Dùng đồng bộ loại РВЗ-1/35/400 (Bảng 1-43 [4]: Uđm = 35 kV,
+                                                                                          √
+      Iđm = 400 A ≫ Icb,max = 28,87 A, ixk = 42 kA > 6,420 kA, Iôđn,10s = 10 kA > IN 2,max 0,5/10 =
+      0,564 kA).
+
+    • Chống sét van 35 kV: Dùng đồng bộ loại 3EG5 (Siemens, Bảng 1-94 [4]).
+
+    • Aptomat tổng và aptomat phân đoạn phía hạ áp 0,4 kV: Chọn theo IđmA ≥ Ilv,max = 1,4·S
+                                                                                          √ đmB
+                                                                                            3·0,4
+      và khả năng cắt Icđm ≥ IN 3 (Bảng 2.16). Tra Phụ lục PL17 [1] chọn aptomat không khí 4 cực
+      415 V loại S do Clipsal chế tạo (dùng đồng bộ cho ATM1, ATM2 và ATMPĐ trong từng trạm).
+
+      Kết quả lựa chọn thiết bị cao áp và aptomat hạ áp cho cả 6 TBAPX được tổng hợp tại Bảng 2.19.
+
+  Bảng 2.19: Lựa chọn cầu chì 35 kV, dao cách ly 35 kV và aptomat hạ áp 0,4 kV cho 6 TBAPX
+
+                                                                   ATM tổng &        Icđm /
+               n × SđmB Icb,35kV   Cầu chì    DCL 35 kV Ilv,max HA
+          Trạm                                                     PĐ (0,4 kV, 3    IN 3,max
+                (kVA)     (A)    35 kV (2 bộ)   (2 bộ)      (A)
+                                                                       cái)          (kA)
+
+                                     ПК-35                            S2500/F3
+           B1   2 × 1000     23,09            РВЗ-1/35/400   2020,7                70 / 47,46
+                                     (40 A)                           (2500 A)
+
+                                     ПК-35                            S3200/F3
+           B2   2 × 1250     28,87            РВЗ-1/35/400   2525,9                85 / 54,72
+                                     (40 A)                           (3200 A)
+
+                                     ПК-35                            S1250/F3
+           B3    2 × 560     12,93            РВЗ-1/35/400   1131,6                55 / 31,73
+                                     (20 A)                           (1250 A)
+
+                                     ПК-35                            S1600/F3
+           B4    2 × 630     14,55            РВЗ-1/35/400   1273,1                55 / 32,55
+                                     (20 A)                           (1600 A)
+
+                                     ПК-35                            S1000/F3
+           B5    2 × 400     9,24             РВЗ-1/35/400   808,3                 55 / 22,51
+                                     (10 A)                           (1000 A)
+
+                                     ПК-35                            S1000/F3
+           B6    2 × 400     9,24             РВЗ-1/35/400   808,3                 55 / 22,51
+                                     (10 A)                           (1000 A)
+
+
+
+3. Sơ đồ nguyên lí mạng điện cao áp toàn nhà máy
+
+Tổng hợp toàn bộ các phần tử đã lựa chọn từ nguồn 35 kV qua TPPTT đến 6 TBAPX (B1–B6), sơ đồ
+nguyên lí cung cấp điện cao áp của toàn nhà máy được trình bày trên Hình 2.5.
+
+
+
+
+                                                 48
+Bài tập lớn: Cung cấp điện                                                                                                                       Đề 6 (175762-027)
+
+
+
+
+                                          Nguồn 35 kV (SN = 250 MVA) – Lộ kép AC-50 (L = 11 km)
+
+                                      Lộ 1                                                                      Lộ 2
+
+
+
+                                                   3EG5                                                                            3EG5
+                                       РВЗ-1                                                                     РВЗ-1
+                                                                НОМ-35                           НОМ-35
+
+                                      4ME16                                                                     4ME16
+
+
+        TG1 – M25 × 3 (35 kV)
+                                    36GI-E16                                   MCPĐ                           36GI-E16
+                                                                                                                                          TG2 – M25 × 3 (35 kV)
+
+
+                                                                             36GI-E16 (ATS)
+
+
+
+
+           B1 (2 × 1000)           B2 (2 × 1250)             B3 (2 × 560)                     B4 (2 × 630)               B5 (2 × 400)            B6 (2 × 400)
+
+
+
+
+             ПК-35 (40A)             ПК-35 (40A)               ПК-35 (20A)                      ПК-35 (20A)                ПК-35 (10A)             ПК-35 (10A)
+
+
+
+
+                PX1                     PX2,5                     PX3                              PX4                       PX6,9                   PX7,8
+               S2500                    S3200                    S1250                            S1600                      S1000                   S1000
+
+
+
+                                TPPTT: 15 MC 36GI-E16 (36 kV–1250 A), BI 4ME16, BU НОМ-35, CSV 3EG5, CL РВЗ-1/35/400, TG M25 × 3
+                                Cáp TA: 12×(Cu/XLPE 3 × 35 mm2 ) | TBAPX: CL РВЗ-1/35/400, CC ПК-35, CSV 3EG5, ATM Clipsal loại S
+
+
+
+
+ Hình 2.5: Sơ đồ nguyên lí mạng điện cao áp 35 kV toàn nhà máy (Phương án 2 – TPPTT dẫn sâu)
+
+
+
+
+                                                                                 49
+Bài tập lớn: Cung cấp điện                                                               Đề 6 (175762-027)
+
+
+
+2.4     Tính toán bù công suất phản kháng
+
+2.4.1    Xác định dung lượng bù và vị trí đặt thiết bị bù
+
+Theo kết quả tính toán ở Chương 1 (Bảng 1.5), hệ số công suất tự nhiên của toàn nhà máy trước khi
+bù là:
+                            Pnm   3417,69                         Qnm
+                   cos φ1 =     =         = 0,69 =⇒ tan φ1 =           = 1,047             (2.22)
+                            Snm   4947,46                         Pnm
+Giá trị này nhỏ hơn nhiều so với yêu cầu cos φ ≥ 0,90 của ngành điện, gây tốn kém tổn thất điện áp
+và tổn thất điện năng trên cả đường dây trên không 35 kV dài 11 km lẫn trong các TBAPX.
+     Để bảo đảm hệ số công suất luôn đạt trên 0,90 (kể cả sau khi tính đến lượng công suất phản
+kháng tiêu thụ trong các máy biến áp), ta chọn mục tiêu nâng hệ số công suất của từng trạm biến áp
+phân xưởng lên cos φ2 = 0,92 (tan φ2 = 0,426).
+     Trong các thiết bị bù, tụ điện bù tĩnh có ưu điểm cấu tạo đơn giản, vốn đầu tư thấp, tổn thất tác
+dụng nhỏ (∆P ≈ 0,2 ÷ 0,5% Qb ), dễ đóng cắt tự động theo bậc bằng bộ điều khiển tự động [1]. Do
+nhà máy có 6 TBAPX phân tán, phương án hợp lí nhất là bù phân tán tại thanh cái hạ áp 0,4 kV
+của từng TBAPX (chia đều sang hai phân đoạn TG1 và TG2), vừa giảm tổn thất trên ĐDK 35 kV,
+cáp ngầm 35 kV, vừa giảm dòng tải và tổn thất đồng trong cả 6 TBAPX.
+      Dung lượng công suất phản kháng cần bù tại trạm biến áp phân xưởng thứ i được xác định theo
+công thức (6.1) [1]:
+
+                      Qbi = Ptrạm,i · (tan φ1i − tan φ2 ) = Qtrạm,i − Ptrạm,i · tan φ2              (2.23)
+                                                ∑
+(Tổng dung lượng cần bù trên thanh cái 6 trạm là 6i=1 Qbi = 2495,67 kVAr; khi kể đến hệ số đồng thời
+Kđt = 0,85, tổng công suất phản kháng cần bù cho toàn nhà máy là Qb,nm = 3417,69·(1,047−0,426) =
+2122,39 kVAr.)
+
+
+2.4.2    Lựa chọn tụ bù và phân bố tại 6 TBAPX
+
+Tra bảng thông số tụ bù ba pha điện áp 380 V, tần số 50 Hz do hãng DAE YEONG chế tạo (Bảng
+1-111, trang 134 [4] và Phụ lục PL34, trang 211 [1]), ta chọn các bộ tụ bù tiêu chuẩn phân bố đối xứng
+trên 2 phân đoạn thanh cái hạ áp 0,4 kV của từng TBAPX (kết hợp bộ điều khiển bù tự động nhiều
+cấp để tránh bù thừa khi non tải). Kết quả tính chọn được tổng hợp ở Bảng 2.20.
+      Lưu ý bảo vệ tủ bù: Tại đầu vào mỗi cấp tụ bù đặt aptomat hoặc MCCB phối hợp với công tắc
+tơ chuyên dùng đóng cắt tụ, có dòng điện định mức thỏa mãn IđmA ≥ 1,3 · Iđm,tụ để chịu được dòng
+nạp và sóng hài bậc cao.
+
+
+
+
+                                                    50
+Bài tập lớn: Cung cấp điện                                                                        Đề 6 (175762-027)
+
+
+Bảng 2.20: Kết quả tính toán và lựa chọn tụ bù DAE YEONG (380 V – 50 Hz, 3 pha) tại 6 TBAPX
+
+                                                                 Mã hiệu và số lượng tụ
+              Ptrạm         Qtrạm                      Qb,tt                            Qb,chọn      Q′trạm
+Trạm                                     cos φ1                  chọn (chia đều TG1 /                       cos φ2
+              (kW)         (kVAr)                     (kVAr)                            (kVAr)      (kVAr)
+                                                                         TG2)
+
+                                                                6× DLE-3H125K5T
+  B1         845,77        1073,07        0,62        712,77                                750     323,07    0,934
+                                                                (125 kVAr)
+
+                                                                4× DLE-3H150K5T +
+  B2         1147,37       1257,79        0,67        769,01                                800     457,79    0,929
+                                                                2× DLE-3H100K5T
+
+                                                                2× DLE-3H150K5T
+  B3         396,77        466,55         0,65        297,53                                300     166,55    0,922
+                                                                (150 kVAr)
+
+                                                                4× DLE-3H100K5T
+  B4         498,50        606,52         0,63        394,16                                400     206,52    0,924
+                                                                (100 kVAr)
+
+                                                                2× DLE-3H100K5T
+  B5         592,96        423,75         0,81        171,15                                200     223,75    0,936
+                                                                (100 kVAr)
+
+                                                                2× DLE-3H75K6T∗
+  B6         539,44        380,85         0,82        151,05                                150     230,85    0,919
+                                                                (75 kVAr)
+
+                                                                Tổng cộng 22 bộ tụ
+Tổng         4020,81       4208,53         -         2495,67                               2600     1608,53 ≈ 0,93
+                                                                (1300 / 1300)
+
+
+
+       ∗
+           Ghi chú: Mã hiệu DLE-3H75K6T lấy từ cột điện áp 380 V của Phụ lục PL34 [1] (Qb = 75 kVAr, Iđm = 114,0 A);
+các mã 100, 125, 150 kVAr lấy trực tiếp từ Bảng 1-111 [4] (Iđm lần lượt là 151,9 A, 189,9 A và 227,9 A). Riêng trạm B6
+sau bù đạt cos φ2 = 0,919 ≈ 0,92, vẫn cao hơn yêu cầu ≥ 0,90.
+
+
+
+2.4.3        Hiệu quả kinh tế – kĩ thuật và kiểm tra thiết bị sau khi bù
+
+Sau khi lắp đặt tổng dung lượng tụ bù QbΣ = 2600 kVAr tại thanh cái 0,4 kV của 6 TBAPX (ứng với
+Kđt = 0,85 trên toàn nhà máy):
+
+                         Q′nm = 0,85 · (4208,53 − 2600) = 1367,25 kVAr
+                                √                  √
+                            ′       2 + (Q′ )2 =
+                          Snm  = Pnm         nm       3417,692 + 1367,252 = 3681,03 kVA
+                                Pnm      3417,69
+                      cos φ′nm = ′ =             = 0,928 ≈ 0,93 > 0,90 (Đạt yêu cầu)
+                                Snm      3681,03
+
+                           ′
+      Công suất biểu kiến Strạm và mức giảm tổn thất điện năng hàng năm (τ = 3410,93 giờ/năm)
+trên đường dây trên không 35 kV, cáp ngầm 35 kV và tổn thất đồng trong 6 TBAPX được tổng hợp ở
+Bảng 2.21.
+
+
+
+
+                                                          51
+Bài tập lớn: Cung cấp điện                                                          Đề 6 (175762-027)
+
+
+    Bảng 2.21: So sánh công suất biểu kiến và tổn thất điện năng hàng năm trước và sau khi bù
+
+                 S trước bù    S ′ sau bù        ′
+                                                          ∆A trước bù    ∆A′ sau bù      Tiết kiệm
+   Phần tử                                      Ktải
+                    (kVA)        (kVA)                     (kWh/năm)     (kWh/năm)      (kWh/năm)
+
+ĐDK
+                   4947,46      3681,03          -         243655,70     134881,20       108774,50
+2×AC-50
+
+6 tuyến cáp
+                      -            -             -          1567,47        804,34          763,13
+35 kV
+
+TBAPX B1
+                   1366,31       905,37         0,45        31837,47      13979,20        17858,27
+(Cu)
+
+TBAPX B2
+                   1702,50      1235,33         0,49        43975,62      23152,72        20822,90
+(Cu)
+
+TBAPX B3
+                    612,45       430,31         0,38        11158,24       5508,38        5649,86
+(Cu)
+
+TBAPX B4
+                    785,09       539,59         0,43        16447,30       7769,05        8678,25
+(Cu)
+
+TBAPX B5
+                    728,81       633,77         0,79        26044,10      19694,55        6349,55
+(Cu)
+
+TBAPX B6
+                    660,33       586,76         0,73        21379,76      16881,24        4498,52
+(Cu)
+
+Tổng cộng             -            -             -         396065,66     222670,68       173394,98
+
+
+     Với giá điện sản xuất công nghiệp c = 1525 đ/kWh, việc bù công suất phản kháng giúp nhà
+máy tiết kiệm được:
+
+                     ∆Ctk = 173 394,98 · 1525 · 10−6 = 264,43 triệu đồng/năm                   (2.24)
+
+Kiểm tra thiết bị sau khi bù: Việc lắp đặt tụ bù làm giảm dòng điện làm việc trên toàn bộ đường dây
+35 kV, cáp ngầm 35 kV và máy biến áp (từ Snm = 4947,46 kVA xuống 3681,03 kVA, giảm 25,6%)
+trong khi không làm tăng dòng ngắn mạch. Vì vậy, tất cả các thiết bị đã lựa chọn ở Mục 2.3 (dây AC-
+50, cáp XLPE 35 kV, 15 MC 36GI-E16, BI 4ME16, BU НОМ-35, CSV 3EG5, DCL РВЗ-1/35/400,
+CC ПК-35, thanh góp M25 × 3, sứ ОФ-35-375 và aptomat hạ áp Clipsal loại S) đều tiếp tục làm việc
+hoàn toàn an toàn và có thêm dự phòng khả năng tải.
+
+
+
+
+                                                52
+                                      Chương 3
+        THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN
+              XƯỞNG SỬA CHỮA CƠ KHÍ
+
+3.1     Lựa chọn sơ đồ nối dây mạng điện hạ áp
+
+Thiết kế mạng điện từ thanh cái 0,4 kV của TBAPX cấp đến tủ phân phối (TPP) của PXSCCK, từ
+TPP cấp tới các tủ động lực (TĐL) và tủ chiếu sáng (TCS), sau đó đi dây tới từng máy công cụ theo
+mặt bằng Hình 1.2.
+
+
+
+3.2     Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ
+
+3.2.1   Chọn aptomat (MCCB/MCB) cho các lộ
+
+3.2.2   Chọn cáp từ TBAPX đến TPP, TĐL và tới từng thiết bị
+
+Kiểm tra điều kiện phát nóng lâu dài, điều kiện phối hợp bảo vệ với aptomat và tổn thất điện áp cho
+phép (∆U ≤ 5%).
+
+
+
+3.3     Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị
+                             (3)           (1)
+Tính dòng ngắn mạch 3 pha IN và 1 pha IN tại các điểm sự cố đặc trưng để kiểm tra khả năng cắt
+của aptomat và độ nhạy bảo vệ.
+
+
+
+3.4     Tính toán nối đất an toàn và chiếu sáng (nếu có)
+
+
+
+
+                                                 53
+                                        KẾT LUẬN
+
+Tổng kết lại các kết quả chính đã đạt được trong bài tập lớn...
+
+
+
+
+                                                  54
+                                Tài liệu tham khảo
+
+[1] Ngô Hồng Quang, Vũ Văn Tẩm (2006), Thiết kế cấp điện, Nhà xuất bản Khoa học và kĩ thuật, Hà
+    Nội.
+
+[2] Nguyễn Công Hiền, Nguyễn Mạnh Hoạch (2009), Hệ thống cung cấp điện của xí nghiệp công
+    nghiệp, đô thị và nhà cao tầng, Nhà xuất bản Khoa học và kĩ thuật, Hà Nội.
+
+[3] Nguyễn Xuân Phú, Nguyễn Công Hiền, Nguyễn Bội Khuê (2004), Cung cấp điện, Nhà xuất bản
+    Khoa học và kĩ thuật, Hà Nội.
+
+[4] Ngô Hồng Quang (2006), Sổ tay lựa chọn và tra cứu thiết bị điện từ 0,4 đến 500 kV, Nhà xuất bản
+    Khoa học và kĩ thuật, Hà Nội.
+
+
+
+
+                                                55
+

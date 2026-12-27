@@ -1,0 +1,20446 @@
+
+===PAGE 1===
+Tra cuu thiet bi dien 
+ 
+1
+Phô lôc 1
+Phô lôc 1
+Phô lôc 1
+Phô lôc 1 
+ThiÕt kÕ cung cÊp ®iÖn
+ThiÕt kÕ cung cÊp ®iÖn
+ThiÕt kÕ cung cÊp ®iÖn
+ThiÕt kÕ cung cÊp ®iÖn 
+B¶ng 
+Néi dung 
+Trang
+1-1 
+C¸c hÖ sè tÝnh to¸n cña c¸c nhãm thiÕt bÞ ®iÖn 
+4 
+1-2 
+Gi¸ trÞ ksd vµ 
+ϕ
+cos cña c¸c hé tiªu thô ®iÖn 
+7 
+1-3 
+TrÞ sè trung b×nh cña hÖ sè knc, cosϕ vµ Tmax cña mét sè xÝ nghiÖp 
+8 
+1-4 
+SuÊt phô t¶i cña mét sè ph©n x−ëng 
+8 
+1-5 
+SuÊt phô t¶i chiÕu s¸ng cña mét sè ph©n x−ëng (dïng ®Ìn sîi ®èt) 
+8 
+1-6 
+TrÞ sè trung b×nh ksd vµ 
+ϕ
+cos cña c¸c nhãm thiÕt bÞ 
+9 
+1-7 
+SuÊt phô t¶i chiÕu s¸ng cho c¸c khu vùc 
+10 
+1-8 
+trÞ sè trung b×nh knc, 
+ϕ
+cos cña mét ph©n x−ëng 
+10 
+1-9 
+trÞ sè trung b×nh Tmax  vµ 
+ϕ
+cos cña c¸c xÝ nghiÖp 
+11 
+H×nh 1 Nh÷ng ®−êng cong biÓu thÞ gi¸ trÞ Kmax theo nhq vµ Ksd 
+11 
+H×nh 2 §å thÞ nhq* = f(n*, P*) ®Ó x¸c ®Þnh sè thiÕt bÞ hiÖu qu¶ 
+11 
+1-10 
+B¶ng tÝnh nhq* theo n* vµ P* 
+12 
+1-11 
+B¶ng tra trÞ sè Kmax theo Ksd vµ nhq 
+13 
+1-12 
+Tñ ph©n phèi ®éng lùc lo¹i СП-58 do Liªn X« chÕ t¹o 
+14 
+1-13 
+Tñ ph©n phèi ®éng lùc lo¹i СП-62 vµ СПY-62 do Liªn X« chÕ t¹o 
+14 
+1-13b Tñ ph©n phèi ®iÖn ¸p thÊp lo¹i ПP do Liªn X« chÕ t¹o 
+15 
+1-14 
+M¸y biÕn ¸p ba pha hai cuén d©y do Liªn X« chÕ t¹o 
+16 
+1-15 
+M¸y biÕn ¸p ba pha hai cuén d©y do ViÖt Nam chÕ t¹o 
+17 
+1-16 
+Th«ng sè kü thuËt m¸y biÕn ¸p ph©n phèi do ABB chÕ t¹o 
+18 
+1-17 
+Gi¸ tiÒn m¸y biÕn ¸p ph©n phèi 3 pha do ViÖt Nam chÕ t¹o 
+19 
+1-18 
+M¸y biÕn ¸p ph©n phèi 35/0,4 kV, ®iÖn ¸p ®iÒu chØnh 
+%
+,5
+2
+x
+2
+±
+do ABB 
+chÕ t¹o 
+20 
+1-19 
+M¸y biÕn ¸p ba pha hai d©y quÊn do Nhµ m¸y ThiÕt bÞ ®iÖn  chÕ t¹o 
+(THIBIDI) 
+20 
+1-20 
+M¸y biÕn ¸p ph©n phèi hai cÊp ®iÖn ¸p do c«ng ty ThiÕt bÞ ®iÖn §«ng 
+Anh chÕ t¹o 
+21 
+1-21 
+M¸y biÕn ¸p trung gian 
+22
+6
+35
+÷
+/
+kV do c«ng ty ThiÕt bÞ ®iÖn §«ng 
+Anh chÕ t¹o 
+23 
+1-22 
+M¸y biÕn ®iÖn ¸p ®o l−êng do Siemens chÕ t¹o 
+24 
+1-23 
+M¸y biÕn ®iÖn ¸p ®o l−êng do Liªn X« chÕ t¹o 
+25 
+1-24 
+M¸y biÕn dßng ®iÖn h¹ ¸p 
+V
+ 
+600
+U ≤
+do C«ng ty ThiÕt bÞ ®iÖn chÕ t¹o 
+26 
+
+===PAGE 2===
+Tra cuu thiet bi dien 
+ 
+2
+1-25 
+M¸y biÕn dßng ®iÖn trung ¸p do C«ng ty ThiÕt bÞ ®iÖn chÕ t¹o 
+27 
+1-26 
+M¸y biÕn dßng ®iÖn trung ¸p do Siemens chÕ t¹o 
+28 
+1-27 
+M¸y biÕn dßng ®iÖn do Liªn X« chÕ t¹o 
+29 
+1-28 
+M¸y biÕn dßng ®iÖn tõ 
+500
+35÷
+kV ®Æt ngoµi trêi do Liªn X« chÕ t¹o 
+32 
+1-29 
+M¸y biÕn dßng thø tù kh«ng kiÓu c¸p TНП do Liªn X« chÕ t¹o 
+32 
+1-30 
+M¸y biÕn dßng víi ®iÖn ¸p trªn 1000V do Liªn x« chÕ t¹o 
+30 
+1-31 
+Th«ng sè kü thuËt cña c¸c lo¹i m¸y c¾t trung ¸p do Liªn X« chÕ t¹o 
+33 
+1-32 
+Th«ng sè kü thuËt cña c¸c lo¹i c¬ cÊu truyÒn ®éng ®iÖn tõ do Liªn X« 
+chÕ t¹o 
+34 
+1-33 
+Th«ng sè kü thuËt cña c¸c cuén d©y ®Æt trong c¸c c¬ cÊu truyÒn ®éng 
+do Liªn X« chÕ t¹o 
+35 
+1-34 
+M¸y c¾t ®iÖn trung ¸p lo¹i HVF do ABB chÕ t¹o 
+35 
+1-35 
+M¸y c¾t ®iÖn 7,2 kV lo¹i 3AF do ABB chÕ t¹o 
+35 
+1-36 
+M¸y c¾t ®iÖn 12 kV lo¹i 3AF do ABB chÕ t¹o 
+36 
+1-37 
+M¸y c¾t ®iÖn 24 kV lo¹i 3AF do ABB chÕ t¹o 
+36 
+1-38 
+M¸y c¾t ®iÖn SF6 ngoµi trêi 24 kV do Schneider chÕ t¹o 
+37 
+1-39 
+M¸y c¾t ®iÖn SF6 ngoµi trêi 36 kV do Schneider chÕ t¹o 
+37 
+1-40 
+M¸y c¾t ch©n kh«ng trung ¸p ®Æt trong nhµ lo¹i 3CG do Schneider chÕ 
+t¹o 
+38 
+1-41 
+M¸y c¾t ch©n kh«ng trung ¸p ®Æt trong nhµ lo¹i 3AF vµ 3AG do 
+Schneider chÕ t¹o 
+38 
+1-42 
+Th«ng sè kü thuËt cña m¸y c¾t phô t¶i ΒΗΠ-16 vµ ΒΗΠ-17 do Liªn 
+X« chÕ t¹o 
+38 
+1-43 
+Th«ng sè kü thuËt cña dao c¸ch ly trung ¸p ®Æt trong nhµ do Liªn X« 
+chÕ t¹o 
+39 
+1-44 
+Th«ng sè kü thuËt cña dao c¸ch ly trung ¸p ®Æt ngoµi trêi do Liªn X« 
+chÕ t¹o 
+39 
+1-45 
+Dao c¸ch ly trung ¸p do c«ng ty ThiÕt bÞ ®iÖn §«ng Anh chÕ t¹o 
+40 
+1-46 
+Th«ng sè kü thuËt cña sø ®ì ®Æt trong nhµ do Liªn X« chÕ t¹o 
+40 
+1-47 
+Th«ng sè kü thuËt cña sø ®ì vµ sø ®øng ®Æt ngoµi trêi do Liªn X« chÕ 
+t¹o 
+41 
+1-48 
+Th«ng sè kü thuËt cña ¸pt«m¸t kiÓu 
+25
+−
+ΑΠ
+ do Liªn X« chÕ t¹o 
+41 
+1-49 
+Th«ng sè kü thuËt cña ¸pt«m¸t kiÓu AB do Liªn X« chÕ t¹o 
+42 
+1-50 
+Sè liÖu kü thuËt cña ¸p t« m¸t kiÓu AC vµ AM do liªn x« chÕ t¹o 
+42 
+1-51 
+C¸c tham sè kh¸c cña ¸p t« m¸t lo¹i АС, АМ, АГ 
+43 
+
+===PAGE 3===
+Tra cuu thiet bi dien 
+ 
+3
+1-52 
+TrÞ sè ®Æt cña mãc b¶o vÖ cùc ®¹i cña ¸p t« m¸t lo¹i АС, АМ, АГ 
+43 
+1-53 
+Th«ng sè kü thuËt cña ¸pt«m¸t kiÓu A3100 do Liªn X« chÕ t¹o 
+44 
+1-54 
+CÇu ch× h¹ ¸p kiÓu ПР vµ ПП do Liªn X« chÕ t¹o 
+45 
+1-55 
+CÇu ch× h¹ ¸p kiÓu èng 
+2
+P −
+Π
+ do liªn x« chÕ t¹o 
+46 
+1-56 
+Sè liÖu kü thuËt cña cÇu ch× ®iÖn ¸p thÊp kiÓu 
+H
+H
+va
+2
+H
+Π
+−
+Π
+  
+ 
+ do liªn x« 
+chÕ t¹o 
+46 
+1-57 
+CÇu ch× cao ¸p do Liªn X« chÕ t¹o 
+46 
+1-58 
+Sè liÖu kü thuËt cña cÇu ch× ®iÖn ¸p cao lo¹i ПК, ПКН, ПКЭ ®Æt trong 
+nhµ do Liªn X« chÕ t¹o 
+47 
+1-59 
+§iÖn trë vµ ®iÖn kh¸ng cña d©y ®ång trÇn 
+47 
+1-60 
+§iÖn trë vµ ®iÖn kh¸ng cña d©y nh«m trÇn 
+48 
+1-61 
+§iÖn trë vµ ®iÖn kh¸ng cña d©y nh«m lâi thÐp 
+48 
+1-62 
+§iÖn trë vµ ®iÖn kh¸ng cña d©y dÉn vµ c¸p lâi ®ång vµ nh«m, ®iÖn ¸p 
+®Õn 500V, Ω/km 
+48 
+1-63 
+§iÖn kh¸ng cña c¸p ®iÖn ba lâi, d©y dÉn cã bäc c¸ch ®iÖn m¾c trªn sø 
+hoÆc puly, Ω/km 
+49 
+1-64 
+§iÖn trë vµ ®iÖn kh¸ng cña thanh c¸i ph¼ng (dÑt) 
+49 
+1-65 
+§iÖn trë ®iÖn kh¸ng cña m¸y biÕn ¸p h¹ ¸p d−íi 1000 kVA 
+50 
+1-66 
+§iÖn trë vµ ®iÖn kh¸ng cña cuén d©y b¶o vÖ qu¸ dßng ®iÖn cña ¸pt«m¸t 
+51 
+1-67 
+§iÖn trë tiÕp xóc cña cÇu dao vµ ¸pt«m¸t 
+51 
+1-68 
+C¸p nh«m vµ ®ång h¹ ¸p c¸ch ®iÖn PVC do hnng LENS chÕ t¹o 
+52 
+1-69 
+Dßng ®iÖn phô t¶i cho phÐp cña d©y dÉn kh«ng bäc (d©y trÇn), A 
+53 
+1-70 
+Dßng ®iÖn phô t¶i l©u dµi cho phÐp cña thanh dÉn b»ng ®ång vµ nh«m 
+(ë nhiÖt ®é tiªu chuÈn m«i tr−êng xung quanh lµ +250 C) 
+54 
+1-71 
+Thanh dÉn nh«m h×nh m¸ng cã quÐt s¬n 
+54 
+1-72 
+Thanh dÉn b»ng ®ång trßn, icp ë nhiÖt ®é m«i tr−êng 350C vµ nhiÖt ®é 
+cña thanh lµ 650C 
+55 
+1-73 
+Thanh dÉn nh«m m¹ ®ång, trong ®Æt trong nhµ, nhiÖt ®é m«i tr−êng 
+350C vµ nhiÖt ®é cña thanh lµ 650C 
+55 
+1-74 
+Thanh dÉn h×nh vµnh kh¨n ë nhiÖt ®é m«i tr−êng 350C vµ nhiÖt ®é cña 
+thanh lµ 650C 
+56 
+1-75 
+M« men chèng uèn cña c¸c lo¹i thanh dÉn 
+57 
+1-76 
+HÖ sè hiÖu chØnh k1 vÒ nhiÖt ®é cña m«i tr−êng xung quanh ®èi víi 
+phô t¶i cña c¸p, d©y dÉn c¸ch ®iÖn vµ kh«ng c¸ch ®iÖn 
+57 
+
+===PAGE 4===
+Tra cuu thiet bi dien 
+ 
+4
+1-77 
+HÖ sè hiÖu chØnh k2 vÒ sè d©y c¸p ®Æt trong cïng 1 hÇm hoÆc 1 rnnh 
+c¸p 
+57 
+1-78 
+MËt ®é dßng ®iÖn kinh tÕ, Jkt (A/mm2) 
+58 
+1-79 
+ChiÒu dµi kho¶ng v−ît theo ®iÖn ¸p ®−êng d©y 
+58 
+1-80 
+Sè l−îng c¸ch ®iÖn trong chuçi c¸ch ®iÖn treo trªn c¸c cét bª t«ng cèt 
+thÐp vµ cét thÐp 
+58 
+1-81 
+§Æc tÝnh cÊu t¹o vµ ph¹m vi øng dông cña c¸p c¸ch ®iÖn b»ng cao su 
+®iÖn ¸p 0,5 - 6 kV do Liªn X« chÕ t¹o 
+58 
+1-82 
+§Æc tÝnh cÊu t¹o vµ ph¹m vi øng dông cña c¸p ruét b»ng ®ång hoÆc 
+nh«m ®iÖn ¸p 1 - 35 kV do Liªn X« chÕ t¹o 
+59 
+1-83 
+§iÖn trë suÊt cña ®Êt 
+59 
+1-84 
+HÖ sè hiÖu chØnh ®iÖn trë suÊt cña ®Êt 
+59 
+1-85 
+Sè liÖu kü thuËt cña r¬ le dßng ®iÖn do Liªn X« chÕ t¹o 
+60 
+1-86 
+Sè liÖu kü thuËt cña r¬ le ®iÖn ¸p do Liªn X« chÕ t¹o 
+60 
+1-87 
+Sè liÖu kü thuËt cña r¬ le thêi gian do Liªn X« chÕ t¹o 
+61 
+1-88 
+Sè liÖu kü thuËt cña r¬ le trung gian do Liªn X« chÕ t¹o 
+61 
+1-89 
+Sè liÖu kü thuËt cña r¬ le tÝn hiÖu lo¹i dßng ®iÖn 
+62 
+1-90 
+Sè liÖu kü thuËt cña r¬ le tÝn hiÖu lo¹i ®iÖn ¸p 
+62 
+1-91 
+Sè liÖu kü thuËt cña c¸c ®ång hå ®o ®iÖn n¨ng ba pha 
+62 
+1-92 
+Sè liÖu kü thuËt cña c¸c ®ång hå ®o ®iÖn 
+63 
+1-93 
+C¸c ®ång hå ®o ®iÖn l¾p b¶ng kÝch th−íc trung b×nh 
+63 
+1-94 
+Chèng sÐt van do Siemens chÕ t¹o 
+64 
+1-95 
+Chèng sÐt van do Siemens chÕ t¹o 
+65 
+1-96 
+Chèng sÐt van h¹ ¸p do Siemens chÕ t¹o 
+65 
+1-97 
+Chèng sÐt van do Liªn X« (cò) chÕ t¹o 
+65 
+H×nh 4 §−êng cong 
+
+
+
+
+
+
+=
+∑
+∑
+r
+x
+f
+K xk
+ 
+66 
+1-98 
+Dßng ®iÖn phô t¶i l©u dµi cho phÐp cña d©y dÉn vµ d©y mÒm, c¸ch 
+®iÖn b»ng cao su vµ nhùa, lâi ®ång vµ lâi nh«m 
+67 
+1-99 
+Dßng ®iÖn phô t¶i l©u dµi cho phÐp cña d©y dÉn dïng trong nh÷ng 
+tr−êng hîp di ®éng Ýt vµ d©y c¸p mÒm dïng tr−êng hîp di ®éng 
+th−êng xuyªn. 
+67 
+ 
+1-100 TiÕt diÖn nhá nhÊt cho d©y trÇn nhiÒu sîi 
+68 
+1-101 TiÕt diÖn tèi thiÓu cña ®−êng d©y trªn kh«ng theo ®iÒu kiÖn h¹n chÕ 
+vÇng quang 
+68 
+
+===PAGE 5===
+Tra cuu thiet bi dien 
+ 
+5
+1-102 §Æc tÝnh kü thuËt cña ®ång hå ®Õm ®iÖn (®o CSTD) do Liªn X« chÕ 
+t¹o 
+68 
+1-103 Kh¶ n¨ng c¾t cña APTOMAT kiÓu AB 
+69 
+1-104 Kho¶ng c¸ch nhá nhÊt gi÷a c¸c d©y trÇn, thanh c¸i trong m¹ng ®iÖn 
+ph©n x−ëng 
+69 
+1-105 TiÕt diÖn nhá nhÊt cho phÐp cña d©y dÉn trong m¹ng ®iÖn ph©n x−ëng
+69 
+1-106 
+1-107 
+1-108 
+1-109 
+1-110 
+1-111 
+1-112 
+C¸p ®ång h¹ ¸p 3, 4 lâi c¸ch ®iÖn PVC do hnng LENS chÕ t¹o 
+D©y ®iÖn h¹ ¸p lâi ®ång mÒm nhiÒu sîi do CADIVI chÕ t¹o 
+Tñ ph©n phèi h¹ ¸p cña hnng SAREL (Ph¸p) 
+Tô ®iÖn bï 
+ϕ
+cos ®iÖn ¸p 220 V do DEA YEONG chÕ t¹o 
+Tô ®iÖn bï 
+ϕ
+cos ®iÖn ¸p 380, 440 V do DEA YEONG chÕ t¹o 
+Th«ng sè kü thuËt cña tô ®iÖn bï 
+ϕ
+cos do Liªn X« chÕ t¹o 
+ 
+70 
+71 
+72 
+73 
+74 
+74 
+74 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 6===
+Tra cuu thiet bi dien 
+ 
+6
+B¶ng 1-1. C¸c hÖ sè tÝnh to¸n cña c¸c nhãm thiÕt bÞ ®iÖn 
+(b¶ng 2-1, trang 616, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+Tªn thiÕt bÞ 
+HÖ sè 
+ksd 
+ϕ
+cos
+knc 
+1 
+2 
+3 
+4 
+A. XÝ nghiÖp liªn hîp lµm giµu quÆng vµ x−ëng ®ãng b¸nh 
+B¬m, qu¹t giã, m¸y nÐn khÝ, m¸y thæi khÝ, m¸y hót khÝ 
+B¬m n−íc 
+0,7-0,8 
+0,8-0,85 
+0,75-0,9 
+B¬m c¸t 
+0,9 
+0,8 
+0,91 
+B¬m ch©n kh«ng 
+0,95 
+0,85 
+0,95 
+Qu¹t giã 
+0,6-0,8 
+0,75-0,85 
+- 
+Qu¹t ¸p suÊt cao cho x−ëng ®ãng b¸nh 
+0,75 
+0,85 
+- 
+Qu¹t giã cña m¸y nghiÒn 
+0,4-0,5 
+0,7-0,75 
+- 
+M¸y hót giã cña thiÕt bÞ ®ãng b¸nh 
+0,5-0,6 
+0,6-0,7 
+0,6-0,7 
+M¸y ®Ëp, m¸y nghiÒn 
+M¸y ®Ëp bóa 
+0,8 
+0,85 
+- 
+M¸y ®Ëp nãn 
+0,6-0,7 
+0,75-0,8 
+- 
+M¸y ®Ëp bèn trôc 
+0,9 
+0,9 
+- 
+M¸y nghiÒn bi 
+0,8 
+0,8 
+- 
+M¸y nghiÒn thanh 
+0,7 
+0,75 
+- 
+M¸y sµng 
+0,5-0,6 
+0,6-0,7 
+- 
+M¸y vËn chuyÓn liªn tôc 
+B¨ng t¶i c«ng suÊt trªn 170 kW 
+0,5-0,6 
+0,7-0,8 
+- 
+B¨ng t¶i c«ng suÊt d−íi 170 kW 
+0,5-0,6 
+0,65-0,75 
+- 
+B¨ng t¶i d−íi 10 kW 
+0,4-0,5 
+0,6-0,7 
+- 
+B¨ng t¶i trªn 10 kW 
+0,55-0,75 
+0,7-0,8 
+- 
+B¨ng t¶i cho m¸y dËp lo¹i lín 
+0,5-0,65 
+0,6-0,85 
+- 
+GÇu n©ng, m¸y vËn chuyÓn xo¾n èc 
+0,6 
+0,7 
+- 
+M¸y läc vµ lµm giµu quÆng 
+M¸y c« ®Æc 
+0,7 
+0,8 
+- 
+M¸y trén h×nh èng 
+0,6-0,7 
+0,8 
+- 
+M¸y lµm nguéi 
+0,7 
+0,85 
+- 
+
+===PAGE 7===
+Tra cuu thiet bi dien 
+ 
+7
+M¸y lµm kh« kiÓu trèng vµ kiÓu ph©n 
+ly 
+0,6 
+0,7 
+- 
+M¸y ph©n lo¹i h×nh xo¾n èc 
+0,65 
+0,8 
+- 
+M¸y tuyÓn næi 
+0,9 
+0,8 
+- 
+M¸y läc ®iÖn 
+0,7 
+0,87 
+- 
+M¸y ph©n ly tõ 
+0,4 
+- 
+- 
+§éng c¬ - m¸y ph¸t 
+0,7 
+0,8 
+- 
+M¸y läc ch©n kh«ng 
+0,3 
+0,4 
+- 
+CÇn trôc 
+0,2 
+0,6 
+- 
+Quang lËt 
+0,6 
+0,5 
+- 
+X−ëng cèc 
+M¸y vËn chuyÓn 
+0,3-0,7 
+0,4-0,85 
+0,5-0,8 
+M¸y vËn chuyÓn b»ng d©y 
+0,3 
+0,75 
+0,4 
+M¸y dËp bóa 
+0,8 
+0,8 
+0,9 
+Bµn phèi liÖu 
+0,25 
+0,5 
+0,35 
+M¸y xÕp ®èng 
+0,16 
+0,6-0,75 
+0,35 
+M¸y t¶i than 
+0,14 
+0,5 
+0,2 
+1 
+2 
+3 
+4 
+M¸y ®Èy cèc 
+0,1 
+0,75 
+0,2 
+Toa chÊt liÖu 
+0,3 
+0,6 
+0,4 
+Têi 
+0,5 
+0,7 
+0,55 
+A. XÝ nghiÖp luyÖn kim ®en vµ mµu 
+B¬m, qu¹t giã, m¸y nÐn khÝ 
+B¬m n−íc 
+0,7-0,8 
+0,8-0,85 
+0,8 
+B¬m cña ph©n x−ëng lß m¸ctanh 
+0,9 
+0,9 
+0,95 
+Qu¹t hót khãi cña ph©n x−ëng lµ 
+m¸ctanh 
+0,9 
+0,9 
+0,95 
+Qu¹t cña ph©n x−ëng lß cao 
+0,7-0,95 
+0,7-0,87 
+- 
+Qu¹t khÝ ch¸y 
+0,65 
+0,85 
+- 
+Qu¹t ph©n x−ëng c¸n 
+0,6-0,75 
+0,75-0,9 
+0,7-0,9 
+Qu¹t thæi c−ìng bøc 
+0,5-0,7 
+0,7-0,8 
+0,7-0,8 
+Qu¹t cña gian m¸y 
+0,65 
+0,8 
+- 
+M¸y nÐn 
+0,65 
+0,8 
+0,8 
+M¸y vËn chuyÓn liªn tôc 
+B¨ng t¶i 
+0,35 
+0,7 
+0,55 
+
+===PAGE 8===
+Tra cuu thiet bi dien 
+ 
+8
+ThiÕt bÞ phô cña ph©n x−ëng c¸n vµ c¸c ph©n x−ëng kh¸c 
+B¨ng l¨n  (lÊy trung b×nh) 
+0,17 
+- 
+- 
+M¸y biÕn tÇn cung cÊp cho ®éng c¬ 
+b¨ng l¨n 
+0,2-0,5 
+- 
+- 
+M¸y ®¶o liÖu 
+0,2 
+0,7 
+- 
+C¸i manip, thiÕt bÞ nÐn 
+0,2 
+- 
+- 
+M¸y ®Èy 
+0,12 
+- 
+0,14 
+CÇn ®Èy c¸c thái máng 
+0,32 
+- 
+- 
+Bµn xÕp chång 
+0,1 
+0,8 
+0,16 
+Bµn n©ng 
+0,15 
+- 
+0,19 
+§éng c¬ më n¾p 
+0,1 
+0,65 
+- 
+Dao c¾t nguéi 
+0,45 
+0,65 
+0,5 
+C−a vµ dao c¾t nãng   
+0,15 
+0,9 
+- 
+Dao cña m¸y c¸n th« 
+0,25 
+0,5 
+- 
+VËn chuyÓn cña dao c¾t 
+0,25 
+0,9 
+- 
+M¸y c¾t phÇn nguéi 
+0,3 
+0,5 
+- 
+Quay vµ chuyÓn dÞch l−ìi c−a c¾t nãng 
+0,5 
+ 
+0,5 
+§−êng dÉn vµ m¸y nÐn cña hép c¸n 
+bãng 
+0,01 
+0,75 
+- 
+M¸y cuén xo¾n èc 
+0,2-0,4 
+ 
+0,5 
+M¸y kÐo thÐp 
+0,25 
+0,7 
+0,35 
+N¾p khu«n, van, van peoxit, cöa lß van 
+®Üa 
+0,1 
+0,6 
+- 
+Cöa lß m¸c tanh 
+0,25 
+0,6 
+- 
+M¸y vËn chuyÓn c¸c ph«i 
+0,1-0,22 
+- 
+- 
+ThiÕt bÞ quay lß ®óc gang 
+0,03 
+0,7 
+- 
+M¸y sµng cèc 
+0,12 
+0,5 
+- 
+M¸y nghiÒn c¸t ph©n x−ëng ®óc gang 
+0,7 
+0,65 
+- 
+Nh÷ng m¸y kh¸c cña ph©n x−ëng ®óc 
+gang 
+0,3 
+0,6 
+- 
+M¸y qu¹t cña ph©n x−ëng ®óc 
+0,5 
+0,82 
+- 
+M¸y läc kh«ng khÝ cña ph©n x−ëng ®óc 
+gang 
+0,7 
+0,7 
+- 
+CÇu trôc 
+CÇu trôc s©n ra gang 
+0,35 
+0,7 
+0,5 
+
+===PAGE 9===
+Tra cuu thiet bi dien 
+ 
+9
+CÇu trôc bèc ®Êt 
+0,35 
+- 
+- 
+1 
+2 
+3 
+4 
+C¸c cÇu trôc kh¸c 
+0,07-0,15 
+0,6 
+0,11-0,18 
+C¸c m¸y nhiÖt vµ hµn 
+Lß ®iÖn trë n¹p liÖu liªn tôc 
+0,8 
+1,0 
+0,85 
+Lß ®iÖn trë n¹p liÖu chu kú 
+0,5-0,6 
+1,0 
+0,7 
+Lß hå quang 
+10
+3÷
+tÊn tù ®éng ®iÒu 
+chØnh ®iÖn cùc: 
+• Lo¹i luyÖn thÐp tèt n¹p liÖu c¬ giíi 
+ho¸ 
+• Lo¹i luyÖn thÐp tèt n¹p liÖu kh«ng 
+c¬ giíi ho¸ 
+• Lo¹i ®óc ®Þnh h×nh n¹p liÖu c¬ giíi 
+ho¸ 
+• Lo¹i ®óc ®Þnh h×nh n¹p liÖu kh«ng 
+c¬ giíi ho¸ 
+ 
+0,75 
+0,6 
+0,75 
+0,65 
+ 
+0,9 
+0,87 
+0,9 
+0,87 
+ 
+- 
+- 
+- 
+- 
+Lß hå quang 
+5
+1
+5
+0
+,
+, ÷
+tÊn lo¹i ®óc ®Þnh 
+h×nh trong c¸c ph©n x−ëng phô cã tù 
+®éng ®iÒu chØnh ®iÖn cùc 
+0,5 
+0,8 
+- 
+Lß hå quang luyÖn kim lo¹i mÇu 
+5
+0
+25
+0
+,
+,
+÷
+tÊn ®iÒu chØnh ®iÖn cùc b»ng tay
+0,7 
+0,75 
+0,78 
+Lß ®èt nãng qu¹ng dïng m¸y biÕn ¸p 
+ba pha 6; 7,5; 9 MVA 
+0,9 
+0,9 
+- 
+Tñ sÊy 
+0,8 
+1,0 
+- 
+ThiÕt bÞ ®èt nãng lo¹i nhá 
+0,6 
+1,0 
+0,7 
+M¸y biÕn ¸p hµn cña m¸y hµn hå quang
+0,2 
+0,4 
+0,3 
+M¸y biÕn ¸p hµn cña m¸y hµn tù ®éng 
+0,4 
+0,5 
+- 
+M¸y hµn ®−êng 
+0,25 
+0,65 
+- 
+M¸y hµn ®iÓm 
+0,35 
+0,6 
+- 
+C. C«ng nghiÖp chÕ t¹o vµ gia c«ng kim lo¹i 
+M¸y c¾t gät kim lo¹i trong s¶n xuÊt quy 
+m« nhá, lµm viÖc ë chÕ ®é ®Þnh møc - 
+c¸c m¸y tiÖn lo¹i nhá, m¸y bµo däc, 
+m¸y phay, m¸y khoan, m¸y ®óc kiÓu 
+®øng, m¸y mµi, . 
+0,12-0,14 
+0,4-0,05 
+0,14-0,16 
+
+===PAGE 10===
+Tra cuu thiet bi dien 
+ 
+10
+Nh− trªn, nh−ng trong s¶n xuÊt qui m« 
+lín 
+0,16 
+0,5-0,6 
+0,2 
+Nh− trªn, khi lµm viÖc ë chÕ ®é nÆng: 
+r¬-vonve, m¸y dËp th«, … m¸y phay 
+r¨ng, Ðp thuû lùc vµ nh÷ng m¸y tiÖn, 
+bµo, phay, dao cì lín 
+0,17 
+0,65 
+0,25 
+Nh− trªn, nh−ng lµm viÖc trong chÕ ®é 
+®Æc biÖt nÆng: truyÒn ®éng m¸y bóa, 
+m¸y rÌn, m¸y kÐo, m¸y chuèt, … 
+0,2-0,24 
+0,65 
+0,35-0,4 
+Dông cô ®iÖn cÇm tay 
+0,06 
+0,5 
+0,1 
+Qu¹t giã, m¸y hót giã 
+0,6-0,65 
+0,8 
+0,65-0,7 
+M¸y b¬m, m¸y nÐn khÝ, tæ diezen, m¸y 
+ph¸t 
+0,7 
+0,85 
+0,75 
+CÇu trôc víi 
+25
+=
+ε%
+ 
+0,05 
+0,5 
+0,1 
+CÇu trôc víi 
+40
+=
+ε%
+ 
+0,1 
+0,5 
+0,2 
+M¸y n©ng, b¨ng t¶i kh«ng cã kho¸ liªn 
+®éng 
+0,4 
+0,75 
+0,5 
+Nh− trªn, cã kho¸ liªn ®éng 
+0,55 
+0,5 
+0,65 
+M¸y biÕn ¸p hµn cña m¸y hµn hå quang
+0,2 
+0,4 
+0,3 
+Tæ ®éng c¬ m¸y ph¸t cña m¸y hµn mét 
+má hµn 
+0,3 
+0,6 
+0,35 
+Tæ ®éng c¬ m¸y ph¸t cña m¸y hµn 
+nhiÒu má hµn 
+0,5 
+0,7 
+0,7 
+M¸y hµn ®−êng 
+0,2-0,5 
+0,7 
+- 
+M¸y hµn nèi vµ hµn ®iÓm 
+0,2-0,25 
+0,6 
+- 
+M¸y hµn hå quang tù ®éng kiÓu AДC 
+0,35 
+0,5 
+0,5 
+Lß ®iÖn trë, tñ sÊy 
+0,75-0,8 
+0,95 
+0,75-0,9 
+Lß ®iÖn trë kh«ng tù ®éng n¹p c¸c chi 
+tiÕt cÇn nung 
+0,5 
+0,95 
+0,8 
+1 
+2 
+3 
+4 
+Lß c¶m øng tÇn sè thÊp 
+- 
+0,35 
+0,8 
+Tæ ®éng c¬ - m¸y ph¸t cña lß c¶m øng 
+tÇn sè cao 
+- 
+0,8 
+0,8 
+§Ìn ph¸t cña lß c¶m øng tµn sè cao 
+- 
+0,65 
+0,8 
+D. C«ng nghiÖp x©y dùng 
+
+===PAGE 11===
+Tra cuu thiet bi dien 
+ 
+11
+M¸y ®æ bª t«ng 
+0,15 
+0,6 
+0,2-0,3 
+M¸y uèn vµ c¾t d©y thÐp tù ®éng 
+0,15 
+0,6 
+0,2-0,4 
+M¸y lµm khu«n 
+0,15 
+0,6 
+0,2-0,25 
+B¨ng t¶i 
+0,15 
+0,5 
+0,17-0,2 
+B¨ng l¨n 
+0,1 
+0,5 
+0,1 
+B¨ng ®µo ®Êt 
+0,25-0,9 
+0,69-0,7 
+- 
+Thang ®iÖn 
+- 
+0,5-0,6 
+0,4-0,6 
+CÇn trôc th¸p 
+- 
+0,5 
+0,2 
+Tæ ®éng c¬ - m¸y ph¸t cña m¸y hµn 
+- 
+0,6 
+0,35 
+M¸y biÕn ¸p hµn 
+0,2 
+0,4 
+0,3 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-2. Gi¸ trÞ ksd vµ 
+ϕ
+cos cña c¸c hé tiªu thô ®iÖn 
+(b¶ng 2-2, trang 621, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Hé tiªu thô 
+ThiÕt bÞ 
+ksd 
+ϕ
+cos
+C¸c ®éng c¬ 
+mang t¶i ®Çy 
+lµm viÖc liªn tôc
+Qu¹t giã, m¸y b¬m, m¸y nÐn khÝ, ®éng c¬ 
+m¸y ph¸t, … 
+0,65 
+0,8 
+C¸c ®éng c¬ 
+®iÖn cña c¸c 
+m¸y gia c«ng 
+kim lo¹i 
+• M¸y v¹n n¨ng (tiÖn, phay, bµo, khoan, 
+xäc, …) 
+• C¸c m¸y chuyªn dïng, m¸y tù ®éng, m¸y 
+tæ hîp 
+• C¸c d©y chuyÒn tù ®éng 
+0,14 
+0,22-
+0,25 
+0,6 
+0,6 
+0,65 
+0,7 
+C¸c ®éng c¬ rÌn
+C¸c m¸y cña ph©n x−ëng trªn (m¸y dËp trôc 
+khuûu, m¸y rÌn, m¸y rÌn khu«n nãng, …) 
+0,25-
+0,35 
+0,66 
+C¸c ®éng c¬ 
+m¸y ®óc 
+Ph©n x−ëng ®óc (c¸c tang trèng quay mµi, 
+m¸y nghiÒn bi, …) 
+0,3 
+0,6-
+0,65 
+C¸c ®éng c¬ 
+®iÖn cña c¸c 
+m¸y vËn chuyÓn 
+liªn tôc 
+B¨ng t¶i, b¨ng n©ng, truyÒn vµ c¸c m¸y ghÐp 
+bé víi chóng 
+0,6 
+0,7 
+
+===PAGE 12===
+Tra cuu thiet bi dien 
+ 
+12
+C¸c ®éng c¬ 
+lµm viÖc ë chÕ 
+®é ngøn h¹n lÆp 
+l¹i 
+CÇn trôc, cÇu trôc, pal¨ng ®iÖn trong c¸c ph©n 
+x−ëng c¬ khÝ, ph©n x−ëng l¾p r¸p, c¸c m¸y 
+cña ph©n x−ëng c¬ khÝ, ph©n x−ëng l¾p r¸p vµ 
+cña c¸c ph©n x−ëng t−¬ng tù 
+0,06 
+0,45 
+Còng nh− trªn 
+Trong c¸c ph©n x−ëng ®óc, rÌn vµ c¸c ph©n 
+x−ëng t−¬ng tù 
+0,09 
+0,45 
+C¸c lß ®iÖn t«i 
+bÒ mÆt vµ nung 
+cao tÇn 
+• C¸c lß ®iÖn trë thiÕt bÞ nung nãng, tñ sÊy 
+kh« lµm viÖc chu kú, thïng nung nãng. 
+Lß ®iÖn trë lµm viÖc liªn tôc cã b¨ng t¶i, 
+m¸y ®Èy 
+• Lß c¶m øng tÇn sè thÊp 
+• Lß cao tÇn cã ®éng c¬ m¸y ph¸t 
+• Lß cã m¸y ph¸t b»ng ®Ìn 
+• Lß nÊu ch¶y b»ng hå quang 
+0,7 
+ 
+ 
+0,75 
+0,6 
+0,75 
+0,88 
+0,95 
+ 
+ 
+0,35 
+0,7 
+0,87 
+0,87 
+M¸y hµn ®iÖn 
+• C¸c m¸y biÕn ¸p hå quang 
+• C¸c thiÕt bÞ hµn nèi, hµn ®−êng, hµn ®iÓm, 
+thiÕt bÞ nung t¸n ®inh 
+• C¸c ®éng c¬ m¸y ph¸t hµn mét má hµn 
+• C¸c ®éng c¬ m¸y ph¸t hµn nhiÒu má hµn 
+0,3 
+0,35 
+0,35 
+0,7 
+0,35 
+0,55 
+0,65 
+0,7 
+ChiÕu s¸ng ®iÖn
+• §Ìn sîi ®èt 
+• §Ìn huúnh quang 
+0,8-0,85 
+0,85-0,9
+1,0 
+0,95 
+ 
+B¶ng 1-3. TrÞ sè trung b×nh cña hÖ sè knc, cosϕ vµ Tmax cña mét sè xÝ nghiÖp 
+(b¶ng 2-3, trang 622, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Ngµnh c«ng nghiÖp 
+knc 
+cosϕ 
+Tmax 
+Nhµ m¸y ho¸ chÊt 
+0,26 
+0,82 
+6200 
+Nhµ m¸y gia c«ng gç 
+0,19 
+0,68 
+2440 
+Nhµ m¸y b¸nh mú 
+0,34 
+0,73 
+4800 
+XÝ nghiÖp ®ãng giµy 
+0,43 
+0,75 
+3150 
+Nhµ m¸y in 
+0,28 
+0,80 
+2975 
+Nhµ m¸y lµm l¹nh 
+0,41 
+0,82 
+4000 
+XÝ nghiÖp thuû tinh 
+0,50 
+0,84 
+4200 
+
+===PAGE 13===
+Tra cuu thiet bi dien 
+ 
+13
+Nhµ m¸y chÕ t¹o m¸y h¹ng 
+nÆng 
+0,22 
+0,73 
+3770 
+Nhµ m¸y chÕ t¹o dông cô 
+0,32 
+0,79 
+3080 
+Nhµ m¸y chÕ t¹o m¸y 
+0,23 
+0,68 
+4345 
+Nhµ m¸y dông cô 
+0,22 
+0,69 
+4140 
+Nhµ m¸y vßng bi 
+0,40 
+0,83 
+5300 
+Nhµ m¸y kü thuËt ®iÖn 
+0,31 
+0,82 
+4280 
+Nhµ m¸y söa ch÷a tù ®éng 
+0,20 
+0,65 
+4370 
+Nhµ m¸y söa ch÷a toa xe 
+0,22 
+0,69 
+3560 
+XÝ nghiÖp b¸nh kÑo 
+0,33 
+0,75 
+4400 
+Nhµ m¸y thiÕt bÞ n©ng - vËn 
+chuyÓn 
+0,19 
+0,35 
+3330 
+Nhµ m¸y « t« m¸y kÐo 
+0,22 
+0,79 
+3960 
+ 
+B¶ng 1-4. SuÊt phô t¶i cña mét sè ph©n x−ëng 
+(b¶ng 2-4, trang 623, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Tªn ph©n x−ëng 
+P0, VA/m2
+C¸c ph©n x−ëng nhiÖt luyÖn vµ hµn ®iÖn
+300-600 
+C¸c ph©n x−ëng c¬ khÝ vµ l¾p r¸p 
+200-300 
+C¸c ph©n x−ëng tiÖn, phay, ®Ëp, rÌn 
+khu«n 
+150-300 
+C¸c ph©n x−ëng dông cô vµ ®å g¸ 
+50-100 
+C¸c ph©n x−ëng ®Ëp, Ðp chÊt dÎo 
+100-200 
+C¸c ph©n x−ëng ®Ëp, nÐn, Ðp kim lo¹i 
+250-300 
+C¸c ph©n x−ëng méc, gia c«ng gç 
+48 
+C¸c ph©n x−ëng ®óc 
+250-300 
+C¸c ph©n x−ëng s÷a ch÷a, tiÖn 
+80-100 
+ 
+B¶ng 1-5. SuÊt phô t¶i chiÕu s¸ng cña mét sè ph©n x−ëng (dïng ®Ìn sîi ®èt) 
+(b¶ng 2-5, trang623, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+
+===PAGE 14===
+Tra cuu thiet bi dien 
+ 
+14
+Tªn ph©n x−ëng 
+P0 (W/m2) 
+1 
+2 
+Ph©n x−ëng c¬ khÝ vµ hµn 
+13-16 
+Ph©n x−ëng rÌn ®Ëp vµ nhiÖt luyÖn 
+15 
+Ph©n x−ëng chÕ biÕn gç 
+14 
+Ph©n x−ëng ®óc 
+12-15 
+Ph©n x−ëng nåi h¬i 
+8-10 
+1 
+2 
+Tr¹m b¬m vµ tr¹m khÝ nÐn 
+10-15 
+Tr¹m axetinlen (Nhµ m¸y) 
+20 
+Tr¹m axit (Nhµ m¸y) 
+10 
+C¸c tr¹m biÕn ¸p vµ biÕn ®æi 
+12-15 
+Gara « t« 
+10-15 
+Tr¹m cøu ho¶ 
+10 
+Cöa hµng vµ c¸c kho vËt liÖu 
+10 
+Kho vËt liÖu dÔ ch¸y 
+16 
+C¸c ®−êng hÇm cÊp ®iÖn 
+16 
+Phßng thÝ nghiÖm trung t©m cña Nhµ 
+m¸y 
+20 
+Phßng lµm viÖc 
+15 
+Phßng ®iÒu khiÓn Nhµ m¸y 
+20 
+C¸c toµ nhµ sinh ho¹t cña ph©n x−ëng
+10 
+§Êt ®ai trèng cña xÝ nghiÖp, ®−êng ®i 
+0,15-0,22 
+Trung t©m ®iÒu khiÓn Nhµ m¸y ®iÖn 
+vµ tr¹m biÕn ¸p 
+25-30 
+ 
+B¶ng 1-6. TrÞ sè trung b×nh ksd vµ cosϕ cña c¸c nhãm thiÕt bÞ 
+(phô lôc I.1 trang 253, thiÕt kÕ cÊp ®iÖn, Ng« Hång Quang vµ Vò V¨n TÈm, NXB 
+khoa häc vµ kü thuËt, Hµ néi - 1998) 
+ 
+Nhãm thiÕt bÞ 
+ksd 
+cosϕ 
+Nhãm m¸y gia c«ng kim lo¹i (tiÖn, c−a, bµo, mµi, 
+khoan.v.v...) 
+ 
+ 
+- Cña c¸c ph©n x−ëng c¬ khÝ. 
+02-0,4 
+0,6-0,7 
+
+===PAGE 15===
+Tra cuu thiet bi dien 
+ 
+15
+- Cña ph©n x−ëng s÷a ch÷a c¬ khÝ. 
+- Cña c¸c ph©n x−ëng lµm viÖc theo d©y chuyÒn. 
+0,14-0,2 
+0,5-0,6 
+0,5-0,6 
+0,7 
+Nhãm m¸y cña ph©n x−ëng rÌn. 
+0,25-0,35
+0,6-0,7 
+Nhãm m¸y cña ph©n x−ëng ®óc. 
+0,3-0,35 
+0,6-0,7 
+Nhãm ®éng c¬ lµm viÖc liªn tôc (qu¹t giã, m¸y b¬m, 
+m¸y nÐn khÝ...) 
+0,6-0,7 
+0,7-0,8 
+Nhãm ®éng c¬ lµm viÖc ë chÕ ®é ng¾n h¹n lÆp l¹i (cÇu 
+trôc, cÇn cÈu, pal¨ng). 
+0,05-0,1 
+0,4-0,5 
+Nhãm m¸y vËn chuyÓn liªn tôc (b¨ng t¶i, b¨ng 
+chuyÒn,...) 
+0,6-0,7 
+0,65-0,75 
+Nhãm lß ®iÖn (lß ®iÖn trë, lß sÊy) 
+ 
+ 
+- Lß ®iÖn trë lµm viÖc liªn tôc. 
+0,7-0,8 
+0,9-0,95 
+- Lß c¶m øng. 
+0,75 
+0,3-0,4 
+- Lß cao tÇn. 
+0,5-0,6 
+0,7 
+Nhãm m¸y hµn 
+ 
+ 
+- BiÕn ¸p hµn hå quang. 
+- ThiÕt bÞ hµn næi, hµn ®−êng nung t¸n ®inh. 
+0,3 
+0,35 
+0,35-0,4 
+0,5-0,6 
+Nhãm m¸y dÖt 
+0,7-0,8 
+0,7-0,8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-7. SuÊt phô t¶i chiÕu s¸ng cho c¸c khu vùc 
+(phô lôc I.2 trang 253, thiÕt kÕ cÊp ®iÖn, Ng« Hång Quang vµ Vò V¨n TÈm, NXB 
+khoa häc vµ kü thuËt, Hµ néi - 1998) 
+ 
+§èi t−îng chiÕu s¸ng 
+P0 (W/m2) 
+ChiÕu s¸ng c«ng nghiÖp 
+ 
+Ph©n x−ëng c¬ khÝ vµ hµn 
+13-16 
+
+===PAGE 16===
+Tra cuu thiet bi dien 
+ 
+16
+Ph©n x−ëng rÌn dËp vµ nhiÖt luyÖn 
+15 
+Ph©n x−ëng chÕ biÕn gç 
+14 
+Ph©n x−ëng ®óc  
+12-15 
+Ph©n x−ëng nåi h¬i 
+8-10 
+Tr¹m b¬m vµ tr¹m khÝ nÐn 
+10-15 
+Tr¹m axªtilen (nhµ m¸y) 
+20 
+Tr¹m axit (nhµ m¸y) 
+10 
+C¸c tr¹m biÕn ¸p vµ biÕn ®æi 
+12-15 
+Gara «t« 
+10-15 
+Tr¹m cøu ho¶ 
+10 
+Cöa hµng vµ c¸c kho vËt liÖu 
+10 
+Kho vËt liÖu dÔ ch¸y 
+16 
+C¸c ®−êng hÇm cÊp nhiÖt 
+16 
+Phßng thÝ nghiÖm trung t©m cña nhµ m¸y 
+20 
+Phßng lµm viÖc 
+15 
+Phßng ®iÒu khiÓn nhµ m¸y 
+20 
+C¸c toµ nhµ sinh ho¹t cña ph©n x−ëng 
+10 
+§Êt ®ai trèng cña xÝ nghiÖp, ®−êng ®i 
+0,15-0,22 
+Trung t©m ®iÒu khiÓn nhµ m¸y ®iÖn vµ tr¹m biÕn ¸p 
+25-30 
+ChiÕu s¸ng sinh ho¹t 
+ 
+Tr−êng häc 
+10-15 
+Cöa hµng 
+15-20 
+Nhµ c«ng céng (r¹p h¸t, chiÕu bãng) 
+14-16 
+Héi tr−êng 
+15-20 
+§−êng phè chÝnh 
+7-10 W/m 
+§−êng phè nhá 
+2-5 W/m 
+ 
+B¶ng 1-8. TrÞ sè trung b×nh knc, cosϕ cña mét ph©n x−ëng 
+(phô lôc I.3 trang 254, thiÕt kÕ cÊp ®iÖn, cña Ng« Hång Quang vµ Vò V¨n TÈm, 
+NXB khoa häc vµ kü thuËt Hµ néi - 1998) 
+ 
+Tªn ph©n x−ëng 
+knc 
+cosϕ 
+Ph©n x−ëng c¬ khÝ l¾p r¸p 
+0,3-0,4 
+0,5-0,6 
+Ph©n x−ëng nhiÖt luyÖn 
+0,6-0,7 
+0,7-0,9 
+
+===PAGE 17===
+Tra cuu thiet bi dien 
+ 
+17
+Ph©n x−ëng rÌn, ®Ëp 
+0,5-0,6 
+0,6-0,7 
+Ph©n x−ëng ®óc 
+0,6-0,7 
+0,7-0,8 
+Ph©n x−ëng söa ch÷a c¬ khÝ 
+0,2-0,3 
+0,5-0,6 
+Ph©n x−ëng nhuém, tÈy hÊp 
+0,65-0,7 
+0,8-0,9 
+Ph©n x−ëng nÐn khÝ 
+0,6-0,7 
+0,7-0,8 
+Ph©n x−ëng méc 
+0,4-0,5 
+0,6-0,7 
+Phßng thÝ nghiÖm, nghiªn cøu khoa 
+häc 
+0,7-0,8 
+0,7-0,8 
+Nhµ hµnh chÝnh, qu¶n lý 
+0,7-0,8 
+0,8-0,9 
+ 
+B¶ng 1-9. TrÞ sè trung b×nh Tmax vµ 
+ϕ
+cos cña c¸c xÝ nghiÖp 
+(phô lôc I.4 trang 254, thiÕt kÕ cÊp ®iÖn, cña Ng« Hång Quang vµ Vò V¨n TÈm, 
+NXB khoa häc vµ kü thuËt, Hµ néi - 1998) 
+ 
+Lo¹i xÝ nghiÖp 
+Tmax 
+ϕ
+cos
+XÝ nghiÖp c¬ khÝ chÕ t¹o 
+m¸y 
+4500 - 5000 
+0,6 - 0,70 
+XÝ nghiÖp chÕ t¹o vßng bi 
+5000 - 5500 
+0,7 - 0,75 
+XÝ nghiÖp chÕ t¹o dông cô
+3000 - 4000 
+0,62 - 0,70 
+XÝ nghiÖp gia c«ng gç 
+3000 - 3500 
+0,65 - 0,70 
+XÝ nghiÖp ho¸ chÊt 
+5500 - 6000 
+0,8 - 0,84 
+XÝ nghiÖp ®−êng 
+4800 - 5200 
+0,7 - 0,80 
+XÝ nghiÖp luyÖn kim 
+5000 - 5500 
+0,7 - 0,80 
+XÝ nghiÖp b¸nh kÑo 
+5000 - 5300 
+0,7 - 0,75 
+XÝ nghiÖp «t« m¸y kÐo 
+4000 - 4500 
+0,72 - 0,80 
+XÝ nghiÖp in 
+3000 - 3500 
+0,75 - 0,82 
+XÝ nghiÖp dÖt 
+4800 - 5500 
+0,7 - 0,8 
+ 
+ 
+ 
+ 
+
+===PAGE 18===
+Tra cuu thiet bi dien 
+ 
+18
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-10. B¶ng tÝnh nhq
+* theo n* vµ P* 
+n* = 
+P* = P1/P 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,0
+0,3
+0,1
+0,1
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+01
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,1
+0,9
+0,9
+0,8
+0,7
+0,6
+0,5
+0,4
+0,4
+0,3
+0,2
+0,2
+0,2
+0,1
+0,1
+0,1
+0,1
+0,1
+0,1
+0,0
+0,
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+H×nh 1. Nh÷ng ®−êng cong biÓu thÞ gi¸ trÞ hÖ sè cùc ®¹i Kmax theo nhq vµ Ksd 
+H×nh 2. §å thÞ 
+)
+,
+(
+*
+*
+*
+P
+n
+f
+n hq =
+®Ó x¸c ®Þnh sè thiÕt bÞ hiÖu qu¶ 
+
+===PAGE 19===
+Tra cuu thiet bi dien 
+ 
+19
+0,2
+ 
+ 
+0,9
+0,9
+0,8
+0,8
+0,7
+0,6
+0,6
+0,5
+0,4
+0,4
+0,3
+0,3
+0,2
+0,2
+0,2
+0,2
+0,1
+0,
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,4
+ 
+ 
+ 
+ 
+ 
+ 
+0,9
+0,9
+0,9
+0,8
+0,8
+0,7
+0,6
+0,6
+0,5
+0,5
+0,4
+0,4
+0,3
+0,4
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,9
+0,9
+0,9
+0,8
+0,8
+0,7
+0,7
+0,6
+0,5
+0,5
+0,4
+0,4
+0,5
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,9
+0,9
+0,9
+0,8
+0,8
+0,7
+0,7
+0,6
+0,5
+0,5
+0,4
+0,5
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,9
+0,9
+0,9
+0,8
+0,8
+0,7
+0,6
+0,6
+0,5
+0,5
+0,6
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,9
+0,9
+0,9
+0,8
+0,8
+0,7
+0,6
+0,6
+0,5
+0,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+0,
+0,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+0,
+0,
+1,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,
+ 
+B¶ng 1-11. B¶ng tra trÞ sè kmax theo ksd vµ nhq 
+(phô lôc I.6 trang 256, thiÕt kÕ cÊp ®iÖn, cña Ng« Hång Quang vµ Vò V¨n TÈm, 
+NXB khoa häc vµ kü thuËt, Hµ néi - 1998) 
+ 
+nhq 
+Gi¸ trÞ kmax khi ksd 
+0,1 
+0,15
+0,2 
+0,3 
+0,4 
+0,5 
+0,6 
+0,7 
+0,8 
+0,9 
+4 
+3,43
+3,11
+2,64
+2,14
+1,87
+1,65
+1,46
+1,29
+1,14
+1,05
+5 
+3,23
+2,87
+2,42
+2,00
+1,76
+1,57
+1,41
+1,26
+1,12
+1,04
+6 
+3,04
+2,64
+2,24
+1,80
+1,66
+1,51
+1,37
+1,23
+1,10
+1,04
+7 
+2,88
+2,48
+2,10
+1,72
+1,58
+1,45
+1,33
+1,21
+1,09
+1,04
+8 
+2,72
+2,31
+1,99
+1,65
+1,52
+1,40
+1,30
+1,20
+1,08
+1,04
+9 
+2,56
+2,20
+1,90
+1,60
+1,47
+1,37
+1,28
+1,18
+1,08
+1,03
+10 
+2,42
+2,10
+1,84
+1,52
+1,36
+1,34
+1,26
+1,16
+1,07
+1,03
+
+===PAGE 20===
+Tra cuu thiet bi dien 
+ 
+20
+12 
+2,24
+1,96
+1,75
+1,45
+1,32
+1,28
+1,23
+1,15
+1,07
+1,03
+14 
+2,10
+1,85
+1,67
+1,41
+1,28
+1,25
+1,20
+1,13
+1,07
+1,03
+16 
+1,99
+1,77
+1,61
+1,37
+1,26
+1,23
+1,18
+1,12
+1,07
+1,03
+18 
+1,91
+1,70
+1,55
+1,34
+1,24
+1,21
+1,16
+1,11
+1,06
+1,03
+20 
+1,84
+1,65
+1,50
+1,28
+1,21
+1,20
+1,15
+1,11
+1,06
+1,03
+25 
+1,71
+1,55
+1,40
+1,24
+1,19
+1,17
+1,14
+1,10
+1,06
+1,03
+30 
+1,62
+1,46
+1,34
+1,21
+1,17
+1,16
+1,13
+1,10
+1,05
+1,03
+35 
+1,56
+1,41
+1,30
+1,19
+1,15
+1,15
+1,12
+1,09
+1,05
+1,02
+40 
+1,50
+1,37
+1,27
+1,17
+1,14
+1,13
+1,12
+1,09
+1,05
+1,02
+45 
+1,45
+1,33
+1,25
+1,16
+1,13
+1,12
+1,11
+1,08
+1,04
+1,02
+50 
+1,40
+1,30
+1,23
+1,14
+1,12
+1,11
+1,10
+1,08
+1,04
+1,02
+60 
+1,32
+1,25
+1,19
+1,12
+1,10
+1,11
+1,09
+1,07
+1,03
+1,02
+70 
+1,27
+1,22
+1,17
+1,11
+1,10
+1,10
+1,09
+1,06
+1,03
+1,02
+80 
+1,25
+1,20
+1,15
+1,10
+1,09
+1,10
+1,08
+1,06
+1,03
+1,02
+90 
+1,23
+1,18
+1,13
+1,10
+1,08
+1,09
+1,08
+1,05
+1,02
+1,02
+100 
+1,21
+1,17
+1,12
+1,09
+1,07
+1,08
+1,07
+1,05
+1,02
+1,02
+120 
+1,19
+1,16
+1,12
+1,08
+1,06
+1,07
+1,07
+1,05
+1,02
+1,02
+140 
+1,17
+1,15
+1,11
+1,08
+1,05
+1,06
+1,06
+1,05
+1,02
+1,02
+160 
+1,16
+1,13
+1,10
+1,08
+1,05
+1,05
+1,05
+1,04
+1,02
+1,02
+180 
+1,16
+1,12
+1,10
+1,08
+1,05
+1,05
+1,05
+1,04
+1,01
+1,01
+200 
+1,15
+1,12
+1,09
+1,07
+1,05
+1,05
+1,05
+1,04
+1,01
+1,01
+220 
+1,14
+1,12
+1,08
+1,07
+1,05
+1,05
+1,05
+1,04
+1,01
+1,01
+240 
+1,14
+1,11
+1,08
+1,07
+1,05
+1,05
+1,05
+1,03
+1,01
+1,01
+260 
+1,13
+1,11
+1,08
+1,06
+1,05
+1,05
+1,05
+1,03
+1,01
+1,01
+280 
+1,13
+1,10
+1,08
+1,06
+1,05
+1,05
+1,05
+1,03
+1,01
+1,01
+300 
+1,12
+1,10
+1,07
+1,06
+1,04
+1,04
+1,03
+1,03
+1,01
+1,01
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 21===
+Tra cuu thiet bi dien 
+ 
+21
+B¶ng 1-12. Tñ ph©n phèi ®éng lùc lo¹i СП58 do Liªn X« chÕ t¹o 
+(b¶ng 2-9, trang 627, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+Lo¹i tñ t−¬ng øng víi s¬ ®å 
+Dßng ®Þnh møc cña thiÕt bÞ 
+®Çu vµo, A 
+Sè ®−êng 
+d©y vµ dßng 
+®Þnh møc, A
+I 
+II 
+III 
+CÇu dao 
+CÇu ch× 
+C Π 58 -
+1-I 
+-
+-
+200
+-
+5.40
+C Π 58 -
+2-I 
+-
+-
+200
+-
+2.40 + 
+3.100 
+C Π 58-
+3-I 
+-
+-
+200
+-
+5.100
+C Π 58 -
+4-I 
+-
+-
+400
+-
+4.250
+C Π 58 -
+5-I 
+C Π 58 -
+5-II 
+C Π 58 -
+5-III 
+400
+400
+8.40
+C Π 58 -
+6-I 
+C Π 58 -
+6-II 
+C Π 58 -
+6-III 
+400
+400
+4.40 + 
+4.100 
+C Π 58 -
+7-I 
+C Π 58 -
+7-II 
+C Π 58 -
+7-III 
+400
+400
+8.100
+C Π 58 -
+8-I 
+C Π 58 -
+8-II 
+C Π 58 -
+8-III 
+400
+400
+2.40 + 
+4.100 
++2.250 
+C Π 58-
+9-I 
+C Π 58 -
+9-II 
+C Π 58 -
+9- III 
+400
+400
+5.100 + 
+2.250 
+C Π 58-
+10-I 
+C Π 58-
+10 -II 
+C Π 58 -
+10-III 
+400
+400
+6.250
+C Π 58-
+11-I 
+C Π 58 -
+11-II 
+C Π 58 -
+11-III 
+400
+400
+2.100+2.25
+0+2.400 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Chó thÝch: KiÓu СП58 lµ kiÓu ®n ®−îc b¶o vÖ, kiÓu СПY58 lµ kiÓu kÝn, ký hiÖu 58 - 
+n¨m 1958; sè I, II, III - t−¬ng øng víi s¬ ®å I, II, III trªn h×nh. C¸c tñ ®éng lùc nªn 
+®Æt gÇn t©m phô t¶i, ®Æt ë n¬i thuËn tiÖn cho vËn hµnh, c¹nh t−êng hay gÇn cét cña 
+CD 
+CC
+CD 
+CD
+CC
+CD
+CC 
+I)
+II) 
+III)
+
+===PAGE 22===
+Tra cuu thiet bi dien 
+ 
+22
+ph©n x−ëng. 
+B¶ng 1-13a. Tñ ph©n phèi ®éng lùc СП-62 vµ СПY-62 do Liªn X« chÕ t¹o 
+(b¶ng 2-10, trang 628, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+KiÓu tñ 
+ 
+Idm cña tñ, A 
+(thiÕt bÞ ®Çu 
+vµo) 
+Sè nhãm vµ Idm 
+cña cÇu ch×, A 
+KÝch th−íc, 
+mm 
+I - Cã 1 
+cÇu dao 
+II - Cã 2 
+cÇu dao 
+III - Cã 3 
+cÇu dao 
+CÇu 
+dao 
+CÇu 
+ch× 
+A 
+B 
+CΠ62-
+1/I 
+CΠY62-
+1/I 
+ 
+ 
+ 
+ 
+ 
+250 
+ 
+5.60 
+ 
+ 
+ 
+ 
+380
+ 
+ 
+ 
+ 
+500
+CΠ62-
+2/I 
+CΠY62-
+2/I 
+2.60+3.100 
+CΠ62-
+3/I 
+CΠY62-
+3/I 
+5.100 
+CΠ62-
+4/I 
+CΠY62-
+4/I 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4..250 
+CΠ62-
+5/I 
+CΠY62-
+5/I 
+CΠ62-
+5/II 
+CΠY62-
+5/II 
+CΠ62-
+5/III 
+CΠY62-
+5/III 
+8.60 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 23===
+Tra cuu thiet bi dien 
+ 
+23
+CΠ62-
+6/I 
+CΠY62-
+6/I 
+CΠ62-
+6/II 
+CΠY62-
+6/II 
+CΠ62-
+6/III 
+CΠY62-
+6/III 
+400 
+ 
+ 
+ 
+ 
+400 
+(chØ 
+®èi 
+víi 
+c¸c 
+tñ 
+theo 
+s¬ ®å 
+III) 
+4.50+4.100 
+ 
+ 
+580
+ 
+ 
+700
+CΠ62-
+7/I 
+CΠY62-
+7/I 
+CΠ62-
+7/II 
+CΠY62-
+7/II 
+CΠ62-
+7/III 
+CΠY62-
+7/III 
+8.100 
+CΠ62-
+8/I 
+CΠY62-
+8/I 
+CΠ62-
+8/II 
+CΠY62-
+8/II 
+CΠ62-
+8/III 
+CΠY62-
+8/III 
+2.60+4.100 
++2.250 
+CΠ62-
+9/I 
+CΠY62-
+9/I 
+CΠ62-
+9/II 
+CΠY62-
+9/II 
+CΠ62-
+9/III 
+CΠY62-
+9/III  
+5.100 + 2.250 
+CΠ62-
+10/I 
+CΠY62-
+10/I 
+CΠ62-
+10/II 
+CΠY62-
+10/II 
+CΠ62-
+10/III 
+CΠY62-
+10/III 
+6.250 
+CΠ62-
+11/I 
+CΠY62-
+11/I 
+CΠ62-
+11/II 
+CΠY62-
+11/II 
+CΠ62-
+11/III 
+CΠY62-
+11/III 
+2.100+2.160+ 
+2.400 
+ 
+B¶ng 1-13b. Tñ ph©n ph©n phèi ®iÖn ¸p thÊp lo¹i ПР do Liªn X« chÕ t¹o 
+(b¶ng 2-8, trang 625, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+KiÓu tñ ph©n phèi 
+Sè ¸pt«m¸t ®Æt 
+KÕt cÊu 
+§Çu vµo 
+®−êng d©y 
+Treo 
+§Æt trªn nÒn
+A3120 
+A3130 
+A3140 
+A3120 
+A3130 
+ПР-9262 
+- 
+- 
+- 
+- 
+4 
+- 
+
+===PAGE 24===
+Tra cuu thiet bi dien 
+ 
+24
+ПР-9262 
+- 
+- 
+- 
+- 
+6 
+- 
+ПР-9272 
+ПР-9322 
+- 
+- 
+- 
+8 
+- 
+ПР-9282 
+ПР-9332 
+- 
+- 
+- 
+10 
+- 
+- 
+ПР-9332 
+- 
+- 
+- 
+12 
+- 
+ПР-9272 
+ПР-9322 
+- 
+- 
+- 
+- 
+3 
+ПР-9282 
+ПР-9332 
+- 
+- 
+- 
+- 
+4 
+ПР-9262 
+- 
+- 
+- 
+- 
+2 
+1 
+ПР-9272 
+ПР-9322 
+- 
+- 
+- 
+2 
+2 
+ПР-9282 
+ПР-9332 
+- 
+- 
+- 
+- 
+3 
+ПР-9272 
+ПР-9322 
+- 
+- 
+- 
+- 
+1 
+ПР-9282 
+ПР-9332 
+- 
+- 
+- 
+- 
+2 
+ПР-9272 
+ПР-9322 
+- 
+- 
+- 
+- 
+1 
+ПР-9282 
+ПР-9332 
+- 
+- 
+- 
+- 
+2 
+ПР-9282 
+ПР-9332 
+- 
+- 
+- 
+- 
+1 
+ПР-9262 
+- 
+1 
+- 
+- 
+4 
+- 
+ПР-9272 
+ПР-9322 
+1 
+- 
+- 
+6 
+- 
+ПР-9272 
+ПР-9322 
+- 
+1 
+- 
+4 
+- 
+ПР-9272 
+ПР-9322 
+- 
+1 
+- 
+6 
+- 
+ПР-9282 
+ПР-9332 
+- 
+1 
+- 
+8 
+- 
+- 
+ПР-9332 
+- 
+1 
+- 
+10 
+- 
+- 
+ПР-9332 
+- 
+1 
+- 
+12 
+- 
+ПР-9272 
+ПР-9332 
+- 
+1 
+- 
+2 
+1 
+ПР-9272 
+ПР-9322 
+- 
+- 
+1 
+4 
+- 
+ПР-9272 
+ПР-9322 
+- 
+- 
+1 
+6 
+- 
+ПР-9282 
+ПР-9332 
+- 
+- 
+1 
+8 
+- 
+- 
+ПР-9332 
+- 
+- 
+1 
+10 
+- 
+- 
+ПР-9332 
+- 
+- 
+1 
+12 
+- 
+ПР-9282 
+ПР-9332 
+- 
+- 
+1 
+- 
+3 
+- 
+ПР-9332 
+- 
+- 
+1 
+- 
+4 
+ПР-9272 
+ПР-9322 
+- 
+- 
+1 
+2 
+1 
+ПР-9282 
+ПР-9332 
+- 
+- 
+1 
+2 
+2 
+- 
+ПР-9332 
+- 
+- 
+1 
+2 
+3 
+ПР-9282 
+ПР-9332 
+- 
+- 
+1 
+4 
+1 
+
+===PAGE 25===
+Tra cuu thiet bi dien 
+ 
+25
+- 
+ПР-9332 
+- 
+- 
+1 
+4 
+2 
+ПР-9282 
+ПР-9332 
+- 
+- 
+1 
+6 
+1 
+- 
+ПР-9332 
+- 
+- 
+1 
+6 
+2 
+- 
+ПР-9332 
+- 
+- 
+1 
+8 
+1 
+ 
+ 
+ 
+B¶ng 1-14. M¸y biÕn ¸p ba pha hai cuén d©y do Liªn X« chÕ t¹o 
+(b¶ng 2-11, trang 628, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Mn hiÖu 
+m¸y biÕn 
+¸p 
+Dung 
+l−îng 
+®Þnh 
+møc, 
+kVA 
+§iÖn ¸p giíi h¹n 
+trªn cña cuén 
+d©y, kV 
+Tæn thÊt, kW 
+§iÖn ¸p 
+ng¾n 
+m¹ch 
+UN%  
+Dßng 
+®iÖn 
+kh«ng 
+t¶i i0% 
+S¬ cÊp
+Thø cÊp
+ ∆P0 
+∆PN 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+TM-20/6 
+20 
+6,3 
+0,4 
+0,18 
+0,6 
+5,5 
+9 
+TM-20/10 
+20 
+10,5 
+0,4 
+0,22 
+0,6 
+5,5 
+10 
+TM-30/6 
+30 
+6,3 
+0,4 
+0,25 
+0,85 
+5,5 
+8 
+TM-30/10 
+20 
+10,5 
+0,4 
+0,3 
+0,85 
+5,5 
+9 
+TM-50/6 
+50 
+6,3 
+0,525 
+0,35 
+1,3 
+5,5 
+7 
+TM50/10 
+50 
+10 
+0,4 
+0,44 
+1,3 
+5,5 
+8 
+TM100/6 
+100 
+6,3 
+0,525 
+0,6 
+2,4 
+5,5 
+6,5 
+TM-100/10 
+100 
+10,5 
+0,525 
+0,73 
+2,4 
+5,5 
+7,5 
+TM-100/35
+100 
+35 
+0,525 
+0,9 
+2,4 
+6,5 
+8 
+TM-180/6 
+180 
+6,3 
+0,525 
+1,0 
+4,0 
+5,5 
+6 
+TM-50/10 
+180 
+10,5 
+0,525 
+1,2 
+4,1 
+5,5 
+7 
+TM-50/35 
+180 
+35 
+10,5 
+1,5 
+4,1 
+6,5 
+8 
+TM-320/6 
+320 
+6,3 
+0,525 
+1,6 
+6,0 
+5,5 
+6 
+TM-320/10
+320 
+10,5 
+0,525 
+1,9 
+6,2 
+5,5 
+7 
+TM-320/35
+320 
+35 
+10,5 
+2,3 
+6,2 
+6,5 
+7,5 
+TM-560/6 
+560 
+1,05 
+0,525 
+2,5 
+9,4 
+5,5 
+6 
+TM-560/10
+560 
+10 
+6,3 
+3,35 
+9,4 
+5,5 
+6,5 
+
+===PAGE 26===
+Tra cuu thiet bi dien 
+ 
+26
+TM-560/36
+560 
+35 
+10,5 
+3,35 
+9,4 
+6,5 
+6,5 
+TC-180/10 
+180 
+1,05 
+0,525 
+1,6 
+3,0 
+5,5 
+4 
+TC-320/10 
+320 
+10,5 
+0,525 
+2,6 
+4,9 
+5,5 
+3,5 
+TC-560/10 
+560 
+10,5 
+0,525 
+3,5 
+7,4 
+5,5 
+3 
+TC-750/10 
+750 
+10,5 
+0,525 
+4,0 
+8,8 
+5,5 
+2,5 
+TCM-20/6 
+20 
+6,3 
+0,4 
+0,15 
+0,51 
+4,5 
+9,5 
+TCM-20/10
+20 
+10,5 
+0,4 
+0,15 
+0,51 
+4,5 
+9,5 
+TCM-35/6 
+35 
+6,3 
+0,4 
+0,23 
+0,83 
+4,5 
+8,5 
+TCM-35/10
+35 
+10,5 
+0,4 
+0,23 
+0,83 
+4,5 
+8,5 
+TCM-60/6 
+60 
+6,3 
+0,525 
+0,35 
+1,3 
+4,5 
+7,5 
+TCM-60/10
+60 
+10,5 
+0,525 
+0,35 
+1,3 
+4,5 
+7,5 
+TCM-100/6
+100 
+6,3 
+0,525 
+0,5 
+2,07 
+4,5 
+6,5 
+TCM-
+100/10 
+100 
+10,5 
+0,525 
+0,5 
+2,07 
+4,5 
+6,5 
+TCM-180/6
+180 
+6,3 
+0,525 
+0,8 
+3,2 
+4,5 
+6 
+TCM-
+180/10 
+180 
+10,5 
+0,525 
+0,8 
+3,2 
+4,5 
+6 
+TCM-320/6
+320 
+6,3 
+0,525 
+1,35 
+4,85 
+4,5 
+5,5 
+TCM-
+320/10 
+320 
+10,5 
+0,525 
+1,35 
+4,85 
+4,5 
+5,5 
+TCM-560/6
+560 
+6,3 
+0,525 
+2,0 
+7,2 
+4,5 
+5 
+TCM-
+560/10 
+560 
+10,5 
+0,525 
+2,0 
+7,2 
+4,5 
+5 
+TM-750/10
+750 
+10,5 
+0,525 
+4,1 
+11,9 
+5,5 
+6 
+TM-
+1000/10 
+1000 
+10 
+6,3 
+4,9 
+15,9 
+5,5 
+5 
+TM1000/35
+1000 
+35 
+10,5 
+5,1 
+15,0 
+6,5 
+5,5 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+TM-
+1800/10 
+1000 
+10 
+6,3 
+8,0 
+24,0 
+5,5 
+4,5 
+TM-
+1800/35 
+1800 
+35 
+10,5 
+8,3 
+24,0 
+6,5 
+5 
+TM-
+3200/10 
+3200 
+10 
+6,3 
+11,0 
+37,0 
+5,5 
+5 
+
+===PAGE 27===
+Tra cuu thiet bi dien 
+ 
+27
+TM-
+3200/35 
+3200 
+38,5 
+10,5 
+11,5 
+37,0 
+7,0 
+4,5 
+TM-
+5600/10 
+5600 
+10 
+6,3 
+18,0 
+56,0 
+5,5 
+4 
+TM-
+5600/35 
+3600 
+38,5 
+10,5 
+18,5 
+57,0 
+7,5 
+4,5 
+TM-
+7500/35 
+7500 
+38,5 
+11 
+24,0 
+75,0 
+7,5 
+3,5 
+TM-
+10000/35 
+10000 
+38,5 
+11 
+29,0 
+92,0 
+7,5 
+3 
+TM-
+15000/35 
+15000 
+38,5 
+11 
+39,0 
+122,0 
+8,0 
+3 
+ΤД-
+20000/35 
+20000 
+38,5 
+11 
+48,0 
+148,0 
+8,0 
+2 
+ΤД-
+31500/35 
+31500 
+38,5 
+11 
+73,0 
+180,0 
+8,0 
+2 
+ΤД-
+40500/35 
+40500 
+38,5 
+11 
+94,0 
+220,0 
+8,5 
+2,3 
+ТМГ-
+5600/110 
+5600 
+121 
+11 
+25,5 
+62,5 
+10,5 
+4,5 
+ТМГ-
+7500/110 
+7500 
+121 
+11 
+33,0 
+77,0 
+10 
+4, 
+ТДГ-
+10000/110 
+10000 
+121 
+11 
+38,5 
+97,5 
+10 
+3,5 
+TДГ-
+15000/110 
+15000 
+121 
+11 
+50,0 
+133,0 
+10 
+3,5 
+ТДГ-
+20000/110 
+20000 
+121 
+11 
+60,0 
+163,0 
+10 
+3 
+ТДГ-
+31500/110 
+31500 
+121 
+38,5 
+56,0 
+200,0 
+10 
+2,7 
+ТДГ-
+40500/110 
+40500 
+121 
+11 
+115,0 
+22,0 
+10 
+2,6 
+ТДГ-
+60000/110 
+60000 
+121 
+38,5 
+115,0 
+300,0 
+11,0 
+3,6 
+
+===PAGE 28===
+Tra cuu thiet bi dien 
+ 
+28
+ТДГ-
+75000/110 
+75000 
+121 
+10,5 
+165 
+400,0 
+10 
+4 
+ 
+B¶ng 1-15. M¸y biÕn ¸p ba pha hai cuén d©y do ViÖt Nam chÕ t¹o 
+(b¶ng 2-14, trang 632, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Lo¹i 
+C«ng 
+suÊt 
+®Þnh 
+møc 
+kVA 
+§iÖn ¸p ®Þnh 
+møc, kV 
+Tæn thÊt, kW 
+HiÖu 
+suÊt 
+®Þnh 
+møc 
+% 
+UN% 
+cña 
+Udm 
+ip% 
+cña 
+Idm 
+Cao 
+¸p 
+H¹ 
+¸p 
+kh«ng 
+t¶i khi 
+Udm 
+ng¾n 
+m¹ch khi 
+Udm 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+20-6,6/0,4 
+20 
+6,6 
+0,4 
+180 
+600  
+96,25
+5,5 
+9 
+50-6,6/0,4 
+50 
+6,6 
+0,4 
+350 
+1325 
+96,75
+5,5 
+7 
+50-10/0,4 
+50 
+10 
+0,4 
+440 
+1325 
+96,50
+5,5 
+8 
+50-35/0,4 
+50 
+35 
+0,4 
+520 
+1325 
+96,85
+6,5 
+9 
+100-6,6/0,4 
+100 
+6,6 
+0,4 
+600 
+2400 
+97,09
+5,5 
+6,5 
+100-10/0,4 
+100 
+10 
+0,4 
+730 
+2400 
+96,96
+5,5 
+7,5 
+100-35/0,4 
+100 
+35 
+0,4 
+900 
+2400 
+96,81
+6,5 
+8,0 
+180-6,6/0,4 
+180 
+6,6 
+0,4 
+1000 
+4000 
+97,30
+5,5 
+6,0 
+180-10/0,4 
+180 
+10 
+0,4 
+1200 
+4100 
+97,14
+5,5 
+7,0 
+180-35/0,4 
+180 
+35 
+0,4 
+1500 
+4100 
+96,97
+6,5 
+8,0 
+320-6,6/0,4 
+320 
+6,6 
+0,4 
+1600 
+6070 
+97,66
+5,5 
+6,0 
+320-10/0,4 
+320 
+10 
+0,4 
+1900 
+6200 
+97,54
+5,5 
+7,0 
+320-35/0,4 
+320 
+35 
+0,4 
+2300 
+6200 
+97,41
+6,5 
+7,5 
+320-35/6,6 
+320 
+35 
+6,6 
+2300 
+6200 
+97,41
+6,5 
+7,5 
+320-35/10,5 
+320 
+35 
+10,5
+2300 
+6200 
+97,41
+6,5 
+7,5 
+560-6,6/0,4 
+560 
+6,6 
+0,4 
+2500 
+9400 
+97,87
+5,5 
+6,0 
+560-10/0,4 
+560 
+10 
+0,4 
+2500 
+9400 
+97,77
+5,5 
+6,0 
+560-35/6,6 
+560 
+35 
+0,4 
+3350 
+9400 
+97,77
+6,5 
+6,5 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+560-35/6,6 
+560 
+35 
+0,6 
+3350 
+9400 
+97,77
+6,5 
+6,5 
+560-35/10,5 
+560 
+35 
+10,5
+3350 
+9400 
+97,77
+6,5 
+6,5 
+
+===PAGE 29===
+Tra cuu thiet bi dien 
+ 
+29
+750-6,6/0,4 
+750 
+6,6 
+0,4 
+4100 
+11900 
+97,91
+5,5 
+6,0 
+750-10/0,4 
+750 
+10 
+0,4 
+4100 
+11900 
+97,91
+5,5 
+6,0 
+750-35/0,4 
+750 
+35 
+0,4 
+4100 
+11900 
+97,91
+6,5 
+6,5 
+750-35/6,6 
+750 
+35 
+0,6 
+4100 
+11900 
+97,91
+6,5 
+6,5 
+1000-10/0,4 
+1000 
+10 
+0,4 
+4900 
+15000 
+98,05
+5,5 
+5,0 
+1000-10,5/6,3
+1000 
+10,5
+6,3 
+4900 
+15000 
+98,05
+5,5 
+5,0 
+1000-35/0,4 
+1000 
+35 
+0,4 
+5100 
+15000 
+98,03
+6,5 
+5,5 
+1000-35/6,6 
+1000 
+35 
+6,6 
+5100 
+15000 
+98,03
+6,5 
+5,5 
+1000-35/10,5 
+1000 
+35 
+10,5
+5100 
+15000 
+98,03
+6,5 
+5,5 
+1800-31,5/6,3
+1800 
+31,5
+6,3 
+8300 
+24000 
+98,3 
+6,5 
+5,0 
+1880-35/6,6 
+1800 
+35 
+6,6 
+8300 
+24000 
+98,3 
+6,5 
+5,0 
+1800-38,5/6,3
+1800 
+38,5
+6,3 
+8300 
+24000 
+98,3 
+6,5 
+5,0 
+3200-35/6,6 
+3200 
+35 
+6,6 
+11500 
+37000 
+98,51
+7,0 
+4,5 
+3200-35/10,5 
+3200 
+35 
+10,5
+11500 
+37000 
+98,51
+7,0 
+4,5 
+5600-35/6,6 
+5600 
+35 
+6,6 
+18500 
+57000 
+ 98,67
+7,5 
+4,5 
+5600-35/10,5 
+5600 
+35 
+10,6
+18500 
+57000 
+ 98,67
+7,5 
+4,5 
+ 
+B¶ng 1-16. Th«ng sè kü thuËt m¸y biÕn ¸p ph©n phèi do ABB chÕ t¹o, møc ®iÒu 
+chØnh ®iÖn ¸p 
+%
+,5
+2
+x
+2
+±
+ 
+(phô lôc II.2 trang 258, thiÕt kÕ cÊp ®iÖn, cña Ng« Hång Quang vµ Vò V¨n TÈm, 
+NXB khoa häc vµ kü thuËt, Hµ néi - 1998) 
+C«ng 
+suÊt, 
+kVA 
+§iÖn ¸p, 
+kV 
+∆P0,W 
+∆PN,W 
+UN% 
+KÝch th−íc, mm 
+ Dµi-Réng-Cao 
+Träng 
+l−îng, 
+kg 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+31,5 
+35/0,4 
+150 
+700 
+4,5 
+890-680-1310 
+420 
+ 
+50 
+6,3/0,4 
+200 
+1250 
+4 
+860-705-1325 
+510 
+10/0,4 
+200 
+1250 
+4,5 
+860-705-1325 
+510 
+22/0,4 
+200 
+1250 
+4 
+860-705-1325 
+510 
+35/0,4 
+240 
+1250 
+4,5 
+920-730-1365 
+467 
+70 
+35/0,4 
+280 
+1400 
+4,5 
+920-730-1255 
+525 
+ 
+100 
+6,3/0,4 
+320 
+2050 
+4 
+900-730-1365 
+630 
+10/0,4 
+320 
+2050 
+4,5 
+900-730-1365 
+630 
+22/0,4 
+320 
+2050 
+4 
+900-730-1365 
+630 
+
+===PAGE 30===
+Tra cuu thiet bi dien 
+ 
+30
+35/0,4 
+360 
+2050 
+4,5 
+1010-750-1445
+695 
+ 
+160 
+6,3/0,4 
+500 
+2950 
+4 
+1260-770-1420
+820 
+10/0,4 
+500 
+2950 
+4,5 
+1260-770-1420
+820 
+22/0,4 
+500 
+2950 
+4 
+1260-770-1420
+820 
+35/0,4 
+530 
+2950 
+4,5 
+1160-765-1495
+945 
+ 
+180 
+6,3/0,4 
+530 
+3150 
+4 
+1260-770-1420
+880 
+10/0,4 
+530 
+3150 
+4,5 
+1260-770-1420
+880 
+22/0,4 
+530 
+3150 
+4 
+1260-770-1420
+880 
+35/0,4 
+580 
+3150 
+4,5 
+1160-765-1495
+968 
+ 
+200 
+6,3/0,4 
+530 
+3450 
+4 
+1290-780-1450
+885 
+10/0,4 
+530 
+3450 
+4,5 
+1290-780-1450
+885 
+22/0,4 
+530 
+3450 
+4 
+1290-780-1450
+885 
+35/0,4 
+600 
+3450 
+4,5 
+1350-815-1530
+1040 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+ 
+250 
+6,3/0,4 
+640 
+4100 
+4 
+1370-820-1485
+1130 
+10/0,4 
+640 
+4100 
+4,5 
+1370-820-1485
+1130 
+22/0,4 
+640 
+4100 
+4 
+1370-820-1485
+1130 
+35/0,4 
+680 
+4100 
+4,5 
+1430-860-1550
+1166 
+ 
+315 
+6,3/0,4 
+720 
+4850 
+4 
+1380-865-1525
+1270 
+10/0,4 
+720 
+4850 
+4,5 
+1380-865-1525
+1270 
+22/0,4 
+720 
+4850 
+4 
+1380-865-1525
+1275 
+35/0,4 
+800 
+4850 
+4,5 
+1470-870-1605
+1402 
+ 
+400 
+6,3/0,4 
+840 
+5750 
+4 
+1620-1055-1500
+1440 
+10/0,4 
+840 
+5750 
+4,5 
+1620-1055-1500
+1440 
+22/0,4 
+840 
+5750 
+4 
+1620-1055-1500
+1440 
+35/0,4 
+920 
+5750 
+4,5 
+1640-1040-1630
+1650 
+ 
+500 
+6,3/0,4 
+1000 
+7000 
+4 
+1535-930-1625
+1695 
+10/0,4 
+1000 
+7000 
+4,5 
+1535-930-1625
+1695 
+22/0,4 
+1000 
+7000 
+4 
+1535-930-1625
+1695 
+35/0,4 
+1150 
+7000 
+4,5 
+1585-955-1710
+1866 
+ 
+630 
+6,3/0,4 
+1200 
+8200 
+4 
+1570-940-1670
+1970 
+10/0,4 
+1200 
+8200 
+4,5 
+1570-940-1670
+1970 
+22/0,4 
+1200 
+8200 
+4 
+1570-940-1670
+1970 
+35/0,4 
+1300 
+8200 
+4,5 
+1620-940-1750
+2218 
+
+===PAGE 31===
+Tra cuu thiet bi dien 
+ 
+31
+ 
+800 
+6,3/0,4 
+1400 
+10500 
+5 
+1777-1075-1695
+2420 
+10/0,4 
+1400 
+10500 
+5,5 
+1777-1075-1695
+2420 
+22/0,4 
+1400 
+10500 
+5 
+1777-1075-1695
+2420 
+35/0,4 
+1520 
+10500 
+6,5 
+1755-1020-1755
+2520 
+ 
+1000 
+6,3/0,4 
+1750 
+13000 
+5 
+1765-1065-1900
+2910 
+10/0,4 
+1750 
+13000 
+5,5 
+1765-1065-1900
+2910 
+22/0,4 
+1750 
+13000 
+5 
+1765-1065-1900
+2910 
+35/0,4 
+1900 
+13000 
+6,5 
+1840-1080-1900
+3051 
+>1000 
+S¶n xuÊt theo ®¬n ®Æt hµng 
+ 
+B¶ng 1-17. Gi¸ tiÒn m¸y biÕn ¸p 3 pha do ViÖt Nam chÕ t¹o (103 ®ång) 
+(b¶ng 8-3 trang 890, M¹ng cung cÊp vµ ph©n phèi ®iÖn cña Bïi ngäc Th−, NXB khoa 
+häc vµ kü thuËt, Hµ néi - 2002) 
+ 
+C«ng suÊt m¸y biÕn 
+¸p 
+15/0,4 kV 
+22/0,4 kV 
+kV
+4
+0
+22
+15
+ 
+,
+/
+ ÷
+50 kVA 
+17.100 
+17.290 
+18.810 
+75 kVA 
+19.475 
+19.675 
+21.423 
+100 kVA 
+21.850 
+22.088 
+24.035 
+160 kVA 
+26.125 
+26.410 
+28.738 
+180 kVA 
+27.550 
+27.835 
+30.305 
+250 kVA 
+32.775 
+33.155 
+36.305 
+320 kVA 
+40.271 
+40.755 
+44.298 
+400 kVA 
+46.075 
+46.550 
+50.683 
+560 kVA 
+57.475 
+58.140 
+63.223 
+630 kVA 
+64.600 
+65.265 
+71.060 
+750 kVA 
+76.475 
+77.330 
+84.123 
+1000 kVA 
+89.490 
+90.440 
+98.439 
+1500 kVA 
+142.500 
+143.925 
+156.750 
+2000 kVA 
+175.750 
+177.507 
+193.325 
+2500 kVA 
+213.750 
+215.887 
+235.125 
+ 
+Chó thÝch: Nh÷ng sè liÖu trªn ®−îc lÊy theo b¸o gi¸ s¶n phÈm n¨m 1997. 
+ 
+B¶ng 1-18. M¸y biÕn ¸p ph©n phèi 35/0,4 kV, ®iÖn ¸p ®iÒu chØnh 
+%
+,5
+2
+x
+2
+±
+do ABB 
+chÕ t¹o 
+(b¶ng 1.2 trang 20 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV, 
+Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+
+===PAGE 32===
+Tra cuu thiet bi dien 
+ 
+32
+S®m 
+(kVA) 
+Tæ 
+®Êu 
+d©y 
+)
+(W
+P0
+∆
+)
+(W
+PN
+∆
+UN%
+kÝch th−íc 
+Khèi l−îng (kg) 
+Dµi 
+Réng
+Cao
+B¸nh 
+xe 
+Toµn 
+bé 
+Ruét DÇu
+31,5 
+ 
+Yyn0
+150 
+700 
+ 
+ 
+ 
+4,5 
+890
+680
+1310
+ 
+420
+200
+160
+50 
+240 
+1250 
+920
+730
+1365
+467
+223
+175
+75 
+280 
+1400 
+920
+730
+1255
+525
+265
+190
+100 
+360 
+2050 
+1010
+750
+1445
+695
+366
+235
+160 
+ 
+ 
+ 
+ 
+Dyn11
+530 
+2950 
+1160
+765
+1495
+945
+493
+304
+180 
+580 
+3150 
+1160
+765
+1495
+968
+520
+300
+200 
+600 
+3450 
+1350
+815
+1530
+1040
+552
+308
+250 
+680 
+4100 
+ 
+ 
+6,5 
+1430
+860
+1550
+1166
+629
+338
+315 
+800 
+4850 
+1470
+870
+1605
+1402
+773
+391
+400 
+920 
+5750 
+1640
+1040
+1630
+1650
+892
+428
+500 
+1150
+7000 
+1585
+955
+1710
+1866 1047
+480
+630 
+1300
+8200 
+1620
+940
+1750
+2218 1259
+552
+800 
+1520
+10500
+1755
+1020
+1755
+2520 1366
+640
+1000 
+1900
+13000
+1840
+1080
+1900
+3051 1626
+763
+1250-
+2500 
+S¶n xuÊt theo ®¬n ®Æt hµng 
+ 
+B¶ng 1-19. M¸y biÕn ¸p ba pha hai d©y quÊn do Nhµ m¸y thiÕt bÞ ®iÖn chÕ t¹o 
+(THIBIDI) 
+§iÖn ¸p
+ kV
+,
+/
+%
+,
+ ,
+ 
+4
+0
+5
+2
+kV
+22
+kV
+15
+±
+. Tæ ®Êu d©y 
+11
+Y0 −
+∆/
+ 
+(b¶ng 8-2 trang 889, M¹ng cung cÊp vµ ph©n phèi ®iÖn cña Bïi ngäc Th−, NXB khoa 
+häc vµ kü thuËt Hµ néi - 2002) 
+ 
+C«ng s
+®Þnh m
+kVA 
+Dßng ®iÖn  ®Þnh møc
+Th«ng sè kü thuËt 
+Träng l−îng, kg 
+KÝch th−íc, mm 
+I1 
+I2 
+0
+P
+∆, WI0% 
+N
+P
+∆
+, WUN% Cuén 
+d© y
+DÇu
+Tæng
+céng
+Réng Dµi 
+Cao 
+22  kV25 kV 0,4 kV
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+13 
+14 
+30 
+0,8 
+1,2 
+43,3
+200 
+3,5 
+750 
+4,0 
+204 
+110 
+445 
+450 
+1000 
+50 
+1,3 
+1,9 
+72,2
+280 
+2,7 
+1200 4,5 
+268 
+202 
+618 
+690 
+1060 1300
+63 
+1,7 
+2,4 
+90,9
+310 
+2,5 
+1400 4,5 
+352 
+225 
+759 
+730 
+1100 1400
+75 
+2,0 
+2,9 
+108,3 340 
+1,9 
+1700 4,5 
+362 
+227 
+769 
+730 
+1120 1400
+
+===PAGE 33===
+Tra cuu thiet bi dien 
+ 
+33
+100 
+2,6 
+3,8 
+144,3 380 
+1,5 
+2200 4,5 
+422 
+235 
+859 
+730 
+1120 1410
+160 
+4,2 
+6,2 
+230,9 550 
+1,5 
+2800 4,5 
+613 
+275 
+1191 870 
+1320 1510
+180 
+4,7 
+6,9 
+259,8 580 
+1,5 
+3300 5,0 
+618 
+277 
+1197 870 
+1320 1510
+250 
+6,6 
+9,6 
+360,9 750 
+1,5 
+4000 5,0 
+758 
+306 
+1405 950 
+1440 1585
+320 
+8,4 
+12,3
+461,9 900 
+1,5 
+4800 5,0 
+876 
+486 
+1656 850 
+1700 1590
+400 
+10,5
+15,4
+577,4 1050 1,5 
+6000 5,0 
+1053 525 
+1932 1100 1840 1700
+560 
+14,7
+21,6
+808,3 1300 1,4 
+7600 5,0 
+1477 644 
+2774 1200 1800 2240
+630 
+16,5
+24,2
+909,4 1500 1,4 
+7700 5,0 
+1629 704 
+3011 1220 1900 2250
+750 
+19,7
+28,9
+1082,61600 1,1 
+9000 5,5 
+1697 712 
+3079 1220 1900 2255
+1000 26,3
+38,5
+1443,41800 1,0 
+12000 5,5 
+2381 923 
+4226 1274 1950 2550
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+13 
+14 
+1250 32,8
+48,1
+1804,22150 1,0 
+15000 6,0 
+2900 1000 5500 1490 2300 2660
+1500 39,4
+57,5
+2165 3300 1,2 
+18000 7,0 
+3180 1215 5800 1600 2400 2720
+1600 42,0
+61,6
+2309 3400 1,2 
+21000 7,0 
+3280 1215 5900 1600 2400 2720
+2000 52,5
+77,0
+2886 3500 1,0 
+23000 7,0 
+4375 2070 8600 1650 2900 3300
+2500 65,6
+96,2
+3608 5400 1,0 
+35000 7,5 
+6500 2800 11000 2500 3000 3700
+ 
+Chó thÝch: M¸y biÕn ¸p c«ng suÊt tõ 1000 kVA ®Õn 2000 kVA th×: 
+• Khi U =  22 kV,  d¶i ®iÒu ¸p lµ 
+%
+,7
+1
+x
+2
+22 ±
+. 
+• Khi U =  15 kV,  d¶i ®iÒu ¸p lµ 
+%
+,6
+3
+x
+2
+15±
+. 
+ 
+B¶ng 1-20. M¸y biÕn ¸p ph©n phèi hai cÊp ®iÖn ¸p do C«ng ty ThiÕt bÞ ®iÖn 
+§«ng Anh chÕ t¹o 
+(b¶ng 1.5 trang 29 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+• §iÖn ¸p tõ 6,3/0,4 kV ®Õn 35/0,4 kV 
+• Ph¹m vi ®iÒu chØnh ®iÖn ¸p: 
+5%
+ 
+%;
+,
+±
+±
+5
+2
+x
+2
+ 
+• Tæ ®Êu d©y: 
+0
+Y
+Y
+0 −
+/
+hoÆc 
+11
+Y
+D
+0 −
+/
+ 
+• C«ng suÊt: 
+ kVA
+ kVA
+2500
+25
+÷
+ 
+C«ng 
+suÊt 
+U®m (kV) 
+Tæn hao (W)
+Dßng 
+®iÖn 
+§iÖn 
+¸p 
+kÝch th−íc bao (mm)
+T©m 
+b¸n
+Träng 
+l−îng 
+
+===PAGE 34===
+Tra cuu thiet bi dien 
+ 
+34
+®Þnh 
+møc 
+(kVA) 
+Kh«n
+g t¶i 
+Cã 
+t¶i 
+kh«n
+g t¶i 
+i0 (%)
+ng¾
+n 
+m¹c
+h UN 
+(%)
+Dµi 
+Réng
+cao 
+h xe 
+(mm
+) 
+DÇu 
+(lÝt) 
+Toµ
+n bé 
+(kg)
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+25 
+6,3/0,4; 
+10/0.4 
+120 
+500 
+2 
+4 
+600
+560 
+1050
+450
+110
+380
+15/0,4; 
+22/0,4 
+120 
+500 
+2 
+4 
+610
+610 
+1050
+450
+130
+390
+35/0,4 
+140 
+510 
+2 
+4,5 
+680
+620 
+1080
+450
+180
+500
+ 
+30 
+(31,5) 
+6,3/0,4; 
+10/0.4 
+125 
+600 
+2 
+4 
+930
+580 
+1080
+450
+120
+390
+15/0,4; 
+22/0,4 
+125 
+600 
+2 
+4 
+950
+620 
+1110
+450
+140
+450
+35/0,4 
+150 
+610 
+2 
+5 
+109
+0 
+640 
+1600
+450
+260
+610
+ 
+50 
+6,3/0,4; 
+10/0.4 
+185 
+850 
+1,8 
+4 
+118
+0 
+600 
+1280
+450
+140
+560
+15/0,4; 
+22/0,4 
+185 
+850 
+1,8 
+4 
+124
+0 
+650 
+1480
+450
+180
+660
+35/0,4 
+215 
+880 
+1,8 
+5 
+126
+0 
+830 
+1560
+450
+304
+810
+ 
+63 (75) 
+6,3/0,4; 
+10/0.4 
+235 
+1200
+1,8 
+4 
+110
+0 
+680 
+1300
+550
+260
+680
+15/0,4; 
+22/0,4 
+235 
+1250
+1,8 
+4 
+120
+0 
+680 
+1300
+550
+270
+730
+35/0,4 
+270 
+1300
+1,8 
+5 
+130
+0 
+720 
+1400
+550
+310
+840
+ 
+100 
+(125) 
+6,3/0,4; 
+10/0.4 
+310 
+1700
+1,8 
+4 
+129
+0 
+700 
+1350
+550
+290
+750
+15/0,4; 
+22/0,4 
+325 
+1700
+1,8 
+4 
+107
+0 
+720 
+1490
+550
+300
+790
+35/0,4 
+350 
+1750
+1,8 
+5 
+156
+0 
+750 
+1700
+550
+320
+910
+
+===PAGE 35===
+Tra cuu thiet bi dien 
+ 
+35
+ 
+160 
+(180) 
+6,3/0,4; 
+10/0.4 
+450 
+2100
+1,7 
+4 
+140
+0 
+800 
+1500
+600
+300
+102
+0 
+15/0,4; 
+22/0,4 
+450 
+2150
+1,7 
+4 
+140
+0 
+800 
+1520
+600
+330
+108
+0 
+35/0,4 
+510 
+2250
+1,7 
+5 
+148
+0 
+850 
+1780
+600
+420
+135
+0 
+ 
+250 
+6,3/0,4; 
+10/0.4 
+640 
+3000
+1,7 
+4 
+144
+0 
+820 
+1580
+600
+370
+122
+0 
+15/0,4; 
+22/0,4 
+650 
+3050
+1,7 
+4 
+144
+0 
+820 
+1700
+600
+380
+125
+0 
+35/0,4 
+720 
+3200
+1,7 
+5 
+160
+0 
+850 
+1800
+660
+400
+158
+0 
+ 
+320 
+6,3/0,4; 
+10/0.4 
+700 
+3670
+1,6 
+4 
+154
+0 
+860 
+1720
+660
+390
+148
+0 
+15/0,4; 
+22/0,4 
+700 
+3670
+1,6 
+4 
+159
+0 
+880 
+1570
+660
+400
+160
+0 
+35/0,4 
+790 
+3880
+1,6 
+5 
+164
+0 
+900 
+1910
+660
+460
+189
+0 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+400 
+6,3/0,4; 
+10/0.4 
+840 
+4460
+1,5 
+4 
+159
+0 
+920 
+1760
+660
+410
+180
+0 
+15/0,4; 
+22/0,4 
+850 
+4500
+1,5 
+4 
+161
+0 
+930 
+1800
+660
+460
+211
+0 
+35/0,4 
+920 
+4600
+1,5 
+5 
+171
+0 
+960 
+2010
+660
+520
+265
+0 
+ 
+500 
+(560) 
+6,3/0,4; 
+10/0.4 
+940 
+5210
+1,5 
+4 
+169
+0 
+950 
+1940
+660
+560
+240
+0 
+15/0,4; 
+22/0,4 
+960 
+5270
+1,5 
+4 
+172
+0 
+960 
+1950
+660
+630
+260
+0 
+35/0,4 
+1060
+5470
+1,5 
+5 
+180
+0 
+1000
+2160
+820
+710
+295
+0 
+ 
+630 
+6,3/0,4; 
+10/0.4 
+1100
+6010
+1,4 
+4,5 
+179
+0 
+980 
+2010
+820
+680
+251
+0 
+15/0,4; 
+22/0,4 
+1150
+6040
+1,4 
+4,5 
+181
+0 
+990 
+2020
+820
+690
+272
+0 
+
+===PAGE 36===
+Tra cuu thiet bi dien 
+ 
+36
+35/0,4 
+1250
+6210
+1,4 
+5,5 
+190
+0 
+1080
+2160
+820
+900
+302
+0 
+ 
+750 
+6,3/0,4; 
+10/0.4 
+1200
+6590
+1,4 
+4,5 
+182
+0 
+1040
+2030
+820
+800
+331
+0 
+15/0,4; 
+22/0,4 
+1220
+6680
+1,4 
+4,5 
+183
+0 
+1080
+2060
+820
+840
+336
+0 
+35/0,4 
+1350
+7100
+1,4 
+5,5 
+192
+0 
+1140
+2120
+820
+940
+357
+0 
+ 
+1000 
+6,3/0,4; 
+10/0.4 
+1550
+9000
+1,3 
+5 
+185
+0 
+1120
+2090
+820
+104
+0 
+404
+0 
+15/0,4; 
+22/0,4 
+1570
+9500
+1,3 
+5 
+191
+0 
+1150
+2130
+820
+110
+0 
+411
+0 
+35/0,4 
+1680
+1000
+0 
+1,3 
+6,0 
+220
+0 
+1400
+2410
+107
+0 
+144
+0 
+475
+0 
+ 
+1250 
+6,3/0,4; 
+10/0.4 
+1710
+1280
+0 
+1,2 
+5,5 
+211
+0 
+1200
+2170
+107
+0 
+130
+0 
+465
+0 
+15/0,4; 
+22/0,4 
+1720
+1291
+0 
+1,2 
+5,5 
+215
+0 
+1230
+2210
+107
+0 
+134
+0 
+498
+0 
+35/0,4 
+1810
+1390
+0 
+1,2 
+6,5 
+228
+0 
+1310
+2370
+107
+0 
+148
+0 
+511
+0 
+ 
+1600 
+6,3/0,4; 
+10/0.4 
+2100
+1550
+0 
+1,0 
+5,5 
+229
+0 
+1780
+2410
+107
+0 
+155
+0 
+510
+0 
+15/0,4; 
+22/0,4 
+2100
+1570
+0 
+1,0 
+5,5 
+235
+0 
+1810
+2470
+107
+0 
+165
+0 
+532
+0 
+35/0,4 
+2400
+1600
+0 
+1,0 
+6,5 
+241
+0 
+1950
+2810
+107
+0 
+175
+0 
+591
+0 
+ 
+1800 
+6,3/0,4; 
+10/0.4 
+2400
+1802
+0 
+0,9 
+6 
+236
+0 
+1910
+2510
+107
+0 
+168
+0 
+582
+0 
+15/0,4; 
+22/0,4 
+2420
+1811
+0 
+0,9 
+6 
+238
+0 
+1960
+2610
+107
+0 
+172
+0 
+610
+0 
+35/0,4 
+2500
+1890
+0 
+0,9 
+6,5 
+246
+0 
+2070
+2920
+107
+0 
+215
+0 
+635
+0 
+ 
+2000 
+6,3/0,4; 
+10/0.4 
+2700
+1840
+0 
+0,9 
+6 
+239
+0 
+1970
+2690
+107
+0 
+201
+0 
+621
+0 
+15/0,4; 
+22/0,4 
+2720
+1880
+0 
+0,9 
+6 
+241
+0 
+1980
+2740
+107
+0 
+223
+0 
+654
+0 
+
+===PAGE 37===
+Tra cuu thiet bi dien 
+ 
+37
+35/0,4 
+2850
+1940
+0 
+0,9 
+6,5 
+259
+0 
+2160
+2980
+107
+0 
+247
+0 
+682
+0 
+ 
+2500 
+6,3/0,4; 
+10/0.4 
+3250
+2000
+0 
+0,8 
+6 
+242
+0 
+1980
+2740
+107
+0 
+236
+0 
+671
+0 
+15/0,4; 
+22/0,4 
+3300
+2040
+0 
+0,8 
+6 
+246
+0 
+2030
+2810
+107
+0 
+248
+0 
+694
+0 
+35/0,4 
+3400
+2100
+0 
+0,8 
+6,5 
+261
+0 
+2210
+2990
+107
+0 
+257
+0 
+780
+0 
+ 
+Ghi chó: C¸c m¸y biÕn ¸p cã c«ng suÊt, cÊp ®iÖn ¸p vµ tæ ®Êu d©y kh¸c sÏ chÕ 
+t¹o theo ®¬n ®Æt hµng. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-21. M¸y biÕn ¸p trung gian 
+ kV
+/
+22
+6
+35
+÷
+ do C«ng ty ThiÕt bÞ ®iÖn §«ng 
+Anh chÕ t¹o 
+(b¶ng 1.7 trang 33 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+• §iÖn ¸p: 
+2 cÊp:  35/6,3 - 35/10,5 - 35/15 - 35/22 - 22/6 15
+÷
+ kV  
+3 cÊp: 35922)/6,3 kV - 35(22)/11 kV- 35(22)/15 kV 
+• Ph¹m vi ®iÒu chØnh ®iÖn ¸p: 
+4x2,5%
+ 
+ 
+2x5%
+ 
+5%;
+ 
+%;
+,
+±
+∪
+±
+±
+±
+5
+2
+x
+2
+ 
+• Tæ ®Êu d©y: 
+11
+-
+Y(D)/d(12)
+ ;
+D/Y
+ ;
+/
+0
+11
+11
+d
+Y0
+−
+−
+hoÆc 
+)
+(
+/
+)
+(
+11
+12
+d
+Y
+D
+−
+−
+ 
+
+===PAGE 38===
+Tra cuu thiet bi dien 
+ 
+38
+• C«ng suÊt: 
+ kVA
+ kVA 10000
+1000
+÷
+ 
+C«n
+g 
+suÊt 
+®Þnh 
+møc 
+(kVA
+) 
+ 
+ 
+U®m (kV) 
+Tæn hao (W) 
+Dßng 
+®iÖn 
+kh«n
+g t¶i 
+i0 (%)
+§iÖn 
+¸p 
+ng¾
+n 
+m¹c
+h UN 
+(%)
+kÝch th−íc bao (mm)
+T©m 
+b¸n
+h xe 
+(mm
+) 
+Träng 
+l−îng 
+ 
+Kh«ng 
+t¶i 
+ 
+Cã t¶i
+ 
+Dµi 
+ 
+Réng
+ 
+cao 
+DÇu 
+(lÝt) 
+Toµ
+n bé 
+(kg)
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+ 
+1000
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+1700 
+1050
+0 
+0,8 
+6 
+1780
+1200
+2100
+107
+0 
+105
+0 
+470
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+1800 
+1100
+0 
+0,8 
+6 
+1850
+1300
+2300
+107
+0 
+113
+0 
+490
+0 
+ 
+1250
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+1900 
+1350
+0 
+0,8 
+6 
+2100
+1300
+2400
+107
+0 
+125
+0 
+500
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+1900 
+1400
+0 
+0,8 
+6 
+2230
+1340
+2480
+107
+0 
+133
+0 
+514
+0 
+ 
+1600
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+2210 
+1600
+0 
+1,0 
+6,5 
+2420
+1960
+2840
+107
+0 
+188
+0 
+620
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+2300 
+1650
+0 
+1,0 
+6,5 
+2430
+1970
+2860
+107
+0 
+194
+0 
+660
+0 
+ 
+1800
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+2420 
+1930
+0 
+0,9 
+6,5 
+2470
+2010
+2960
+107
+0 
+210
+0 
+664
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+2540 
+1960
+0 
+0,9 
+6,5 
+2490
+2010
+2980
+107
+0 
+221
+0 
+710
+0 
+ 
+2000
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+2700 
+1950
+0 
+0,9 
+6,5 
+2520
+2150
+3010
+107
+0 
+220
+0 
+720
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+2790 
+2000
+0 
+0,9 
+6,5 
+2530
+2050
+3020
+107
+0 
+232
+0 
+726
+0 
+ 
+2500
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+3300 
+2150
+0 
+0,8 
+6,5 
+2540
+2060
+3030
+107
+0 
+237
+0 
+789
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+3400 
+2200
+0 
+0,8 
+6,5 
+2580
+2080
+3050
+107
+0 
+243
+0 
+841
+0 
+ 
+3200
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+3900 
+2500
+0 
+0,8 
+7 
+2620
+2100
+3090
+107
+0 
+248
+0 
+965
+0 
+
+===PAGE 39===
+Tra cuu thiet bi dien 
+ 
+39
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+4000 
+2600
+0 
+0,8 
+7 
+2640
+2100
+3090
+107
+0 
+259
+0 
+974
+0 
+ 
+4000
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+4700 
+2940
+0 
+0,7 
+7 
+2700
+2110
+3240
+121
+0 
+261
+0 
+114
+0 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+4800 
+3000
+0 
+0,7 
+7 
+2720
+2120
+3240
+121
+0 
+280
+0 
+123
+00 
+ 
+5600
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+5270 
+3450
+0 
+0,7 
+7 
+2830
+2130
+3260
+121
+0 
+312
+0 
+139
+00 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+5420 
+3450
+6 
+0,7 
+7 
+2840
+2130
+3270
+121
+0 
+234
+0 
+145
+90 
+7500
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+8000 
+4200
+0 
+0,7 
+7,5 
+2880
+2150
+3580
+143
+0 
+409
+0 
+161
+00 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+8500 
+5000
+0 
+0,7 
+7,5 
+2890
+2210
+3290
+143
+0 
+429
+0 
+169
+00 
+ 
+1000
+0 
+2 cÊp 
+)
+,
+/(
+22
+3
+6
+35
+÷
+ 
+9000 
+5900
+0 
+0,6 
+7,5 
+3160
+2680
+4010
+143
+0 
+418
+0 
+163
+00 
+3 cÊp 
+)
+,
+/(
+)
+(
+15
+3
+6
+22
+35
+÷
+9500 
+6000
+0 
+0,6 
+7,5 
+3170
+2690
+4050
+143
+0 
+436
+0 
+175
+00 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+Ghi chó: C¸c m¸y biÕn ¸p cã c«ng suÊt, cÊp ®iÖn ¸p vµ tæ ®Êu d©y kh¸c sÏ chÕ t¹o 
+theo ®¬n ®Æt hµng. 
+ 
+B¶ng 1-22. M¸y biÕn ¸p ®o l−êng do Siemens chÕ t¹o 
+(b¶ng 8-13 trang 391 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 
+kV cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+KiÓu
+Th«g sè kü thuËt 
+Mét hÖ thèng thanh gãp 
+Hai hÖ thèng 
+thanh gãp 
+4MR12 
+4MR14 
+4MR
+22 
+4MR
+24 
+ 
+ 
+ 
+U®m (kV) 
+12 
+24 
+12 
+24 
+§iÖn ¸p chÞu ®ùng tÇn sè c«ng 
+nghiÖp 1' (kV) 
+28 
+50 
+28 
+50 
+
+===PAGE 40===
+Tra cuu thiet bi dien 
+ 
+40
+H×nh 
+hép
+§iÖn ¸p chÞu ®ùng xung 
+1,2/50 s
+µ (kV) 
+75 
+125 
+75 
+175 
+U1®m (kV) 
+3
+5
+11 /
+,
+3
+22 /
+11,5
+22 
+U2®m (V) 
+3
+120/
+ ,
+3
+110/
+ ,
+/
+3
+100
+110, 110, 
+120 
+T¶i ®Þnh møc (VA) 
+359 
+500 
+400
+400 
+Träng l−îng (kg) 
+18 
+28 
+18 
+30 
+ 
+ 
+ 
+H×nh 
+xuyÕ
+n 
+ 
+Mét hÖ thèng thanh 
+gãp 
+Hai hÖ thèng thanh 
+gãp 
+4MR
+52 
+4MR
+54 
+4MR
+56 
+4MR
+62 
+4MR
+64 
+4MR
+66 
+U®m (kV) 
+12 
+24 
+36 
+12 
+24 
+36 
+§iÖn ¸p chÞu ®ùng tÇn sè c«ng 
+nghiÖp 1' (kV) 
+28 
+50 
+70 
+28 
+50 
+70 
+§iÖn ¸p chÞu ®ùng xung 
+1,2/50 s
+µ (kV) 
+75 
+125 
+170 
+75 
+125
+170 
+U1®m (kV) 
+3
+5
+11 /
+,
+3
+22/
+3
+35/
+11,5 
+22 
+35 
+U2®m (V) 
+3
+120/
+ ,
+3
+110/
+ ,
+/
+3
+100
+100, 110, 120 
+T¶i ®Þnh møc (VA) 
+600 
+600 
+800 
+600 
+600
+800 
+Träng l−îng (kg) 
+25 
+35 
+60 
+25 
+35 
+70 
+ 
+ 
+ 
+H×nh 
+trô 
+ 
+Mét hÖ thèng thanh 
+gãp 
+Hai hÖ thèng thanh 
+gãp 
+4MS3
+2 
+4MS3
+4 
+4MS3
+56 
+4MS4
+2 
+4MS
+44 
+4MS4
+6 
+U®m (kV) 
+12 
+24 
+36 
+12 
+24 
+36 
+§iÖn ¸p chÞu ®ùng tÇn sè c«ng 
+nghiÖp 1' (kV) 
+28 
+50 
+70 
+28 
+50 
+70 
+§iÖn ¸p chÞu ®ùng xung 
+1,2/50 s
+µ (kV) 
+75 
+125 
+170 
+75 
+125
+170 
+U1®m (kV) 
+3
+5
+11 /
+,
+3
+22/
+3
+35/
+11,5 
+22 
+35 
+U2®m (V) 
+3
+120/
+ ,
+3
+110/
+ ,
+/
+3
+100
+100, 110, 120 
+T¶i ®Þnh møc (VA) 
+400 
+400 
+400 
+500 
+600
+900 
+Träng l−îng (kg) 
+45 
+45 
+55 
+40 
+45 
+77 
+ 
+
+===PAGE 41===
+Tra cuu thiet bi dien 
+ 
+41
+ 
+ 
+B¶ng 1-23. M¸y biÕn ®iÖn ¸p ®o l−êng do Liªn X« chÕ t¹o 
+(b¶ng 2-15, trang 634, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+Lo¹i 
+§iÖn ¸p ®Þnh møc (V) 
+C«ng suÊt ®Þnh 
+møc (VA) khi cÊp 
+chÝnh x¸c 
+C«ng 
+suÊt 
+lín 
+nhÊt, 
+VA 
+Khèi 
+l−în
+g, kg
+S¬ cÊp 
+Thø cÊp 
+0,5
+1 
+3 
+Mét pha trong nhµ
+HOM - 15 
+15000 
+100 
+80 
+150
+320 
+840 
+81 
+HOM - 15 
+18000 
+100 
+80 
+150
+320 
+810 
+81 
+Ba pha trong nhµ 
+HTC - 0,5 
+380 
+100 
+50 
+80 
+200 
+500 
+20 
+HTC - 0,5 
+500 
+100 
+50 
+80 
+200 
+500 
+20 
+HTMK - 6  - 
+48 
+3000 
+100 
+50 
+80 
+200 
+600 
+4,75
+HTMK - 6 - 
+48 
+6000 
+100 
+80 
+150
+320 
+750 
+4,75
+HTMK -10 
+10000 
+100 
+120
+200
+480 
+1000
+100 
+HTM - 6 
+3000 
+100-100 : 3 
+50 
+80 
+200 
+450 
+105 
+HTM - 6 
+6000 
+100-100 : 3 
+80 
+150
+320 
+700 
+105 
+HTM - 10 
+16000 
+100-100 : 3 
+120
+200
+480 
+1200
+190 
+HTM -18 
+13800 
+100-100 : 3 
+120
+200
+480 
+1200
+300 
+HTM -18 
+15000 
+100-100 : 3 
+120
+200
+480 
+1200
+300 
+HTM -18 
+18000 
+100-100 : 3 
+120
+200
+480 
+1200
+300 
+Mét pha ngoµi trêi 
+ΗΟΜ − 35 
+35 000 :
+3 
+100 : 
+3 -100 
+150
+250
+600 
+2000
+248 
+ΗΟΜ − 35 − 5
+4 
+35 000 :
+3 
+100 : 
+3 -100 
+150
+250
+600 
+1500
+200 
+ΗΚΦ − 110 
+110 000 :
+3
+100 : 
+3 -100 
+- 
+500
+1000
+2000
+875 
+
+===PAGE 42===
+Tra cuu thiet bi dien 
+ 
+42
+ΗΚΦ − 220 
+154 000 :
+3
+100 : 
+3 -100 
+- 
+500
+1000
+2000
+2650
+ΗΚΦ − 220 
+220 000 :
+3
+100 : 
+3 -100 
+- 
+500
+1000
+2000
+2650
+ΗΚΦ − 400 
+400 000 :
+3
+100 : 
+3 -100 
+300
+500
+1000
+2000
+6500
+ΗΚΦ − 500 
+500 000 :
+3
+100 : 
+3 -100 
+- 
+500
+- 
+- 
+6960
+ 
+Chó thÝch: H - m¸y biÕn ¸p ®o l−êng; O - mét pha; C - kh«; M - dÇu; T - ba pha; K - 
+cã cuén bï; И - n¨m trô; Φ - vá sø. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-24. M¸y biÕn dßng ®iÖn h¹ ¸p 
+V
+ 
+600
+U ≤
+do C«ng ty ThiÕt bÞ ®iÖn chÕ t¹o 
+(b¶ng 8-6 trang 383 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Mn s¶n 
+phÈm 
+Dßng 
+s¬ 
+cÊp 
+(A) 
+Dßng 
+thø 
+cÊp 
+(A) 
+Sè 
+vßng 
+cuén 
+d©y 
+s¬ 
+cÊp
+Dung 
+l−îng 
+(VA)
+CÊp 
+chÝnh 
+x¸c 
+KÝch th−íc (mm) 
+Träng 
+l−îng 
+(kg) 
+®−êng 
+kÝnh 
+Dµi Réng Cao L¾p 
+®Æt
+D 
+L 
+W 
+H 
+A 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10
+11
+12 
+BD35 
+50 
+5 
+1 
+2,5 
+0,5 
+28 
+110
+72 
+118
+90
+1,30
+BD28/1 
+50 
+5 
+1 
+3,75
+0,5 
+28 
+110
+72 
+118
+90
+1,30
+
+===PAGE 43===
+Tra cuu thiet bi dien 
+ 
+43
+BD1/1 
+50 
+5 
+1 
+5 
+1 
+34 
+110
+72 
+118
+90
+1,30
+BD26/1 
+75 
+5 
+1 
+2,5 
+0,5 
+28 
+110
+72 
+118
+90
+1,28
+BD2/1 
+75 
+5 
+1 
+5 
+0,5 
+34 
+110
+72 
+118
+90
+1,32
+BD36 
+100 
+5 
+1 
+2,5 
+0,5 
+28 
+110
+72 
+118
+90
+1,30
+BD27/1 
+100 
+5 
+1 
+3,75
+0,5 
+28 
+110
+72 
+118
+90
+1,30
+BD3/1 
+100 
+5 
+1 
+5 
+1 
+34 
+110
+72 
+118
+90
+1,30
+BD4/1 
+150 
+5 
+1 
+5 
+0,5 
+34 
+110
+72 
+118
+90
+1,32
+BD5/1 
+150 
+5 
+1 
+10 
+1 
+34 
+110
+72 
+118
+90
+1,32
+BD6/1 
+200 
+5 
+1 
+5 
+0,5 
+38 
+110
+72 
+118
+90
+1,34
+BD37 
+200 
+5 
+1 
+10 
+0,5 
+28 
+110
+72 
+118
+90
+1,34
+BD7 
+250 
+5 
+1 
+10 
+0,5 
+38 
+110
+72 
+118
+90
+1,35
+BD8 
+300 
+5 
+1 
+10 
+0,5 
+50 
+120
+50 
+140
+100
+1,48
+BD9/1 
+400 
+5 
+1 
+10 
+0,5 
+50 
+120
+50 
+140
+100
+1,50
+BD11/1 
+500 
+5 
+1 
+10 
+0,5 
+50 
+120
+50 
+140
+100
+1,53
+BD33 
+500 
+5 
+1 
+15 
+0,5 
+50 
+120
+50 
+140
+100
+1,53
+BD13 
+600 
+5 
+1 
+15 
+0,5 
+50 
+120
+50 
+140
+100
+1,65
+BD15/1 
+750 
+5 
+1 
+15 
+0,5 
+80 
+164
+50 
+191
+120
+2,60
+BD17/1 
+800 
+5 
+1 
+15 
+0,5 
+80 
+164
+50 
+191
+120
+2,60
+BD19 
+1000
+5 
+1 
+15 
+0,5 
+80 
+164
+50 
+191
+120
+2,68
+BD20 
+1000
+5 
+1 
+30 
+0,5 
+80 
+164
+50 
+191
+120
+2,68
+BD21 
+1200
+5 
+1 
+15 
+0,5 
+80 
+164
+50 
+191
+120
+2,76
+BD22 
+1200
+5 
+1 
+30 
+0,5 
+80 
+164
+50 
+191
+120
+2,76
+BD23 
+1500
+5 
+1 
+15 
+0,5 
+110 
+195
+55 
+235
+120
+2,85
+BD24 
+1500
+5 
+1 
+30 
+0,5 
+110 
+195
+55 
+235
+120
+2,85
+BD34 
+2000
+5 
+1 
+15 
+0,5 
+110 
+195
+55 
+235
+120
+3,20
+BD25/1 2500
+5 
+1 
+30 
+0,5 
+110 
+195
+55 
+235
+120
+3,20
+BD32/1 3000
+5 
+1 
+15 
+0,5 
+110 
+195
+55 
+235
+120
+3,30
+BD38 
+3000
+5 
+1 
+15 
+0,5 
+110 
+195
+55 
+235
+120
+3,50
+BD29 
+3000
+5 
+1 
+30 
+0,5 
+125 
+255
+65 
+285
+120
+3,50
+BD39 
+4000
+5 
+1 
+15 
+0,5 
+125 
+255
+65 
+285
+120
+4,30
+BD30/1 4000
+5 
+1 
+30 
+0,5 
+125 
+255
+65 
+285
+120
+4,50
+BD40 
+5000
+5 
+1 
+15 
+0,5 
+125 
+255
+65 
+285
+120
+6,50
+BD31/1 5000
+5 
+1 
+30 
+0,5 
+125 
+255
+65 
+285
+120
+6,50
+ 
+
+===PAGE 44===
+Tra cuu thiet bi dien 
+ 
+44
+ 
+ 
+B¶ng 1-25. M¸y biÕn dßng ®iÖn trung ¸p do C«ng ty ThiÕt bÞ ®iÖn chÕ t¹o 
+(b¶ng 8-7 trang 385 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+C¸c th«ng sè kü thuËt 
+KÝ hiÖu 
+TrÞ sè 
+KiÓu biÕn dßng 
+CT 
+ 
+®iÖn ¸p ®Þnh møc U®m (kV)
+n1 
+36
+6 ÷
+ 
+TÇn sè ®Þnh møc f (Hz) 
+ 
+50 
+Dung l−îng ®Þnh møc 
+(VA) 
+ 
+15, 20, 30 
+Dßng s¬ cÊp ®Þnh møc I1 
+(A) 
+ 
+5000
+5÷
+ 
+Dßng thø cÊp ®Þnh møc I2 
+(A) 
+n3 
+1A, 5A, 1A vµ 5A 
+Sè lâi 
+n2 
+4
+1÷ 
+CÊp chÝnh x¸c cho ®o 
+l−êng 
+ 
+0,5 
+CÊp chÝnh x¸c cho b¶o vÖ 
+n6 
+5P5, 5P10, 5P15, 5P20, 5P30 
+Sè cuén d©y s¬ cÊp 
+n7 
+1 hoÆc 3 
+Dßng æn ®Þnh nhiÖt IN3s 
+(kA) 
+ 
+80 I1.10-3
+Dßng æn ®Þnh ®éng Ixk 
+(kA) 
+ 
+2,5 IN3s.10-3
+HÖ sè dßng ®iÖn nhiÖt 
+®Þnh møc 
+ 
+1,2 
+Giíi h¹n ®é t¨ng nhiÖt 
+ 
+600C
+NhiÖt ®é lµm viÖc lín nhÊt
+ 
+450C
+§é Èm t−¬ng ®èi lín nhÊt 
+ 
+95% 
+ 
+Ghi chó: Mçi m¸y biÕn dßng ®−îc ký hiÖu theo mn sè: 
+CT n1- n2 n3 n4 n5 n6 n7 
+Trong 
+®ã
+CT
+-
+M¸y biÕn dßng trung ¸p 
+n1 
+-
+®iÖn ¸p ®Þnh møc: 10, 15, 22, 35 kV 
+n2 
+-
+Sè lâi: 1C (1 lâi), 2C (2 lâi), 3C (3 lâi), 4C (4 lâi) 
+
+===PAGE 45===
+Tra cuu thiet bi dien 
+ 
+45
+n3 
+-
+Dßng thø cÊp ®Þnh møc (A): 1 (1A), 5 (5A), 15 (1 vµ 5) 
+n4 
+-
+vÞ trÝ l¾p ®Æt: 1 (trong nhµ), 0 (ngoµi trêi) 
+n5 
+-
+Sè tØ sè biÕn dßng: 1, 2, 3, 4, 5 
+n6 
+-
+CÊp chÝnh x¸c cho b¶o vÖ 
+Kh«ng 
+cã
+n6 
+-
+Kh«ng cã m¹ch b¶o vÖ 
+n6 
+= A (cÊp 5P5), B (cÊp 5P10), C (cÊp 5P20), D (cÊp 5P30), E (cÊp 
+5P15) 
+n7 
+-
+Sè cuén d©y s¬ cÊp 
+Kh«ng 
+cã
+n7 
+-
+Sè cuén d©y s¬ cÊp lµ 1 
+n7 
+= 3 - sè cuén d©y s¬ cÊp lµ 3 
+VÝ dô: CT22-3C50 1A3 lµ m¸y biÕn dßng trung ¸p22 kV, ba lâi, dßng thø cÊp 5 A, 
+®Æt ngoµi trêi, 1 tû sè biÕn dßng, cÊp chÝnh x¸c cho b¶o vÖ lµ 5P5, sè cuén d©y s¬ 
+cÊp lµ 3. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-26. M¸y biÕn dßng ®iÖn trung ¸p do Siemens chÕ t¹o 
+(b¶ng 8-8 trang 387 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+KiÓu 
+Mn hiÖu 
+4MA72
+4MA74
+4MA76 
+ 
+ 
+ 
+U®m (kV) 
+12 
+24 
+36 
+U chÞu ®ùng tÇn sè c«ng nghiÖp1' (kV) 
+28 
+50 
+70 
+U chÞu ®ùng xung 1,2/50 s
+µ (kV) 
+75 
+125 
+170 
+
+===PAGE 46===
+Tra cuu thiet bi dien 
+ 
+46
+ 
+H×nh 
+hép 
+I1®m (A) 
+20-2500
+20-2500
+20-2000
+I2®m (A) 
+1 hoÆc 5
+1 hoÆc 5
+1 hoÆc 5
+I«®nhiÖt 1s (kA) 
+80 
+80 
+80 
+I«ddéng (kA) 
+120 
+120 
+120 
+Träng l−îng (kg) 
+20 
+25 
+25 
+ 
+ 
+ 
+ 
+ 
+H×nh 
+xuyÕn 
+Mn hiÖu 
+4MB12
+4MB13 
+4MB14 
+U®m (kV) 
+12 
+36 
+24 
+U chÞu ®ùng tÇn sè c«ng nghiÖp1' (kV) 
+28 
+70 
+50 
+U chÞu ®ùng xung 1,2/50 s
+µ (kV) 
+75 
+170 
+128 
+I1®m (A) 
+1500-
+4000 
+1500-
+6000 
+1500-
+4000 
+I2®m (A) 
+1 hoÆc 5
+1 hoÆc 5
+1 hoÆc 5
+I«®nhiÖt 1s (kA) 
+80 
+80 
+80 
+I«ddéng (kA) 
+120 
+120 
+120 
+Träng l−îng (kg) 
+26 
+34 
+26 
+ 
+ 
+ 
+ 
+H×nh trô
+Mn hiÖu 
+4ME12
+4ME14 
+4ME16 
+U®m (kV) 
+12 
+24 
+36 
+U chÞu ®ùng tÇn sè c«ng nghiÖp1' (kV) 
+28 
+50 
+70 
+U chÞu ®ùng xung 1,2/50 s
+µ (kV) 
+57 
+125 
+170 
+I1®m (A) 
+5-1200
+5-1200 
+5-1200 
+I2®m (A) 
+1 hoÆc 5
+1 hoÆc 5
+1 hoÆc 5
+I«®nhiÖt 1s (kA) 
+80 
+80 
+80 
+I«ddéng (kA) 
+120 
+120 
+120 
+Träng l−îng (kg) 
+38 
+42 
+50 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 47===
+Tra cuu thiet bi dien 
+ 
+47
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1.27. M¸y biÕn dßng do Liªn X« chÕ t¹o 
+(b¶ng 2-16, trang 635, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+Lo¹i 
+ 
+U dm, 
+kV 
+ 
+Idm, A 
+(dßng 
+s¬ cÊp)
+CÊp 
+chÝ
+nh 
+x¸c 
+cña 
+lâi 
+thÐ
+p 
+C«ng suÊt ®Þnh møc (VA) vµ phô t¶i 
+thø cÊp (Ω) khi cÊp chÝnh x¸c 
+Sè 
+cuén 
+d©y 
+thø 
+cÊp 
+       0,5
+1 
+3 
+10 
+V
+A
+Ω
+V
+A
+Ω
+V
+A
+Ω 
+V
+A
+Ω
+TKM-0,5 
+0,5 
+5-800 
+1 
+- 
+- 
+20
+0,8
+- 
+- 
+- 
+- 
+1 
+TKM-0,5 
+0,5 
+5-800 
+0,5
+10
+0,4
+- 
+- 
+- 
+- 
+- 
+- 
+1 
+ΤКЛ-0,5 
+0,5 
+5-300 
+0,5
+5 
+0,2
+- 
+- 
+- 
+- 
+- 
+- 
+1 
+ΤКЛ-10 
+10 
+5-400 
+0,5
+10
+0,4
+20
+0,8
+- 
+- 
+- 
+- 
+1 vµ 
+2 
+ΤПЛ-10 
+10 
+10-100
+0,5
+10
+0,4
+20
+0,8
+- 
+- 
+- 
+- 
+1 vµ 
+2 
+TΠOЛ-10 
+10 
+600-
+1500 
+0,5
+10
+0,4
+20
+0,8
+- 
+- 
+- 
+- 
+1 vµ 
+2 
+TΦ-10 
+10 
+15-600
+1 
+- 
+- 
+20
+0,8
+50
+2 
+75
+3 
+1 vµ 
+2 
+TΦ-Y-10 
+10 
+15-300
+1 
+- 
+- 
+20
+0,8
+50
+2 
+75
+3 
+1 vµ 
+2 
+TΠΦ-10 
+10 
+5-400 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TΠΦMY-
+10 
+10 
+5-300 
+0,5
+15
+0,6
+30
+1,2
+75
+3 
+- 
+- 
+1 vµ 
+2 
+
+===PAGE 48===
+Tra cuu thiet bi dien 
+ 
+48
+TΠΦY-10 
+10 
+5-300 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TΠΦ-10 
+10 
+5-400 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TΠΦM Y-
+10 
+10 
+5-300 
+1 
+- 
+- 
+15
+0,6
+40
+1,6
+- 
+- 
+1 vµ 
+2 
+TΠΦY-10 
+10 
+5-300 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TΠ0Φ -10 
+10 
+600-
+1500 
+ 
+0,5 
+ 
+20
+ 
+0,8
+ 
+50
+ 
+2 
+ 
+15
+0 
+ 
+6 
+ 
+- 
+ 
+- 
+ 
+1 vµ 
+2 
+TΠ0ΦY-10
+10 
+600-
+1000 
+TΠ0Φ-10 
+10 
+600-
+1000 
+ 
+1 
+ 
+ 
+ 
+20
+ 
+0,8
+ 
+50
+ 
+2 
+ 
+ 
+ 
+1 vµ 
+2 
+TΠΟΦY-
+20 
+10 
+400-
+1000 
+TΠШΦA-
+20 
+10 
+2000-
+5000 
+ 
+0,5
+ 
+30
+ 
+1,2
+ 
+75
+ 
+3 
+ 
+15
+0 
+ 
+6 
+ 
+ 
+ 
+1vµ 2
+TΠШΦA-
+10 
+20 
+2000-
+5000 
+ 
+Chó thÝch:  
+T - m¸y biÕn dßng Π - kiÓu xuyªn t−êng 
+O - mét vßng d©y  
+Ш - kiÓu thanh c¸i 
+K - kiÓu cuén d©y  
+Ф - c¸ch ®iÖn b»ng sø 
+Y - t¨ng c−êng 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 49===
+Tra cuu thiet bi dien 
+ 
+49
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 50===
+Tra cuu thiet bi dien 
+ 
+50
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 51===
+Tra cuu thiet bi dien 
+ 
+51
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-28. M¸y biÕn dßng tõ 35 kV ®Õn 500 kV ®Æt ngoµi trêi do Liªn X« chÕ 
+t¹o 
+(b¶ng 8.11 trang 390 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+
+===PAGE 52===
+Tra cuu thiet bi dien 
+ 
+52
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+ 
+Lo¹i 
+ 
+U dm, 
+kV 
+Dßng 
+®Þnh 
+møc s¬ 
+cÊp Idm, 
+A 
+CÊp 
+chÝnh 
+x¸c cña 
+lâi thÐp
+C«ng suÊt ®Þnh møc 
+(VA) khi cÊp chÝnh x¸c
+ 
+Khèi l−îng 
+(kg) 
+0,5 
+1 
+TФН - 
+35M 
+35 
+800 
+ 
+1000 
+0,5 
+P 
+0,5 
+P 
+2 
+0,8 
+2 
+0,8 
+4 
+200 
+TФНP - 
+35 
+35 
+500, 
+1000 
+2000 
+2000 
+3000 
+0,5 
+ 
+P1, P2 
+30 
+ 
+50 
+ 
+330 
+ТРН-
+110Y1 
+110 
+500 
+500-750
+1000-
+1500 
+2000 
+0,5 
+P1 
+P2 
+P3 
+ 
+20 
+40 
+ 
+950 
+ТФНД-
+220 
+220 
+300, 
+600 
+1200 
+0,5 
+P1 
+P2 
+P3 
+30 
+30 
+50 
+50 
+ 
+2130 
+ТФНKД-
+550-П 
+500 
+500, 
+1000 
+2000 
+P1, P2 
+P3 
+P 
+0,5 
+75 
+ 
+50 
+30 
+ 
+4696 
+ 
+ 
+B¶ng 1-29. M¸y biÕn dßng thø tù kh«ng kiÓu c¸p ΤΗΠ do Liªn X« chÕ t¹o 
+(b¶ng 2-17, trang 635, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+
+===PAGE 53===
+Tra cuu thiet bi dien 
+ 
+53
+KiÓu 
+Sè c¸p ®−îc 
+bao 
+§−êng kÝnh 
+c¸p max, mm 
+Sè vßng d©y 
+thø cÊp 
+C«ng suÊt tõ 
+ho¸, VA 
+Khèi l−îng, 
+kg 
+ΤΗΠ −
+ 2 
+ΤΗΠ −
+ 4 
+ΤΗΠ −
+ 7 
+ΤΗΠ −
+ 12 
+ΤΗΠ −
+ 16 
+1 - 2 
+3 - 4 
+5 - 7 
+8 - 12 
+13 - 16 
+50 
+50 
+50 
+60 
+60 
+20 
+20 
+27 
+27 
+27 
+20 
+45 
+50 
+70 
+85 
+60 
+128 
+152 
+225 
+280 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-31. Th«ng sè kü thuËt cña c¸c lo¹i m¸y c¾t trung ¸p do Liªn X« chÕ t¹o 
+theo ГОСТ-687-41 
+(b¶ng 2-18, trang 636, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+
+===PAGE 54===
+Tra cuu thiet bi dien 
+ 
+54
+Lo¹i m¸y 
+c¾t 
+§iÖ
+n 
+¸p 
+®Þn
+h 
+mø
+c, 
+kV
+Dßng 
+®iÖn 
+®Þnh 
+møc, 
+A 
+Dßng 
+®iÖn 
+xung 
+kÝch , 
+kA 
+TrÞ sè 
+hiÖu 
+dông 
+cña 
+dßng 
+®iÖn 
+toµn 
+phÇn, 
+kA 
+ 
+Dßng ®iÖn æn 
+®Þnh nhiÖt, kA 
+khi thêi gian æn 
+®Þnh nhiÖt, s 
+Dßng  ®iÖn c¾t ®Þnh 
+møc/ c«ng suÊt c¾t 
+®Þnh møc, 
+kA/MVA khi ®iÖn 
+¸p, kV 
+Khèi  l−îng, 
+kg 
+Lo¹i  c¬  
+cÊu 
+truyÒn  
+®éng 
+ 
+ 
+ 
+ 
+ 
+1s 
+5s 
+10
+s 
+3 
+6 
+10
+kh«n
+g dÇu
+cã 
+dÇ
+u 
+ΒΜЭ-6 
+3-
+6
+200
+16,8
+10 
+10
+8,5 6,0
+17
+3,3
+15
+4,1
+- 
+55 
+15
+ПРБА 
+hay 
+ПС-
+10 
+ΒΜЭ-
+6-50 
+3-
+6
+200
+12,4
+7,2 
+7,2 4,8 3,4
+25
+8,4
+50
+8,4
+ 
+50
+9,2
+ 
+58 
+18
+ПРБА
+ΒΜЭ-
+10-50 
+10
+200
+12,4
+7,2 
+7,2 4,8 3,4
+25
+8,4
+50 
+50
+29
+60 
+18
+ПРБА
+ΒΜЭ-
+10 
+6-
+10
+200 
+400 
+600
+25 
+25 
+25 
+15 
+15 
+15 
+15 
+15 
+15
+10 
+10 
+10
+6 
+10 
+10
+50
+7,9
+100
+7,9
+ 
+100
+8,5
+ 
+120 
+125 
+100 
+50 
+50 
+50
+ЛС-
+10 
+hay 
+ПРА-
+10 
+ΒΜΓ-
+10 
+10
+600 
+100
+0 
+52 
+52 
+30 
+30 
+30 
+30
+20 
+20
+14 
+14
+100
+20
+200
+20
+ 
+350
+20
+ 
+165 
+175 
+8 
+8 
+ПС-
+10 
+hay 
+ПРБА 
+ΒΜΓ-
+133-І 
+10
+600
+52 
+30 
+30
+20
+14
+100
+20
+200
+20
+ 
+200
+6,
+11
+ 
+170 
+5 
+Nh− 
+trªn 
+
+===PAGE 55===
+Tra cuu thiet bi dien 
+ 
+55
+ΒΜΓ-
+133-ІІ 
+10
+600
+52 
+30 
+30
+20
+14
+4 
+100
+20
+200
+20
+ 
+250
+20
+ 
+190 
+10
+Nh− 
+trªn 
+hay 
+ПБ-
+10 
+ 
+ΒΜΓ-
+133-ІІІ 
+10
+100
+0 
+200
+0 
+300
+0 
+52 
+30 
+30
+20
+14
+100
+20
+200
+20
+ 
+350
+20
+ 
+200 
+10
+Nh− 
+trªn 
+ΜΓΓ-
+10 
+10
+ 
+75 
+43,5
+43,
+5 
+30
+21
+150
+29
+300
+29
+ 
+500
+29
+ 
+580 
+600 
+20 
+20
+ 
+П-32 
+П-32 
+ 
+ΜΓΓ-
+220 
+10
+3000
+4000
+ 
+200
+116 
+11
+6 
+11
+6 
+85
+- 
+940
+90
+ 
+1500
+90
+ 
+1900
+55
+ПC-
+30 
+ΜΓΓ-
+229M 
+10
+400
+198
+120 
+- 
+12
+0 
+85
+- 
+1250
+120
+ 
+1150
+90
+ 
+2150
+55
+ПC-
+30 
+ 
+Khi ®iÖn ¸p lµ 
+20 
+35 
+11
+0 
+ 
+ 
+ 
+BM-35 
+35
+600
+17,3
+10 
+10
+10
+7,1
+230
+6,6
+400
+35
+- 
+100 
+30
+0 
+ШНП-
+35 
+BMД-
+35 
+35
+600
+17,3
+10 
+10
+10
+7,1
+230
+6,6
+400
+6,6
+- 
+1025
+30
+0 
+ШПC-
+10 
+BMР-
+35-690 
+35
+600
+26 
+15 
+15
+10
+7,1
+340
+9,9
+600
+9,9
+- 
+1100
+30
+0 
+ШПC-
+10 
+hay 
+ШНП
+MKП-
+35 
+35
+600
+30 
+17,3
+12,
+5 
+9 
+ 
+430
+5,
+12
+750
+5,
+12
+- 
+2600
+80
+0 
+ШП3-
+2 
+
+===PAGE 56===
+Tra cuu thiet bi dien 
+ 
+56
+MKП-
+35 
+35
+100
+0 
+45 
+24 
+24
+16,
+5 
+11,
+7 
+570
+6,
+16
+1000
+5,
+16
+- 
+200 
+80
+0 
+ШП3-
+2 
+MKП-
+35-
+1250 
+35
+100
+0 
+53 
+31 
+31
+20,
+5 
+17,
+5 
+ 
+720
+7,
+20
+ 
+1250
+5,
+20
+- 
+2750
+80
+0 
+ШП3-
+31 
+MKП-
+110 
+11
+600
+50 
+29 
+29
+18,
+4 
+13
+- 
+- 
+ 
+2500
+2,
+13
+ 
+9830
+85
+0 
+ШП3-
+33 
+ 
+B¶ng 1-32. Th«ng sè kü thuËt cña c¸c lo¹i c¬ cÊu truyÒn ®éng ®iÖn tõ do Liªn 
+X« chÕ t¹o 
+(b¶ng 2-19, trang 637, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Lo¹i c¬ 
+cÊu 
+truyÒn 
+®éng 
+Dïng 
+cho lo¹i 
+m¸y c¾t
+§iÖn ¸p, 
+V 
+Dßng ®iÖn tiªu 
+thô, A 
+Sè 
+tiÕp 
+®iÓm
+Khèi 
+l−în
+g, kg
+Thêi gian, s
+Thêi 
+gian 
+lÆp l¹i, 
+s 
+Cué
+n 
+d©y 
+®ãn
+g 
+Cué
+n 
+d©y 
+c¾t
+Cuén 
+d©y 
+®ãng 
+Cuén 
+d©y 
+c¾t 
+C¾t
+§ãng
+ΠЭ -2  
+ΜΓΓ-
+10  
+220
+220
+146 
+2,5 
+ 
+190
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8-12
+ 
+0,12
+0,35 
+0,6 
+ 
+ 
+110
+110
+292 
+5 
+ 
+275
+ 
+ 
+ 
+ΠC -10  
+ 
+220
+220
+98 
+2,5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6-10
+45 
+0,1
+0,24 
+0,38-
+0,42 
+ 
+ 
+110
+110
+195 
+5 
+ 
+ 
+ 
+ 
+ 
+ΠC -30  
+ΜΓΓ-
+229  
+220
+220
+115 
+2,5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4-12
+475
+0,32
+0,7 
+1,02 
+
+===PAGE 57===
+Tra cuu thiet bi dien 
+ 
+57
+ 
+ШПЭ -
+2 
+ 
+MKП -
+35 
+110 
+220
+110 
+220
+310 
+80 
+5 
+2,5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4-12
+360
+01 
+0,4-
+0,45 
+0,6-
+0,65 
+ 
+ШПЭ -
+31 
+ 
+MKП -
+35 
+110 
+220
+110 
+220
+160 
+124 
+5 
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+450
+0,08
+0,43 
+0,5-0,6
+ 
+ШПЭ -
+33 
+ 
+MKП -
+35 
+110 
+220
+110 
+220
+218 
+224 
+10 
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+595
+0,08
+0,5-
+0,6 
+0,7-0,8
+ 
+ 
+110
+110
+488 
+10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-33. Tham sè kü thuËt cña c¸c cuén d©y ®Æt trong c¸c c¬ cÊu truyÒn 
+®éng ПРА, ПРАМ, РПБА, ПГ-10, ПГМ-10, ППМ-10 do Liªn X« chÕ t¹o 
+(b¶ng 2-20, trang, 638, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ 
+kü thuËt) 
+ 
+Tªn cuén d©y c¾t 
+Ký 
+hiÖu
+Dßng 
+®iÖn vµ 
+®iÖn ¸p 
+®Þnh 
+møc 
+Dßn
+g 
+®iÖn 
+cho 
+phÐp, 
+A 
+C«ng 
+suÊt 
+tiªu 
+thô, 
+VA 
+Giíi h¹n ®iÒu 
+chØnh, A 
+§iÖn 
+trë lóc 
+20°C, 
+Ω 
+
+===PAGE 58===
+Tra cuu thiet bi dien 
+ 
+58
+Cuén d©y dßng ®iÖn cùc 
+®¹i cã tr× honn thêi gian 
+b»ng c¬ cÊu khÝ 
+ 
+Cuén d©y dßng ®iÖn cùc 
+®¹i kh«ng tr× honn thêi 
+gian 
+ 
+Cuén d©y ®iÖn ¸p thÊp 
+ 
+PTB
+ 
+ 
+PT
+M 
+ 
+PH
+ 
+5A 
+ 
+ 
+5A 
+ 
+110-
+127V 
+220V 
+380V 
+ 
+10 
+ 
+ 
+15 
+ 
+- 
+ 
+50 
+ 
+ 
+50 
+ 
+30 
+ 
+5; 6; 7; 8;  9; 
+10A 
+ 
+ 
+5; 7; 8; 10; 12,5 
+vµ 15 A 
+ 
+0,35-0,65U®m 
+ 
+0,3 
+ 
+ 
+0,27 
+ 
+53 
+190 
+715 
+ 
+B¶ng 1-34. M¸y c¾t ®iÖn trung ¸p lo¹i HVF do ABB chÕ t¹o 
+(b¶ng 5.4 trang 305 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Lo¹i m¸y c¾t 
+HVF 205 
+HVF  601 
+HVF 604 
+U®m (kV) 
+12 
+24 
+24 
+I®m (A) 
+630 
+1250 
+2000 
+630 
+1250 
+630 
+1250 
+2000 
+IN3s (kA) 
+31,5 
+12,5 
+25 
+IN (kA) 
+80 
+50 
+63 
+INmax (kA) 
+31,5 
+12,5 
+25 
+§iÖn ¸p chÞu ®ùng tÇn sè 
+c«ng nghiÖp (kV) 
+28 
+50 
+50 
+§iÖn ¸p chÞu ®ùng xung 
+sÐt (kV) 
+75 
+125 
+125 
+ 
+ 
+ 
+ 
+B¶ng 1.35. M¸y c¾t ®iÖn 7,2 kV lo¹i 3AF do ABB chÕ t¹o 
+(b¶ng 5.7 trang 306 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+Lo¹i m¸y c¾t 
+3AF 104-4 
+3AF 104-4 
+3AF 116-3 
+3AF 117-3 
+U®m (kV) 
+7,2 (3,6) 
+
+===PAGE 59===
+Tra cuu thiet bi dien 
+ 
+59
+I®m (A) 
+630 
+1250 
+2000 
+630 
+1250 
+2000 
+2500 
+1250 
+2000 
+2500 
+3150 
+1250 
+2500 
+3150 
+IN3s (kA) 
+25 
+31,5 
+40 
+50 
+IN (kA) 
+25 
+31,5 
+40 
+50 
+INmax (kA) 
+63 
+80 
+100 
+125 
+§iÖn ¸p chÞu ®ùng tÇn sè c«ng nghiÖp: 20  kV 
+§iÖn ¸p chÞu ®ùng xung sÐt: 60 kV 
+ 
+B¶ng 1-36. M¸y c¾t ®iÖn 12 kV lo¹i 3AF do ABB chÕ t¹o 
+(b¶ng 5.8 trang 307 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Lo¹i m¸y c¾t 
+3AF 154-4 
+3AF 175-4 
+3AF 176-3 
+3AF 177-3 
+U®m (kV) 
+12 
+I®m (A) 
+630 
+1250 
+2000 
+630 
+1250 
+2000 
+2500 
+1250 
+2000 
+2500 
+3150 
+1250 
+2500 
+3150 
+IN3s (kA) 
+25 
+31,5 
+40 
+50 
+IN (kA) 
+25 
+31,5 
+40 
+50 
+INmax (kA) 
+63 
+80 
+100 
+125 
+§iÖn ¸p chÞu ®ùng tÇn 
+sè c«ng nghiÖp (kV) 
+28 
+§iÖn ¸p chÞu ®ùng 
+xung sÐt (kV) 
+75 
+ 
+B¶ng 1-37. M¸y c¾t ®iÖn 24 kV lo¹i 3AF do ABB chÕ t¹o 
+(b¶ng 5.9 trang 308 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Lo¹i m¸y c¾t 
+3AF 611-4 
+3AF 612-4 
+3AF 613-4 
+3AF 614-4 
+1 
+2 
+3 
+4 
+5 
+
+===PAGE 60===
+Tra cuu thiet bi dien 
+ 
+60
+U®m (kV) 
+12 
+24 
+24 
+ 
+I®m (A) 
+630 
+1250 
+630 
+1250 
+1250 
+2000 
+630 
+1250 
+2000 
+2500 
+1 
+2 
+3 
+4 
+5 
+IN3s (kA) 
+12,5 
+16 
+120 
+25 
+IN (kA) 
+12,5 
+16 
+20 
+25 
+INmax (kA) 
+31,5 
+40 
+50 
+63 
+§iÖn ¸p chÞu 
+®ùng tÇn sè 
+c«ng nghiÖp 
+(kV) 
+50 
+§iÖn ¸p chÞu 
+®ùng xung sÐt 
+(kV) 
+125 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-38. M¸y c¾t ®iÖn SF6 ngoµi trêi 24 kV do Schneider chÕ t¹o 
+(b¶ng 5.12 trang 309 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+Lo¹i m¸y c¾t 
+24GI - E16 
+24GI - E20 
+24GI - E25 
+24GI - E31 
+§iÖn ¸p ®Þnh 
+møc U®m (kV) 
+24 
+24 
+24 
+24 
+
+===PAGE 61===
+Tra cuu thiet bi dien 
+ 
+61
+§iÖn ¸p chÞu 
+®ùng tÇn sè c«ng 
+nghiÖp (kV) 
+60 
+60 
+60 
+60 
+§iÖn ¸p chÞu 
+®ùng xung sÐt 
+(kV) 
+150 
+150 
+150 
+150 
+Dßng ®iÖn ®Þnh 
+møc I®m (A) 
+630 
+1250 
+1600 
+ 
+630 
+1250 
+1600 
+630 
+1250 
+1600 
+2000 
+3150 
+2000 
+3150 
+Dßng æn ®Þnh 
+nhiÖt 3s  IN3s 
+(kA) 
+16 
+20 
+25 
+31,5 
+Dßng c¾t ng¾n 
+m¹ch IN (kA) 
+16 
+20 
+25 
+31,5 
+Dßng æn ®Þnh 
+®éng INmax (kA) 
+40 
+50 
+63 
+80 
+ 
+B¶ng 1-39. M¸y c¾t ®iÖn SF6 ngoµi trêi 36 kV do Schneider chÕ t¹o 
+(b¶ng 5.13 trang 310 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+Lo¹i m¸y c¾t 
+36GI - E16 
+36GI - E20 
+36GI - E25 
+36GI - E31 
+U®m (kV) 
+36 
+36 
+36 
+36 
+®iÖn ¸p chÞu 
+®ùng tÇn sè 
+c«ng c«ng 
+nghiÖp (kV) 
+80 
+80 
+80 
+80 
+§iÖn ¸p chÞu 
+®ùng xung sÐt 
+(kV) 
+200 
+200 
+200 
+200 
+
+===PAGE 62===
+Tra cuu thiet bi dien 
+ 
+62
+I®m (A) 
+630 
+1250 
+1600 
+ 
+630 
+1250 
+1600 
+630 
+1250 
+1600 
+2000 
+3150 
+2000 
+3150 
+IN3s (kA) 
+16 
+20 
+25 
+31,5 
+IN (kA) 
+16 
+20 
+25 
+31,5 
+INmax (kA) 
+40 
+50 
+63 
+80 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-40. M¸y c¾t ch©n kh«ng trung ¸p ®Æt trong nhµ lo¹i 3CG do Siemens 
+chÕ t¹o 
+(b¶ng 5.18 trang 313 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+Lo¹i m¸y c¾t 
+3CG 
+U®m (kV) 
+7,2 
+12 
+24 
+I®m (A) 
+800 
+800 
+800 
+IN3s (kA) 
+20 
+20 
+16 
+INmax (kA) 
+50 
+50 
+40 
+§iÖn ¸p xung kÝch chÞu 
+®ùng (kV) 
+50 
+50 
+40 
+Thêi h¹n kiÓm tra, b¶o 
+d−ìng 
+Sau 10 n¨m hoÆc sau 10000 lÇn thao t¸c 
+ 
+B¶ng 1-41. M¸y c¾t ch©n kh«ng trung ¸p ®Æt ngoµi trêi lo¹i 3AF vµ 3AG do 
+Siemens chÕ t¹o 
+(b¶ng 5.19 trang 314 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+
+===PAGE 63===
+Tra cuu thiet bi dien 
+ 
+63
+Lo¹i m¸y c¾t 
+3AG 
+3AF 
+U®m (kV) 
+12 
+36 
+I®m (A) 
+1600 
+1600 
+IN3s (kA) 
+25 
+25 
+INmax (kA) 
+63 
+63 
+§iÖn ¸p xung kÝch chÞu ®ùng (kV)
+75 
+170 
+§iÖn ¸p chÞu ®ùng tÇn sè c«ng 
+nghiÖp  (kV) 
+28 
+70 
+ 
+B¶ng 1-42. Th«ng sè kü thuËt cña m¸y c¾t phô t¶i ΒΗΠ-16 vµ ΒΗΠ-17 do Liªn 
+X« chÕ t¹o 
+(b¶ng 2-22, trang 639, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+§iÖn ¸p 
+®Þnh 
+møc, kV
+Läai cÇu 
+ch× 
+Dßng 
+®iÖn 
+lµm 
+viÖc 
+lín 
+nhÊt, 
+A 
+Giíi 
+h¹n 
+dßng 
+®iÖn 
+c¾t, A 
+(trÞ sè 
+hiÖu  
+dông)
+Giíi 
+h¹n 
+dßng 
+®iÖn 
+c¾t (cã 
+h¹n 
+chÕ), 
+kA 
+C«ng suÊt c¾t (ba 
+pha) MVA 
+Dßng ®iÖn 
+®ãng (trÞ sè 
+tÝnh  to¸n 
+cña dßng 
+ng¾n m¹ch, 
+kA 
+Kh«ng 
+tÝnh 
+®Õn 
+thµnh 
+phÇn 
+kh«ng 
+chu kú 
+cña dßng 
+®iÖn 
+ng¾n 
+m¹ch 
+Cã tÝnh 
+®Õn 
+Thµnh 
+phÇn 
+kh«ng chu 
+kú 
+cña dßng 
+®iÖn 
+ng¾n 
+m¹ch 
+ 
+6 
+ΠK-6/30
+ΠK-6/75
+ΠK-
+6/150 
+30 
+75 
+150 
+ 
+20 
+6,7 
+14 
+30 
+ 
+200 
+ 
+300 
+20 
+20 
+20 
+
+===PAGE 64===
+Tra cuu thiet bi dien 
+ 
+64
+ 
+10 
+ΠK-
+10/30 
+ΠK-
+10/50 
+ΠK-
+10/100 
+30 
+50 
+100 
+ 
+12 
+5,8 
+8,6 
+100 
+200 
+300 
+9 
+9 
+6,5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-43. Th«ng sè kü thuËt cña dao c¸ch ly trung ¸p ®Æt trong nhµ do Liªn 
+X« chÕ t¹o 
+(b¶ng 2-23, trang 639, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+KiÓu 
+Dßng æn ®Þnh ®éng, kA 
+I «®n ë 10s, kA 
+(IN10s) 
+Khèi l−îng, kg
+ixk (INmax) 
+Ixk 
+
+===PAGE 65===
+Tra cuu thiet bi dien 
+ 
+65
+PBO - 6/400 
+PBO - 6/600 
+PBO - 6/1000 
+PBO - 10/400 
+PBO - 10/600 
+PBO - 10/1000 
+PB - 6/400 
+PB - 6/600 
+PB - 6/1000 
+PB -10/400 
+PB -10/600 
+PB -10/1000 
+PB - 35/400 
+PB - 35/600 
+PB - 35/1000 
+PB3 - 1/35/400 
+PB3 - 2/35/45 
+PB3 - 2-35/600 
+PB3 - 2-35/600 
+PB3 - 1-35/1000 
+50 
+60 
+120 
+50 
+60 
+120 
+50 
+60 
+120 
+50 
+60 
+81 
+42 
+42 
+64 
+42 
+42 
+42 
+42 
+64 
+29 
+35 
+71 
+29 
+35 
+71 
+29 
+35 
+71 
+29 
+35 
+47 
+- 
+30 
+- 
+30 
+30 
+30 
+30 
+- 
+10 
+14 
+28 
+10 
+14 
+28 
+10 
+14 
+28 
+10 
+14 
+28,5 
+10 
+14 
+20 
+10 
+14 
+14 
+14 
+20 
+6 
+6 
+13 
+6 
+6 
+13 
+24 
+25 
+50 
+26 
+27 
+50 
+105 
+110 
+124 
+110 
+115 
+120 
+120 
+130 
+ 
+Chó thÝch: P - dao c¸ch ly; O - mét pha; B - ®Æt trong nhµ; Ch÷ sè tö sè - U®m (kV); 
+Ch÷ sè mÉu sè - I®m (A); 1 - nèi ®Êt phÝa dao chÝnh; 2 - nèi ®Êt hai phÝa. 
+ 
+B¶ng 1-44. Th«ng sè kü thuËt cña dao c¸ch ly trung ¸p ®Æt ngoµi trêi do Liªn 
+X« chÕ t¹o 
+(b¶ng 2-24, trang 640, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+KiÓu 
+Dßng æn ®Þnh ®éng, kA 
+I«®n , ë 10 gi©y, 
+kA 
+Khèi l−îng, 
+kg 
+ixk 
+Ixk 
+РОН-10K/4000 
+250 
+- 
+65 
+105 
+РОН3-35/600-1000 
+50 
+29 
+10 
+145 
+РОН-35/2000 
+120 
+47 
+29 
+160 
+
+===PAGE 66===
+Tra cuu thiet bi dien 
+ 
+66
+РОН3-1-35/2000 
+120 
+47 
+29 
+170 
+РОН3-2/35/2000 
+120 
+47 
+29 
+180 
+РОН3-2-35/2000 
+120 
+47 
+29 
+160 
+РЛН-6/200 
+15 
+9 
+5 
+12 
+РЛН-6/400 
+25 
+15 
+9 
+20 
+РЛН-10/200 
+15 
+9 
+5 
+20 
+РЛН-10/400 
+25 
+15 
+9 
+20 
+РЛН-10/600 
+35 
+21 
+14 
+20 
+РЛН-35 
+50 
+29 
+15 
+145 
+РЛН-35/600 
+80 
+31 
+12 
+60 
+РЛН3-1-35/600 
+80 
+31 
+12 
+63 
+РЛН3-2-35/600 
+80 
+31 
+12 
+66 
+РЛН3-35-/1000 
+80 
+31 
+15 
+65 
+РЛН3-1-35/630 
+64 
+- 
+20(4s) 
+67,2 
+РЛН3-2-35/630 
+64 
+- 
+20(4s) 
+80,3 
+РЛН3-1-351000 
+64 
+- 
+20(4s) 
+68,5 
+РЛН3-2-35/1000 
+64 
+- 
+20(4s) 
+81,5 
+ 
+Chó thÝch: 
+P - dao c¸ch ly; O - mét pha; H - ®Æt ngoµi trêi; 3 - cã dao nèi ®Êt; 1 - mét dao nèi 
+®Êt phÝa dao chÝnh; 2 - hai dao nèi ®Êt vÒ hai phÝa; K - cã hÖ thèng dÉn dßng h×nh 
+hép; Ch÷ sè tö sè - ®iÖn ¸p ®Þnh møc (kV); Ch÷ sè mÉu sè - dßng ®iÖn ®Þnh møc (A). 
+B¶ng 1-45. Dao c¸ch ly trung ¸p do C«ng ty ThiÕt bÞ ®iÖn §«ng Anh chÕ t¹o 
+(b¶ng 2.30-32 trang 126-127 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 
+®Õn 500 kV cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Lo¹i 
+§iÖn ¸p danh 
+nghÜa (kV) 
+Dßng ®iÖn 
+danh nghÜa 
+(A) 
+Dßng ®iÖn 
+ng¾n m¹ch 
+cho phÐp (kA)
+Dßng ®iÖn 
+æn ®Þnh 
+nhiÖt (kA) 
+Khèi l−îng 
+(kg) 
+§Æt trong nhµ 
+
+===PAGE 67===
+Tra cuu thiet bi dien 
+ 
+67
+DT 
+10/200 
+DT 
+10/400 
+DT 
+10/630 
+DT 
+15/200 
+DT 
+15/400 
+DT 
+15/630 
+DT 
+24/200 
+DT 
+24/400 
+DT 
+24/630 
+10 
+10 
+10 
+15 
+15 
+15 
+24 
+24 
+24 
+200 
+400 
+630 
+200 
+400 
+630 
+200 
+400 
+630 
+23 
+29 
+35 
+23 
+27 
+30 
+20 
+27 
+30 
+6 
+10 
+14 
+8 
+10 
+10 
+8 
+10 
+10 
+52 
+54 
+57 
+56 
+57 
+58 
+68 
+70 
+80 
+§Æt ngoµi trêi 
+
+===PAGE 68===
+Tra cuu thiet bi dien 
+ 
+68
+DN 
+10/200 
+DN 
+10/400 
+DN 
+10/630 
+DN 
+15/200 
+DN 
+15/400 
+DN 
+15/630 
+DN 
+24/200 
+DN 
+24/400 
+DN 
+24/630 
+DN 
+35/400 
+DN 
+35/630 
+DN 
+35/800 
+Dn 
+35/1000
+10 
+10 
+10 
+15 
+15 
+15 
+24 
+24 
+24 
+35 
+35 
+35 
+35 
+200 
+400 
+600 
+200 
+400 
+600 
+200 
+400 
+600 
+400 
+630 
+800 
+1000 
+9 
+15 
+21 
+23 
+27 
+30 
+23 
+27 
+30 
+31 
+31 
+31 
+31 
+6 
+9 
+14 
+8 
+10 
+10 
+8 
+10 
+10 
+12 
+12 
+15 
+15 
+77 
+79 
+82 
+90 
+92 
+95 
+93 
+95 
+98 
+215 
+220 
+225 
+230 
+ 
+B¶ng 1-46. Th«ng sè kü thuËt cña sø ®ì ®Æt trong nhµ do Liªn X« chÕ t¹o 
+(b¶ng 2-25, trang 640, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+Lo¹i  
+U, kV 
+Phô t¶i ph¸ 
+ho¹i, kg 
+Khèi l−îng, 
+kg 
+U®m 
+Uph- dkh« 
+1 
+2 
+3 
+4 
+5 
+0Φ-1-375 
+1 
+11 
+375 
+0,7 
+0Φ-1-750-OB 
+1 
+11 
+750 
+2,0 
+
+===PAGE 69===
+Tra cuu thiet bi dien 
+ 
+69
+0Φ-1-1250-OB 
+1 
+11 
+1250 
+5,0 
+0Φ-1-2000-OB 
+1 
+11 
+2000 
+7,0 
+0Φ-1-3000-OB 
+1 
+11 
+3000 
+8,0 
+0Φ-6-375-Kp (OA-6 
+Kp) 
+6 
+36 
+375 
+2,2 
+0Φ-6-375-Kp (OA-6 
+OB) 
+6 
+36 
+375 
+2,5 
+0Φ-6-750-Kp (OБ-6 
+Kp) 
+6 
+36 
+750 
+4,4 
+0Φ-10-375 (OMA-
+10) 
+10 
+47 
+375 
+1,5 
+0Φ-10-750 (OMБ-
+10) 
+10 
+47 
+750 
+2,1 
+0Φ-10-1250 
+10 
+47 
+1250 
+7,0 
+0Φ-10-2000 (OHД-
+10) 
+10 
+47 
+2000 
+6,3 
+0Φ-10-3000 
+10 
+47 
+3000 
+11,5 
+0Φ-35-375 
+35 
+110 
+375 
+7,1 
+0Φ-35-370 
+35 
+110 
+750 
+10,6 
+0Φ-35-1250 
+35 
+110 
+1250 
+13,5 
+0Φ-35-2000 
+35 
+110 
+2000 
+14,0 
+ 
+Chó thÝch: 
+O - ®ì; Ф - sø; Б, А, Д - ®Æc tr−ng cho ®é bÒn c¬ häc; Ch÷ sè thø nhÊt - 
+®iÖn ¸p 
+®Þnh møc (kV); Ch÷ sè thø hai - ®é bÒn c¬ häc (phô t¶i ph¸ ho¹i kg); ОВ - ®Õ « van. 
+ 
+B¶ng 1-47. Th«ng sè kü thuËt cña sø ®ì vµ sø ®øng ®Æt ngoµi trêi do Liªn X« 
+chÕ t¹o 
+ (b¶ng 2-26, trang 641, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ 
+kü thuËt) 
+ 
+KiÓu 
+U, kV 
+Phô t¶i ph¸ 
+Khèi l−îng, 
+
+===PAGE 70===
+Tra cuu thiet bi dien 
+ 
+70
+U®m 
+Uph.® kh«
+Uph.® −ít
+ho¹i, kg
+kg
+0Ш6-300 (ШH-6) 
+6 
+38 
+28 
+300 
+2,54 
+0ШH-10-500 (ШH-
+10) 
+10 
+50 
+34 
+500 
+4,1 
+0ШH-10-2000 
+(ИШД-10) 
+10 
+50 
+4 
+2000 
+12,1 
+0ШH-35-1000 (ШT-
+35) 
+35 
+_ 
+_ 
+1000 
+32,6 
+0ШH-35-2000 
+35 
+120 
+80 
+2000 
+44,6 
+0ШH-35-2000 
+335 
+120 
+80 
+2000 
+44,6 
+ 
+Chó thÝch: O - ®ì; Ш - cã lâi s¾t; H - ®Æt ngoµi trêi. 
+ 
+B¶ng 1-48. Th«ng sè kü thuËt cña ¸pt«m¸t kiÓu 
+25
+−
+ΑΠ
+ do Liªn X« chÕ t¹o 
+(b¶ng 2-28, trang 642, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+ 
+ 
+KiÓu 
+ 
+ 
+Sè 
+cù
+c 
+ 
+ 
+Lo¹i
+dßn
+g 
+®iÖn
+ 
+ 
+§iÖ
+n ¸p 
+U®m, 
+V 
+ 
+ 
+Dßn
+g 
+®iÖn
+I®m, 
+A 
+Mãc b¶o vÖ kiÓu nhiÖt cã thêi 
+gian 
+Mãc b¶o vÖ kiÓu 
+®iÖn tõ 
+Giíi 
+h¹n 
+dßng 
+®iÖn 
+®iÒu 
+chØnh, 
+A 
+Thêi gian t¸c ®éng 
+khi qu¸ t¶i 
+Dßng ®iÖn c¾t 
+tøc thêi 
+1,1 
+dßng 
+chØnh 
+®Þnh
+1,35 
+dßn
+g 
+chØn
+h 
+®Þnh
+6 
+dßng 
+chØnh 
+®Þnh 
+Dßng 
+xoay 
+chiÒu, 
+A 
+Dßng 
+mét 
+chiÒu, 
+A 
+25
+−
+ΑΠ
+-
+3MT 
+ 
+25
+−
+ΑΠ
+-
+3M 
+3
+ 
+xoa
+y 
+chiÒ
+u 
+ 
+ 
+380
+1.6 
+ 
+2,5 
+4 
+6,4
+1 - 1,6 
+ 
+1,6 - 
+2,5 
+2 - 5,4 
+4 - 6,4
+ 
+ 
+kh«n
+g t¸c 
+®éng 
+sau 
+ 
+ 
+kh«
+ng 
+lín 
+h¬n 
+ 
+ 
+ 
+tõ 1 
+®Õn 10 
+gi©y 
+11 
+ 
+17,5 
+28 
+45 
+14 
+ 
+22 
+90 
+57 
+
+===PAGE 71===
+Tra cuu thiet bi dien 
+ 
+71
+25
+−
+ΑΠ
+-3 
+25
+−
+ΑΠ
+-3 
+ 
+25
+−
+ΑΠ
+-
+2MT 
+ 
+25
+−
+ΑΠ
+-2M 
+25
+−
+ΑΠ
+-2 
+ 
+ 
+2 
+ 
+ 
+ 
+mét 
+chiÒ
+u 
+ 
+ 
+220
+10 
+ 
+16 
+25 
+6,4 - 
+10 
+ 
+10 -16 
+16 - 
+25 
+1 giê
+30 
+phót
+70 
+ 
+110 
+175 
+90 
+ 
+140 
+220 
+ 
+ 
+ 
+ 
+B¶ng 1-49. Th«ng sè kü thuËt cña ¸pt«m¸t kiÓu AB do Liªn X« chÕ t¹o 
+(b¶ng 2-27, trang 641, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+KiÓu 
+U®m, V
+I®m, A 
+ixk, kA 
+Thêi gian c¾t tøc 
+thêi, s 
+AB-4 
+400 
+400 
+42 
+0,06 
+AB-10 
+400 
+1000 
+42 
+0,06 
+AB-15 
+400 
+1500 
+65 
+0,08 
+AB-20 
+400 
+2000 
+65 
+0,09 
+ 
+B¶ng 1-50. Sè liÖu kü thuËt cña ¸p t« m¸t kiÓu AC vµ AM do liªn x« chÕ t¹o 
+(b¶ng 6-12a trang 201-202, gi¸o tr×nh Cung cÊp ®iÖn tËp 2 cña NguyÔn Qu©n Nhu vµ 
+Ph¹m Duy T©n, Tr−êng ®¹i häc kü thuËt c«ng nghiÖp Th¸i nguyªn) 
+ 
+Lo¹i 
+Dßng 
+®iÖn ®Þnh 
+møc cña 
+¸pt«m¸t 
+(A) 
+Dßng 
+®iÖn ®Þnh 
+møc cña 
+mãc b¶o 
+vÖ cùc ®¹i 
+(A) 
+Dßng 
+®iÖn æn 
+®Þnh lùc 
+®iÖn 
+®éng imax 
+(kA) 
+Gi¸ trÞ hiÖu 
+dông cña dßng 
+®iÖn ng¾n 
+m¹ch giíi h¹n 
+t¹i thêi ®iÓm 
+dËp hå quang 
+(kA) 
+æn ®Þnh 
+nhiÖt cho 
+t−¬ng øng 
+víi thêi 
+gian æn 
+®Þnh nhiÖt 
+(106.A2.s )
+Sè lÇn cho 
+phÐp trong 
+chu tr×nh 
+(kh«ng nhá 
+h¬n) 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+
+===PAGE 72===
+Tra cuu thiet bi dien 
+ 
+72
+ 
+ 
+75 
+19 
+12 
+23 
+ 
+ 
+ 
+ 
+130 
+ 
+ 
+ 
+ 
+ 
+AC 
+800 
+190 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+260 
+ 
+ 
+60 
+ 
+ 
+ 
+ 
+375 
+52 
+15 
+ 
+ 
+ 
+ 
+ 
+500 
+ 
+ 
+ 
+5 
+3 
+ 
+ 
+625-800 
+ 
+ 
+115 
+ 
+ 
+ 
+ 
+1250 
+ 
+ 
+ 
+ 
+ 
+ 
+1500 
+1500 
+58 
+15 
+125 
+ 
+ 
+ 
+2500 
+2000 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2500 
+62 
+20 
+140 
+ 
+ 
+ 
+ 
+130 
+30 
+ 
+15 
+ 
+ 
+ 
+800 
+190 
+50 
+ 
+100 
+ 
+ 
+ 
+ 
+260 
+55 
+45 
+170 
+3 
+3 
+ 
+ 
+375 
+63 
+ 
+380 
+ 
+ 
+AM 
+ 
+500 
+70 
+ 
+600 
+ 
+ 
+ 
+ 
+625-800 
+110 
+ 
+3000 
+ 
+ 
+ 
+1500 
+1250 
+110 
+45 
+3000 
+ 
+ 
+ 
+ 
+1500 
+ 
+ 
+ 
+ 
+ 
+ 
+2500 
+2000-
+2500 
+120 
+50 
+3000 
+ 
+ 
+ 
+ 
+75 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+130 
+ 
+ 
+ 
+ 
+ 
+AC 
+800 
+190 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+260 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+375 
+ 
+ 
+ 
+5 
+3 
+ 
+ 
+500 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+625-800 
+ 
+ 
+ 
+ 
+ 
+ 
+1500 
+1250 
+58 
+15 
+125 
+ 
+ 
+ 
+ 
+1500 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2000 
+ 
+ 
+ 
+ 
+ 
+ 
+2500 
+2500 
+62 
+20 
+140 
+ 
+ 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+1 
+ 
+ 
+130 
+30 
+ 
+15 
+ 
+ 
+ 
+ 
+190 
+50 
+ 
+100 
+ 
+ 
+ 
+ 
+260 
+55 
+ 
+170 
+ 
+ 
+ 
+800 
+375 
+63 
+45 
+380 
+3 
+3 
+
+===PAGE 73===
+Tra cuu thiet bi dien 
+ 
+73
+AM 
+ 
+500 
+70 
+ 
+600 
+ 
+ 
+ 
+ 
+625-800 
+110 
+ 
+3000 
+ 
+ 
+ 
+ 
+1250 
+110 
+50 
+3000 
+3 
+3 
+ 
+1500 
+1500 
+ 
+ 
+ 
+ 
+ 
+ 
+2500 
+2000-
+2500 
+120 
+50 
+3000 
+3 
+3 
+ 
+B¶ng 1-51. C¸c tham sè kh¸c cña ¸p t« m¸t lo¹i АС, АМ, АГ 
+(b¶ng 6-12b trang 203, gi¸o tr×nh Cung cÊp ®iÖn tËp 2 cña NguyÔn Qu©n Nhu vµ 
+Ph¹m Duy T©n, Tr−êng ®¹i häc kü thuËt c«ng nghiÖp Th¸i nguyªn) 
+ 
+ 
+Lo¹i 
+ 
+ 
+§iÖn ¸p 
+ 
+TÇn 
+sè 
+dßng 
+®iÖn 
+(Hz)
+ 
+ 
+Sè cùc 
+Mãc b¶o vÖ 
+ 
+ 
+Lo¹i truyÒn 
+®éng 
+ 
+Trong 
+vïng 
+ng¾n 
+m¹ch 
+C¸i lµm 
+chËm 
+mãc b¶o 
+vÖ trong 
+vïng 
+ng¾n 
+m¹ch 
+Mãc 
+b¶o 
+vÖ 
+®éc 
+lËp
+AC 
+380 V xoay 
+chiÒu vµ 220 
+V mét chiÒu 
+®Õn 
+50 
+2 vµ 3 
+2 
+ 
+ 
+B¸nh ®µ 
+AM 
+ 
+ 
+ 
+2 hoÆc 3
+1 
+1 
+§ßn bÈy vµ 
+tõ xa 
+АГ 
+380 V xoay 
+chiÒu 
+®Õn 
+500 
+ 
+2 
+ 
+ 
+§ßn bÈy 
+ 
+B¶ng 1-52. TrÞ sè ®Æt cña mãc b¶o vÖ cùc ®¹i cña ¸p t« m¸t lo¹i АС, АМ, АГ 
+(b¶ng 6-12c trang 204, gi¸o tr×nh Cung cÊp ®iÖn tËp 2 cña NguyÔn Qu©n Nhu vµ 
+Ph¹m Duy T©n, Tr−êng ®¹i häc kü thuËt c«ng nghiÖp Th¸i nguyªn) 
+ 
+ 
+Lo¹i 
+Dßng 
+®iÖn 
+®Þnh 
+Dßng ®iÖn 
+®Þnh møc 
+cña mãc 
+Mãc b¶o vÖ ng¾n 
+m¹ch 
+Mãc b¶o vÖ hçn hîp 
+Giíi 
+trÞ sè 
+Vïng ng¾n m¹ch
+Vïng phô t¶i 
+
+===PAGE 74===
+Tra cuu thiet bi dien 
+ 
+74
+møc 
+cña 
+¸pt«m¸t 
+(A) 
+b¶o vÖ cùc 
+®¹i (A) 
+ImBV 
+h¹n  ®Æt 
+dßng 
+khëi 
+®éng 
+®Æt 
+thêi 
+gian 
+t¸c 
+®éng 
+(s) 
+Giíi 
+h¹n ®Æt 
+dßng 
+khëi 
+®éng 
+trÞ sè 
+®Æt 
+thêi 
+gian 
+t¸c 
+®éng 
+(s) 
+Giíi 
+h¹n ®Æt 
+dßng 
+khëi 
+®éng 
+trÞ sè 
+®Æt 
+thêi 
+gian 
+t¸c 
+®éng 
+(s) 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+AC
+800 
+75, 130, 
+190, 260, 
+375, 500, 
+625, 800 
+(2-
+4)ImBV 
+0,18 
+hoÆc 
+0,38 
+hoÆc 
+0,63 
+- 
+- 
+- 
+- 
+ 
+1500 
+1250 vµ 
+1500 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2500 
+2000 vµ 
+2500 
+ 
+ 
+ 
+ 
+ 
+ 
+AM 
+800 
+130, 190, 
+260, 375, 
+500, 625, 
+800 
+Víi 
+dßng 
+xoay 
+chiÒu 
+(2-
+8)ImBV 
+Víi 
+dßng 
+mét 
+chiÒu 
+(2-
+4,5)ImBV
+0,18 
+hoÆc 
+0,38 
+hoÆc 
+0,63 
+Víi 
+dßng 
+xoay 
+chiÒu 
+(3-
+8)ImBV 
+Víi 
+dßng 
+mét 
+chiÒu 
+(3-
+4,5)ImBV
+0,18 
+hoÆc 
+0,38 
+hoÆc 
+0,63 
+(1,55-
+2)ImBV 
+Tõ 4-
+15 
+ 
+1500 
+1250-
+1500 
+ 
+ 
+ 
+ 
+ 
+Tõ 4-
+12 
+ 
+2500 
+2000-
+2500 
+ 
+ 
+ 
+ 
+ 
+ 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+
+===PAGE 75===
+Tra cuu thiet bi dien 
+ 
+75
+АГ
+800 
+150, 300, 
+400, 500, 
+600, 800 
+(2-
+3)ImBV 
+0,18 
+hoÆc 
+0,38 
+hoÆc 
+0,63 
+- 
+- 
+- 
+- 
+ 
+1000 
+1000 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1500 
+1250 vµ 
+1500 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-53. Th«ng sè kü thuËt cña ¸pt«m¸t kiÓu A3100 do Liªn X« chÕ t¹o 
+(b¶ng 2-29, trang 642, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+KiÓu 
+Ký hiÖu
+theo kÕt
+cÊu 
+Dßng
+®Þnh 
+møc 
+I®m, 
+A 
+ 
+§iÖn ¸p 
+U®m, V 
+ 
+Sè 
+cùc
+D¹ng mãc 
+b¶o vÖ 
+dßng 
+®iÖn cùc 
+®¹i 
+Dßng ®iÖn 
+®Þnh møc 
+cña 
+mãc b¶o vÖ, 
+A 
+Dßng 
+®iÖn 
+t¸c ®éng 
+tøc 
+thêi, A 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+A3160 
+A3161 
+A3162 
+A3163
+ 
+60 
+110 
+220 
+220 
+220 
+380 
+380
+1 
+2 
+3 
+PhÇn tö 
+nhiÖt 
+15, 20, 25 
+30, 40, 50 
+60 
+ 
+- 
+A3110 A3133/
+5 
+ 
+A3114/
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+100 
+ 
+ 
+ 
+ 
+220 
+ 
+ 
+ 
+ 
+500
+2 
+ 
+3 
+ 
+ 
+ 
+ 
+Tæng hîp 
+15 
+20 
+25 
+30 
+40 
+50 
+60 
+80 
+100 
+150 
+200 
+250 
+300 
+400 
+500 
+600 
+800 
+1000 
+
+===PAGE 76===
+Tra cuu thiet bi dien 
+ 
+76
+A3110 A3113/
+5 
+ 
+A3114/
+5 
+ 
+ 
+ 
+220 
+ 
+ 
+ 
+500
+2 
+ 
+3 
+ 
+ 
+§iÖn tõ 
+15 
+20 
+25 
+40 
+60 
+100 
+150 
+200 
+250 
+300, 400 
+500, 600 
+1000 
+A3120 
+A3123 
+ 
+A3124
+100 
+220 
+500
+2 
+ 
+3 
+ 
+Tæng hîp 
+15, 20, 25, 
+30 
+40, 50, 60, 
+80 
+100 
+430 
+600 
+800 
+ 
+§iÖn tõ 
+30 
+100 
+430 
+840 
+600, 800
+A3130 
+A3133 
+ 
+A3134
+200 
+220 
+500
+2 
+ 
+3 
+ 
+Tæng hîp 
+120 
+150 
+200 
+840 
+1050 
+1400 
+ 
+§iÖn tõ 
+ 
+200 
+840 
+1050 
+1400 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+1 
+A3140 
+A3143 
+A3144
+600 
+200 
+500
+2 
+3 
+ 
+ 
+Tçng hîp 
+300 
+400 
+500 
+600 
+2100 
+2800 
+3500 
+4200 
+ 
+ 
+§iÖn tõ 
+ 
+ 
+600 
+1750 
+2100 
+2800 
+3500 
+4200 
+ 
+Chó thÝch: 
+• Khi dßng qu¸ t¶i b»ng 1,1 dßng chØnh ®Þnh ¸p t« m¸t kh«ng t¸c ®éng. 
+• Khi dßng qu¸ t¶i bõng 1,35 dßng chØnh ®Þnh ¸p t« m¸t t¸c ®éng kh«ng qu¸ 30 
+ph. 
+
+===PAGE 77===
+Tra cuu thiet bi dien 
+ 
+77
+ 
+ 
+B¶ng 1-54. CÇu ch× h¹ ¸p kiÓu ПР vµ ПП Liªn X« (cò ) chÕ t¹o 
+(b¶ng 2.22 trang 122 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+ 
+Lo¹i 
+Dßng ®iÖn ®Þnh møc (A)
+Gi¸ trÞ dßng ®iÖn c¾t giíi h¹n (kA) khi ®iÖn 
+¸p (V) 
+Cña 
+cÇu 
+ch¶y
+C¸c nÊc d©y 
+ch¶y 
+Dßng xoay chiÒu 
+Dßng mét chiÒu 
+220
+380
+500
+660 
+220 
+440 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+ПР-2 
+15 
+60 
+6, 10, 15 
+20, 25, 35, 45, 
+60 
+1,2 
+1,5
+0,8-
+8 
+1,8-
+4,5 
+7 
+3,5 
+- 
+- 
+1,2 
+1,5 
+- 
+- 
+ППT-10 
+D−íi 
+10 
+6, 10 
+1 
+- 
+- 
+- 
+1 
+- 
+ПП173900
+1000
+500, 630, 800, 
+1000 
+- 
+110
+64 
+- 
+100 
+60 
+ПPC 
+6 
+20 
+63 
+100 
+1, 2, 4, 6 
+10, 16, 20 
+25, 40, 63 
+80, 100 
+ 
+- 
+- 
+ 
+2 
+60 
+ 
+- 
+- 
+ 
+- 
+ 
+- 
+- 
+ 
+2 
+30 
+ПП21 
+16 
+63 
+100 
+160 
+250 
+400 
+10, 16 
+25, 40, 60 
+100 
+150 
+250 
+400 
+1,2 
+5,5 
+14 
+ 
+ 
+11 
+0,8-
+8 
+1,8-
+4,5 
+60-
+11 
+ 
+ 
+60-
+13 
+7 
+3,5 
+10 
+ 
+ 
+11 
+- 
+- 
+- 
+ 
+ 
+- 
+- 
+- 
+- 
+ 
+ 
+- 
+- 
+- 
+- 
+ 
+ 
+- 
+ПП22 
+63 
+25, 40, 63 
+30 
+30 
+- 
+- 
+- 
+- 
+
+===PAGE 78===
+Tra cuu thiet bi dien 
+ 
+78
+ПП26 
+63 
+160 
+630 
+25, 40, 50, 63, 
+100, 160, 250, 
+400, 630 
+- 
+3,2-
+30 
+- 
+- 
+- 
+- 
+ПП31 
+63 
+160 
+250 
+630 
+1000
+32, 40, 50, 63 
+50, 63, 80, 100, 
+125, 160 
+125, 160, 200, 
+250 
+200, 250, 320, 
+400, 500, 630 
+500, 630, 800, 
+1000 
+- 
+- 
+- 
+100 
+- 
+- 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+ПП41 
+250 
+400 
+630 
+100, 160, 250 
+320, 400 
+400, 630 
+- 
+- 
+- 
+25 
+- 
+25 
+ПП15 
+160 
+250 
+320 
+400 
+160 
+250 
+320 
+400 
+- 
+100
+- 
+- 
+- 
+- 
+ПП61 
+40 
+63 
+100 
+160 
+40 
+63 
+100 
+160 
+- 
+100
+- 
+- 
+- 
+- 
+ 
+B¶ng 1-55. CÇu ch× h¹ ¸p kiÓu èng 
+2
+P −
+Π
+ do liªn x« chÕ t¹o 
+(b¶ng 2-31, trang 644, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+Dßng ®iÖn 
+®Þnh møc cña 
+cÇu ch×, A 
+Dßng ®iÖn ®Þnh 
+møc cña d©y ch¶y, 
+A 
+Dßng ®iÖn c¾t giíi h¹n cña dßng xoay chiÒu 
+khi ®iÖn ¸p, A 
+220V 
+380V 
+500V 
+15 
+6, 10, 15 
+1200 
+8000 
+7000 
+60 
+15, 20, 25, 35, 45, 
+60 
+5500 
+4500 
+3500 
+100 
+60, 80, 100 
+11000 
+11000 
+10000 
+
+===PAGE 79===
+Tra cuu thiet bi dien 
+ 
+79
+200 
+100, 125, 160, 200
+11000 
+11000 
+10000 
+350 
+200, 225, 260, 300, 
+350 
+11000 
+13000 
+11000 
+600 
+350, 430, 500, 600
+15000 
+23000 
+20000 
+1000 
+600, 700, 850, 1000
+15000 
+20000 
+20000 
+ 
+B¶ng 1-56. Sè liÖu kü thuËt cña cÇu ch× ®iÖn ¸p thÊp kiÓu 
+H
+H
+va
+2
+H
+Π
+−
+Π
+  
+ 
+ do liªn x« 
+chÕ t¹o 
+(b¶ng 2-32, trang 644, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+KiÓu 
+Dßng ®iÖn ®Þnh møc, A 
+Dßng ®iÖn c¾t giíi h¹n, 
+kA 
+Cña cÇu ch× 
+Cña d©y ch¶y 
+H
+HΠ 
+40 
+6, 10, 15, 20, 30, 40
+- 
+100
+2
+H
+−
+−
+Π
+ 
+100 
+30, 40, 50, 60, 80, 
+100 
+50 
+250
+2
+H
+−
+−
+Π
+ 
+250 
+80, 100, 120, 150, 
+200, 250 
+40 
+400
+2
+H
+−
+−
+Π
+ 
+400 
+200, 250, 300, 400 
+25 
+600
+2
+H
+−
+−
+Π
+ 
+600 
+300, 400, 500, 600 
+25 
+ 
+B¶ng 1-57. CÇu ch× cao ¸p do Liªn X« chÕ t¹o 
+(b¶ng 2.25 trang 124 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+KiÓu 
+U®m (V) 
+I®m (A) 
+INmax (kA) 
+1 
+2 
+3 
+4 
+§Æt trong nhµ 
+ПК -3 
+ПК -6 
+ПК -10 
+ПК -20 
+ПК -35 
+3 
+6 
+10 
+20 
+35 
+30, 100, 200, 400 
+30, 75, 150, 300 
+30, 50, 100, 200 
+10 
+10, 20, 40 
+10 
+20 
+12 
+3 
+3,5 
+1 
+2 
+3 
+4 
+§Æt ngoµi trêi 
+
+===PAGE 80===
+Tra cuu thiet bi dien 
+ 
+80
+ПК -64 
+ПК -10H 
+ПК -20H 
+ПPH -35 
+ПCH -6 
+ПCH -10 
+ПCH -20 
+ПCH -35 
+ПCH -110 
+6 
+10 
+20 
+35 
+6 
+10 
+20 
+35 
+110 
+30 
+30 
+- 
+2 ®Õn 7,5 
+®Õn 100 
+®Õn 100 
+®Õn 100 
+®Õn 100 
+®Õn 50 
+20 
+12 
+- 
+5 
+5 
+6 
+6 
+6 
+4 
+ 
+B¶ng 1-58. Sè liÖu kü thuËt cña cÇu ch× ®iÖn ¸p cao lo¹i ПК, ПКН, ПКЭ ®Æt 
+trong nhµ do Liªn X« chÕ t¹o 
+(b¶ng 2-30, trang 643, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+U®m, 
+kV 
+3 
+6 
+10 
+35 
+Idm, A 
+30 
+100
+200
+40
+0 
+30
+75
+15
+0 
+30
+0 
+3
+0
+5
+0
+10
+0
+20
+0
+10
+20
+4
+0
+Ic¾t, kA 
+40 
+20 
+12 
+35 
+Sc¾t, 
+MVA 
+300 
+300 
+300 
+300 
+cat
+min
+cat
+I
+I
+ 
+Kh«ng 
+h¹n chÕ 
+1,3 
+Kh«ng 
+h¹n chÕ
+1,3 
+Kh«n
+g h¹n 
+chÕ 
+1,3 
+Kh«n
+g h¹n 
+chÕ 
+3 
+ 
+Chó thÝch: Dßng ®iÖn ®Þnh møc cña d©y ch¶y (A): 2; 3; 5; 7,5; 10; 15; 20; 30; 40; 
+50; 75; 100; 150; 200; 300; 400. 
+ 
+B¶ng 1-59. §iÖn trë vµ ®iÖn kh¸ng cña d©y ®ång trÇn 
+(b¶ng 2-33, trang 644, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+
+===PAGE 81===
+Tra cuu thiet bi dien 
+ 
+81
+Lo¹i d©y 
+M-6
+M-
+10 
+M-
+16 
+M-
+25 
+M-
+35 
+M-
+50 
+M-
+70 
+M-
+95
+M-
+120
+M-
+150
+M-
+185
+§iÖn trë, 
+Ω/km 
+3,06
+1,84
+1,20
+0,74
+0,54
+0,39
+0,28
+0,2
+0 
+0,1
+58
+0,1
+23
+0,10
+3 
+Kho¶ng c¸ch 
+trung b×nh 
+h×nh häc gi÷a 
+c¸c d©y dÉn, 
+mm 
+§iÖn kh¸ng, Ω/km 
+400 
+0,31
+7 
+0,35
+5 
+0,33
+3 
+0,31
+9 
+0,30
+8 
+0,29
+7 
+0,28
+3 
+0,2
+74
+- 
+- 
+- 
+600 
+0,39
+7 
+0,38
+1 
+0,38
+5 
+0,34
+5 
+0,33
+6 
+0,32
+5 
+0,30
+9 
+0,3
+00
+0,2
+92
+0,28
+7 
+0,28
+0 
+800 
+0,41
+5 
+0,39
+9 
+0,37
+7 
+0,36
+3 
+0,35
+2 
+0,34
+1 
+0,32
+7 
+0,3
+18
+0,3
+10
+0,30
+5 
+0,29
+8 
+1000 
+0,42
+9 
+0,41
+8 
+0,39
+1 
+0,37
+7 
+0,35
+6 
+0,35
+5 
+0,34
+1 
+0,3
+32
+0,3
+24
+0,31
+9 
+0,31
+3 
+1250 
+0,44
+3 
+0,42
+7 
+0,40
+5 
+0,39
+1 
+0,38
+0 
+0,36
+9 
+0,22
+5 
+0,3
+46
+0,3
+38
+0,33
+3 
+0,32
+7 
+1500 
+- 
+0,43
+8 
+0,41
+6 
+0,40
+2 
+0,39
+1 
+0,38
+0 
+0,36
+6 
+0,3
+57
+0,3
+49
+0,34
+4 
+0,33
+8 
+2000 
+- 
+0,45
+7 
+0,43
+5 
+0,42
+1 
+0,41
+0 
+0,39
+8 
+0,38
+5 
+0,3
+76
+0,3
+68
+0,36
+3 
+0,35
+7 
+2500 
+- 
+- 
+0,44
+9 
+0,43
+5 
+0,42
+0 
+0,41
+3 
+0,39
+9 
+0,3
+90
+0,3
+82
+0,37
+7 
+0,37
+1 
+3000 
+- 
+- 
+0,46
+0 
+0,44
+6 
+0,43
+5 
+0,42
+3 
+0,41
+0 
+0,4
+01
+0,3
+93
+0,38
+8 
+0,38
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-60. §iÖn trë vµ ®iÖn kh¸ng cña d©y nh«m trÇn 
+(b¶ng 2-34, trang 645, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+
+===PAGE 82===
+Tra cuu thiet bi dien 
+ 
+82
+thuËt) 
+ 
+Lo¹i d©y 
+A-
+6 
+A-
+10
+A-
+16
+A-
+25
+A-
+35
+A-
+50
+A-
+70
+A-
+95
+A-
+120
+A-
+150
+A-
+185
+§iÖn trë, Ω/km 
+5,2
+6 
+3,1
+6 
+1,9
+8 
+1,2
+8 
+0,9
+2 
+0,6
+4 
+0,4
+6 
+0,3
+4 
+0,2
+7 
+0,2
+1 
+0,1
+7 
+Kho¶ng c¸ch 
+trung b×nh h×nh 
+häc gi÷a c¸c d©y 
+dÉn, mm 
+§iÖn kh¸ng, Ω/km 
+600 
+- 
+- 
+0,3
+58
+0,3
+45
+0,3
+36
+0,3
+25
+0,3
+15
+0,3
+03
+0,2
+97
+0,2
+88
+0,2
+97 
+800 
+- 
+- 
+0,3
+77
+0,3
+63
+0,3
+52
+0,3
+41
+0,3
+31
+0,3
+19
+0,3
+13
+0,3
+05
+0,2
+98 
+1000 
+- 
+- 
+0,3
+91
+0,3
+77
+0,3
+66
+0,3
+55
+0,3
+45
+0,3
+34
+0,3
+27
+0,3
+19
+0,3
+11 
+1250 
+- 
+- 
+0,4
+05
+0,3
+91
+0,3
+80
+0,3
+69
+0,3
+59
+0,3
+47
+0,3
+41
+0,3
+33
+0,3
+28 
+1500 
+- 
+- 
+- 
+0,4
+02
+0,3
+91
+0,3
+80
+0,3
+70
+0,3
+58
+0,3
+52
+0,3
+44
+0,3
+39 
+2000 
+- 
+- 
+- 
+0,4
+21
+0,4
+10
+0,3
+98
+0,3
+88
+0,3
+77
+0,3
+71
+0,3
+63
+0,3
+55 
+ 
+B¶ng 1-61. §iÖn trë vµ ®iÖn kh¸ng cña d©y nh«m lâi thÐp 
+(b¶ng 2-35,  trang 645, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ 
+kü thuËt) 
+ 
+Lo¹i d©y 
+AC
+-10
+AC
+-16
+AC
+-25
+AC
+-35
+AC
+-50
+AC
+-70
+AC
+-95
+AC-
+120 
+AC-
+150 
+AC-
+185 
+§iÖn trë, Ω/km 
+3,1
+2 
+2,0
+6 
+1,3
+8 
+0,8
+5 
+0,6
+5 
+0,4
+6 
+0,3
+3 
+0,27
+0,21
+0,17
+Kho¶ng c¸ch 
+trung b×nh h×nh 
+häc gi÷a c¸c d©y 
+dÉn 
+§iÖn kh¸ng, Ω/km 
+
+===PAGE 83===
+Tra cuu thiet bi dien 
+ 
+83
+2000 
+- 
+- 
+- 
+0,4
+03
+0,3
+92
+0,3
+82
+0,3
+71
+0,36
+5 
+0,358
+- 
+2500 
+- 
+- 
+- 
+0,4
+17
+0,4
+06
+0,3
+96
+0,3
+85
+0,37
+9 
+0,372
+- 
+3000 
+- 
+- 
+- 
+0,4
+29
+0,4
+18
+0,4
+08
+0,3
+97
+0,39
+1 
+0,384 0,377
+ 
+B¶ng 1-62. §iÖn trë vµ ®iÖn kh¸ng cña d©y dÉn vµ c¸p lâi ®ång vµ nh«m, ®iÖn 
+¸p ®Õn 500V, Ω/km 
+(b¶ng 2-36, trang 645, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+TiÕt 
+diÖn 
+mm2 
+ro 
+xo 
+TiÕt 
+diÖn 
+mm2 
+ro 
+xo 
+Nh«
+m 
+§ång
+D©y 
+®Æt 
+hë 
+D©y 
+®Æt 
+trong 
+èng 
+hay 
+c¸p 
+Nh«m
+§ång
+D©y 
+®Æt hë
+D©y 
+®Æt 
+trong 
+èng 
+hay 
+c¸p 
+1,5 
+22,2
+13,35
+- 
+0,10 
+50 
+0,67 
+0,40 
+0,25 
+0,06 
+2,5 
+13,3
+8,0 
+- 
+0,09 
+70 
+0,48 
+0,29 
+0,24 
+0,06 
+4 
+8,35
+5,0 
+0,33
+0,09 
+95 
+0,35 
+0,21 
+0,23 
+0,06 
+6 
+5,55
+3,33
+0,32
+0,09 
+120 
+0,28 
+0,17 
+0,22 
+0,06 
+10 
+3,33
+2,0 
+0,31
+0,07 
+150 
+0,22 
+0,13 
+0,21 
+0,06 
+16 
+2,08
+1,25
+0,29
+0,07 
+185 
+0,18 
+0,11 
+0,21 
+0,06 
+25 
+1,33
+0,80
+0,27
+0,07 
+240 
+- 
+0,08 
+0,20 
+- 
+35 
+0,95
+0,57
+0,26
+0,06 
+300 
+0,12 
+0,07 
+0,19 
+0,06 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 84===
+Tra cuu thiet bi dien 
+ 
+84
+ 
+B¶ng 1-63. §iÖn kh¸ng cña c¸p ®iÖn ba lâi, d©y dÉn cã bäc c¸ch ®iÖn m¾c trªn 
+sø hoÆc puly, Ω/km 
+(b¶ng 2-37, trang 646, Cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+TiÕt diÖn 
+mm2 
+C¸p ®iÖn ba lâi b»ng ®ång 
+D©y dÉn bäc c¸ch 
+®iÖn 
+<1kV 
+3kV 
+6kV 
+10kV 
+Trªn puly
+Trªn sø 
+1,5 
+- 
+- 
+- 
+- 
+0,28 
+0,32 
+2,5 
+- 
+- 
+- 
+- 
+0,26 
+0,30 
+4 
+0,095 
+0,111 
+- 
+- 
+0,25 
+0,29 
+6 
+0,090 
+0,104 
+- 
+- 
+0,23 
+0,28 
+10 
+0,073 
+0,0825 
+0,11 
+0,122 
+0,22 
+0,26 
+16 
+0,0675 
+0,0757 
+0,102 
+0,113 
+0,22 
+0,24 
+25 
+0,0662 
+0,0714 
+0,091 
+0,099 
+0,20 
+0,24 
+35 
+0,0637 
+0,0688 
+0,087 
+0,095 
+0,19 
+0,24 
+50 
+0,0625 
+0,0670 
+0,083 
+0,09 
+0,19 
+0,23 
+70 
+0,0612 
+0,0650 
+0,08 
+0,086 
+0,19 
+0,23 
+95 
+0,0602 
+0,0636 
+0,078 
+0,083 
+0,18 
+0,23 
+120 
+0,0602 
+0,0626 
+0,076 
+0,081 
+0,18 
+0,22 
+150 
+0,0596 
+0,0610 
+0,074 
+0,079 
+- 
+- 
+185 
+0,0596 
+0,0605 
+0,073 
+0,077 
+- 
+- 
+210 
+0,0587 
+0,0595 
+0,071 
+0,075 
+- 
+- 
+ 
+B¶ng 1-64. §iÖn trë vµ ®iÖn kh¸ng cña thanh c¸i ph¼ng (dÑt) 
+(b¶ng 2-40, trang 647, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+KÝch th−íc, mm 
+r0  khi ë 65o C, 
+mΩ/m 
+xo (®ång vµ nh«m), mΩ/m 
+§ång 
+Nh«m 
+Khi kho¶ng c¸ch trung b×nh h×nh häc, 
+mm 
+100 
+150 
+200 
+300 
+
+===PAGE 85===
+Tra cuu thiet bi dien 
+ 
+85
+25x3 
+0,268 
+0,475 
+0,179 
+0,200 
+0,295 
+0,244 
+30x3 
+0,223 
+0,394 
+0,163 
+0,189 
+0,206 
+0,235 
+30x4 
+0,167 
+0,296 
+0,163 
+0,189 
+0,206 
+0,235 
+40x4 
+0,125 
+0,222 
+0,145 
+0,170 
+0,189 
+0,214 
+40x5 
+0,100 
+0,177 
+0,145 
+0,170 
+0,189 
+0,214 
+50x5 
+0,080 
+0,142 
+0,137 
+0,156 
+0,180 
+0,200 
+50x6 
+0,067 
+0,118 
+0,127 
+0,156 
+0,180 
+0,200 
+60x6 
+0,056 
+0,099 
+0,119 
+0,145 
+0,163 
+0,189 
+60x8 
+0,042 
+0,074 
+0,119 
+0,145 
+0,163 
+0,189 
+80x8 
+0,031 
+0.055 
+0,102 
+0,126 
+0,145 
+0,179 
+80x10 
+0,025 
+0,044 
+0,102 
+0,126 
+0,145 
+0,170 
+100x10 
+0,020 
+0,035 
+0,090 
+0,113 
+0,1433
+0,157 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-65. §iÖn trë ®iÖn kh¸ng cña m¸y biÕn ¸p h¹ ¸p d−íi 1000 kVA 
+(b¶ng 2-41, trang 648, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+C«n
+g 
+suÊt 
+®Þn
+h 
+møc
+, 
+kV
+A 
+§iÖ
+n ¸p 
+s¬ 
+cÊp, 
+kV 
+§iÖn 
+¸p thø 
+cÊp,  
+kV 
+U-
+N%
+x,mΩ
+r, mΩ
+C«ng 
+suÊt 
+®Þnh 
+møc, 
+kVA
+§iÖ
+n ¸p 
+s¬ 
+cÊp, 
+kV
+§iÖn 
+¸p thø 
+cÊp, 
+kV 
+UN%
+x, 
+mΩ 
+r, mΩ
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+
+===PAGE 86===
+Tra cuu thiet bi dien 
+ 
+86
+10*
+6 
+0,400
+5,5
+698 
+536 
+250 
+10 
+0,690
+4,7 
+83,5 
+32 
+ 
+ 
+0,230
+ 
+224 
+172 
+ 
+35 
+0,230
+6,8 
+13,9 
+3,58 
+20*
+6 
+0,400
+ 
+364 
+240 
+ 
+ 
+0,400
+ 
+42,4 
+10,75
+ 
+ 
+0,230
+ 
+123 
+80 
+ 
+ 
+0,690
+ 
+125,5
+32 
+ 
+10 
+0,400
+ 
+369 
+240 
+320 
+6 
+0,525
+5,5 
+44 
+16,8 
+ 
+ 
+0,230
+ 
+123 
+80 
+ 
+ 
+0,400
+ 
+26 
+9,7 
+25 
+6-10
+0,400
+4,7
+244 
+176 
+ 
+ 
+0,230
+ 
+8,4 
+3,1 
+ 
+ 
+0,230
+ 
+80,5 
+58 
+ 
+10 
+0,525
+ 
+44,5 
+16,7 
+40
+6 
+0,400
+ 
+52,5 
+33 
+ 
+ 
+0,400
+ 
+25,8 
+9,7 
+ 
+ 
+0,230
+ 
+159 
+100 
+ 
+ 
+0,230
+ 
+8,55 
+3,2 
+ 
+10 
+0,400
+ 
+52,5 
+33 
+ 
+35 
+0,525
+6,5 
+53,5 
+16,3 
+ 
+ 
+0,230
+ 
+159 
+100 
+ 
+ 
+0,400
+ 
+31 
+9,7 
+50*
+6 
+0,400
+5,5
+162 
+81 
+ 
+ 
+0,230
+ 
+10,2 
+3,2 
+ 
+ 
+0,230
+ 
+50,6 
+28 
+400 
+10 
+0,230
+4,5 
+5,6 
+1,95 
+ 
+10 
+0,400
+ 
+152 
+84 
+ 
+ 
+0,400
+ 
+17 
+5,9 
+ 
+ 
+0,230
+ 
+50,6 
+28 
+ 
+ 
+0,690
+ 
+50,6 
+17,6 
+63 
+6-10
+0,400
+4,7
+39,2 
+19,6 
+ 
+35 
+0,230
+6,5 
+8,4 
+1,95 
+ 
+ 
+0,230
+ 
+109,5
+59,4 
+ 
+ 
+0,400
+ 
+25,4 
+5,9 
+ 
+20 
+0,400
+5,3
+39,9 
+19,6 
+ 
+ 
+0,690
+ 
+75,4 
+17,6 
+ 
+ 
+0,230
+ 
+121,4
+59,4 
+560 
+10 
+0,525
+5,5 
+25,6 
+8,3 
+100
+* 
+10 
+0,400
+5,5
+78,5 
+38 
+ 
+ 
+0,400
+ 
+14,9 
+4,8 
+ 
+ 
+0,230
+ 
+26,8 
+13 
+ 
+ 
+0,230
+ 
+4,9 
+1,58 
+ 
+35 
+0,400
+6,5
+96 
+38 
+ 
+35 
+0,525
+6,5 
+30,9 
+8,3 
+ 
+ 
+0,230
+ 
+32,8 
+13 
+ 
+ 
+0,400
+ 
+17,9 
+4,8 
+ 
+6 
+0,400
+4,7
+21,7 
+12 
+ 
+ 
+0,230
+ 
+5,9 
+1,58 
+ 
+ 
+0,230
+ 
+56,6 
+63,3 
+630 
+10 
+0,230
+5,5 
+4,5 
+1,13 
+100
+10 
+0,400
+4,7
+21.7 
+12 
+ 
+ 
+0,400
+ 
+13,6 
+3,93 
+ 
+ 
+0,230
+ 
+65,5 
+36,3 
+ 
+ 
+0,690
+ 
+40,4 
+10,2 
+ 
+35 
+0,400
+6,8
+33,9 
+12 
+ 
+ 
+3,150
+ 
+858 
+213 
+ 
+ 
+0,230
+ 
+105 
+36,3 
+ 
+20 
+0,400
+6,5 
+16,2 
+3,07 
+160
+6-10
+0,400
+4,7
+14,3 
+5,94 
+ 
+ 
+0,690
+ 
+48,5 
+9,11 
+ 
+ 
+0,230
+ 
+43,4 
+18,0 
+ 
+ 
+11,00
+ 
+1225
+0 
+2310
+ 
+ 
+0,690
+ 
+129,5
+53,5 
+ 
+35 
+0,400
+6,5 
+16,2 
+3,07 
+
+===PAGE 87===
+Tra cuu thiet bi dien 
+ 
+87
+ 
+35 
+0,230
+6,8
+21,6 
+5,94 
+ 
+ 
+0,690
+ 
+48,5 
+9,11 
+ 
+ 
+0,400
+ 
+65,5 
+18,0 
+750 
+10 
+0,525
+5,5 
+18,7 
+5,84 
+ 
+ 
+0,690
+ 
+195 
+53,4 
+ 
+ 
+0,400
+ 
+10,8 
+3,4 
+180
+* 
+6 
+0,525
+5,5
+77 
+34 
+1000
+10 
+0,525
+ 
+14,6 
+4,14 
+ 
+ 
+0,400
+ 
+45,2 
+20 
+ 
+ 
+0,400
+ 
+8,5 
+2,14 
+ 
+ 
+0,230
+ 
+15,1 
+6,7 
+ 
+35 
+0,525
+6,5 
+17,4 
+4,14 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+11 
+12 
+ 
+10 
+0,525
+ 
+77 
+35 
+ 
+ 
+0,400
+ 
+10,15
+1,11 
+ 
+ 
+0,400
+ 
+44 
+20 
+1000
+6-
+10 
+0,400
+5,5 
+8,56 
+1,95 
+ 
+ 
+0,230
+ 
+14,5 
+6,7 
+ 
+ 
+0,690
+ 
+25,5 
+5,8 
+ 
+35 
+0,525
+6,5
+93,5 
+35 
+ 
+ 
+3,150
+ 
+532,5
+121 
+ 
+ 
+0,400
+ 
+53,4 
+20 
+ 
+ 
+6,300
+ 
+2140
+484 
+ 
+ 
+0,230
+ 
+17,8 
+6,7 
+ 
+35 
+0,400
+6,5 
+10,4 
+1,95 
+250
+* 
+10 
+0,230
+4,7
+9,3 
+3,52 
+ 
+ 
+0,690
+ 
+30,3 
+5,8 
+ 
+ 
+0,400
+ 
+28,2 
+10,75
+ 
+ 
+3,150
+ 
+2510
+121 
+ 
+Chó thÝch: 
+- DÊu * chØ c¸c MBA kiÓu cò. 
+- TrÞ sè ®iÖn trë ®iÖn kh¸ng ®−îc qui vÒ ®Þªn ¸p thÊp. 
+ 
+B¶ng 1-66. §iÖn trë vµ ®iÖn kh¸ng cña cuén d©y b¶o vÖ qu¸ dßng ®iÖn cña ¸pt«m¸t 
+(b¶ng 2-42, trang 649, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü thuËt) 
+ 
+Dßng ®iÖn ®Þnh 
+møc 
+ cña cuén d©y (A) 
+50
+70 
+100 
+140 
+200 
+400 
+600 
+x (m Ω) 
+2,7
+1,3 
+0,86 
+0,55 
+0,28 
+0,1 
+0,094
+r (m Ω) ë nhiÖt ®é 
+65oC 
+5,5
+2,35 
+1,30 
+0,74 
+0,36 
+0,15 
+0,12 
+ 
+B¶ng 1-67. §iÖn trë tiÕp xóc cña cÇu dao vµ ¸pt«m¸t 
+
+===PAGE 88===
+Tra cuu thiet bi dien 
+ 
+88
+(b¶ng 2-43, trang 649, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Dßng ®iÖn ®Þnh 
+møc, A 
+50 
+70 
+100 
+140 
+200 
+400 
+600 
+1000
+¸pt«m¸t 
+1,3 
+1,0 
+0,75 
+0,65 
+0,6 
+0,4 
+0,25
+- 
+CÇu dao 
+- 
+- 
+0,5 
+- 
+0,4 
+0,2 
+0,15
+0,08
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-68. C¸p nh«m vµ ®ång h¹ ¸p c¸ch ®iÖn PVC do h·ng LENS chÕ t¹o 
+(b¶ng 4.22-23 trang 246-249 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 
+®Õn 500 kV cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+F, mm2
+§−êng kÝnh, mm 
+Träng 
+l−îng 1 
+§iÖn trë 
+d©y dÉn, 
+Icp (A) 
+lâi 
+vá 
+Trong 
+Ngoµi 
+
+===PAGE 89===
+Tra cuu thiet bi dien 
+ 
+89
+Min 
+Max 
+km ®−êng 
+d©y 
+kg/km 
+km
+/
+Ω
+ë 
+200C 
+nhµ
+trêi
+C¸p nh«m 2 lâi 
+2 x 16 
+2 x 25 
+2 x 35 
+4,5 
+5,7 
+6,6 
+14,5 
+17,5 
+19,5 
+18,5 
+22,0 
+24,5 
+352 
+494 
+626 
+1,91 
+1,20 
+0,868 
+104 
+133 
+160 
+91 
+108 
+135 
+C¸p nh«m 3 lâi 
+3 G 16 
+3 G 26 
+3 G 35 
+3 G 50 
+3 G 70 
+3 G 95 
+3 G 120 
+3 G 150 
+3 G 185 
+3 G 240 
+3 G 300 
+4,5 
+5,7 
+6,6 
+8,8 
+10,2 
+11,9 
+13,8 
+15,2 
+17,0 
+19,1 
+21,4 
+15,5 
+19,0 
+21,0 
+24,5 
+28,5 
+32,5 
+36,0 
+40,0 
+44,5 
+50,5 
+56,0 
+19,5 
+23,5 
+26,0 
+29,0 
+34,0 
+38,5 
+42,5 
+47,5 
+53,0 
+59,5 
+66,0 
+388 
+558 
+690 
+742 
+1380 
+1293 
+1574 
+1912 
+2355 
+3186 
+5203 
+1,91 
+1,20 
+0,868 
+0,641 
+0,443 
+0,320 
+0,253 
+0,206 
+0,164 
+0,125 
+0,100 
+87 
+111 
+134 
+160 
+197 
+234 
+266 
+300 
+337 
+388 
+440 
+77 
+97 
+120 
+146 
+187 
+227 
+263 
+304 
+347 
+409 
+471 
+C¸p nh«m 3 lâi + trung tÝnh 
+3 x 70 + 
+50 
+3 x 95 + 
+50 
+3 x 120 + 
+70 
+3 x 150 + 
+70 
+3 x 240 + 
+95 
+9,75/8,
+10 
+11,20/8
+,10 
+12,60/9
+,75 
+15,20/9
+,75 
+18,00/1
+1,2 
+31,1 
+34,7 
+38,9 
+42,6 
+53,2 
+36,2 
+40,6 
+45,4 
+49,5 
+61,5 
+1635 
+1579 
+1917 
+2320 
+3863 
+0,443/0,6
+41 
+0,320/0,6
+41 
+0,253/0,4
+43 
+0,206/0,4
+43 
+0,125/0,3
+20 
+197 
+234 
+266 
+300 
+388 
+187 
+227 
+263 
+304 
+409 
+C¸p ®ång 2 lâi 
+
+===PAGE 90===
+Tra cuu thiet bi dien 
+ 
+90
+2 x 1,5 
+2 x 2,5 
+2 x 4 
+2x 6 
+2 x 10 
+2 x 16 
+2 x 25 
+2 x 35 
+1,4 
+1,8 
+2,25 
+2,9 
+3,8 
+4,8 
+6,0 
+7,3 
+8,8 
+9,6 
+10,5 
+11,5 
+13,0 
+14,5 
+17,5 
+19,5 
+10,5 
+11,5 
+13,0 
+14,0 
+16,0 
+18,5 
+22,0 
+24,5 
+127 
+155 
+211 
+285 
+390 
+535 
+830 
+1105 
+12,1 
+7,41 
+4,61 
+3,08 
+1,83 
+1,15 
+0,727 
+0,524 
+37 
+48 
+63 
+80 
+104 
+136 
+173 
+208 
+26 
+36 
+49 
+63 
+86 
+115 
+149 
+185 
+C¸p ®ång 3 lâi + trung tÝnh 
+3 x 35 + 
+25 
+3 x 50 + 
+35 
+3 x 70 + 
+35 
+3 x 70 + 
+50 
+3 x 95 + 
+50 
+3 x 120 + 
+70 
+3 x 150 + 
+70 
+3 x 185 + 
+70 
+3 x 240 + 
+95 
+7,1/6,0 
+8,4/7,1 
+10/7,1 
+10/8,4 
+11,1/8,
+4 
+12,6/10
+14,0/10
+15,6/10
+17,9/11
+/1 
+24,6 
+26,6 
+31,1 
+31,1 
+34,7 
+38,9 
+42,6 
+47,1 
+53,2 
+27,3 
+31,1 
+36,2 
+36,2 
+40,6 
+45,4 
+49,5 
+54,4 
+61,5 
+1680 
+2225 
+2985 
+3120 
+3910 
+5090 
+5055 
+7400 
+9600 
+0,524/0,7
+27 
+0,3987/0,
+524 
+0,268/0,5
+24 
+0,268/0,3
+87 
+0,193/0,3
+87 
+0,153/0,2
+68 
+0,124/0,2
+68 
+0,991/0,2
+68 
+0,0754/0,
+193 
+174 
+206 
+254 
+254 
+301 
+343 
+397 
+434 
+501 
+158 
+192 
+246 
+246 
+298 
+346 
+395 
+450 
+538 
+ 
+B¶ng 1-69. Dßng ®iÖn phô t¶i cho phÐp cña d©y dÉn kh«ng bäc (d©y trÇn), A 
+(phô lôc VI.1 trang 309, thiÕt kÕ cÊp ®iÖn, cña Ng« Hång Quang vµ Vò V¨n TÈm, 
+NXB khoa häc vµ kü thuËt Hµ néi - 1998) 
+ 
+D©y ®ång 
+D©y nh«m 
+D©y nh«m lâi thÐp 
+TiÕt 
+diÖn 
+Dßng ®iÖn cho 
+phÐp, A 
+TiÕt 
+diÖn 
+Dßng ®iÖn cho phÐp, 
+A 
+Mn hiÖu 
+d©y dÉn
+Dßng ®iÖn 
+cho phÐp 
+
+===PAGE 91===
+Tra cuu thiet bi dien 
+ 
+91
+mm2 
+§Æt 
+ngoµi 
+trêi 
+§Æt 
+trong 
+nhµ 
+mm2
+§Æt ngoµi 
+trêi 
+§Æt trong 
+nhµ 
+khi ®Æt 
+ngoµi trêi, 
+A 
+4 
+50 
+25 
+10 
+75 
+50 
+AC-16 
+105 
+6 
+70 
+35 
+16 
+105 
+80 
+AC-25 
+135 
+10 
+95 
+60 
+25 
+135 
+110 
+AC-35 
+170 
+16 
+130 
+100 
+35 
+170 
+135 
+AC-50 
+220 
+25 
+180 
+140 
+50 
+215 
+170 
+AC-70 
+275 
+35 
+220 
+175 
+70 
+265 
+215 
+AC-95 
+335 
+50 
+270 
+220 
+95 
+325 
+260 
+AC-120
+380 
+70 
+340 
+280 
+120 
+375 
+310 
+AC-150
+445 
+95 
+415 
+340 
+150 
+440 
+370 
+AC-185
+515 
+120 
+485 
+405 
+185 
+500 
+425 
+AC-240
+610 
+ 
+ 
+ 
+240 
+610 
+ 
+AC-300
+700 
+ 
+ 
+ 
+ 
+ 
+ 
+AC-400
+800 
+ 
+ 
+ 
+ 
+ 
+ 
+ACY-
+300 
+710 
+ 
+ 
+ 
+ 
+ 
+ 
+ACY-
+400 
+865 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 92===
+Tra cuu thiet bi dien 
+ 
+92
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-70. Dßng ®iÖn phô t¶i l©u dµi cho phÐp cña thanh dÉn b»ng ®ång vµ 
+nh«m (ë nhiÖt ®é tiªu chuÈn m«i tr−êng xung quanh lµ +250 C) 
+(b¶ng 2-56, trang 655, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+KÝch 
+th−íc, 
+mm2 
+TiÕt 
+diÖn 
+cña 
+mét 
+thanh, 
+mm2 
+Khèi l−îng, 
+kg/m 
+Dßng ®iÖn cho phÐp, A 
+ 
+§ång
+ 
+Nh«m
+Mçi pha mét 
+thanh 
+Mçi pha 
+ghÐp hai 
+thanh 
+Mçi pha 
+ghÐp ba 
+thanh 
+§ång
+Nh«m
+§ång
+Nh«
+m 
+§ång
+Nh«
+m 
+
+===PAGE 93===
+Tra cuu thiet bi dien 
+ 
+93
+25 x3 
+30 x3 
+30 x4 
+40 x4 
+40 x5 
+50 x5 
+50 x6 
+60 x5 
+60 x6 
+60 x8 
+60 x10 
+80 x6 
+80 x8 
+80 x10 
+100 x6 
+100 x8 
+100 x10 
+120 x8 
+120 x10
+75 
+90 
+120 
+160 
+200 
+250 
+300 
+300 
+360 
+480 
+600 
+480 
+640 
+800 
+600 
+800 
+1000 
+960 
+1200 
+0,668 
+0,800 
+1, 066 
+1,424 
+1,780 
+2,225 
+2,676 
+2,670 
+3,204 
+4,272 
+5,340 
+4,272 
+5,698 
+7,120 
+5,340 
+7,120 
+8,900 
+8,460 
+10,650
+0,203 
+0,234 
+0,324 
+0,432 
+0,540 
+0,675 
+0,810 
+0,810 
+0,972 
+1,295 
+1,620 
+1,295 
+1,728 
+2,160 
+1,620 
+2,160 
+2,700 
+2,600 
+3,240
+340 
+405 
+475 
+625 
+700 
+860 
+955 
+1025 
+1125 
+1320 
+1475 
+1480 
+1690 
+1900 
+1810 
+2080 
+2310 
+2400 
+2650
+265 
+305 
+365 
+480 
+540 
+665 
+740 
+705 
+870 
+1025 
+1155 
+1150 
+1320 
+1480 
+1425 
+1625 
+1820 
+1900 
+2070 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1740 
+2160 
+2560 
+2110 
+2620 
+3100 
+2470 
+3060 
+3610 
+3400 
+4100
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1350 
+1680 
+2010 
+1630 
+2040 
+2410 
+1935 
+2390 
+2860 
+2650 
+3200
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+2240 
+2790 
+3300 
+2720 
+3370 
+3990 
+3170 
+3930 
+4650 
+4340 
+5200
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1710 
+2180 
+2650 
+2100 
+2620 
+3100 
+2500 
+3050 
+3640 
+3380 
+4100
+ 
+ 
+B¶ng 1-71. Thanh dÉn nh«m h×nh m¸ng cã quÐt s¬n 
+(b¶ng 7.3 trang 363 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+kÝch th−íc 
+TiÕt 
+diÖn 
+mét 
+thanh, 
+mm2 
+M« men chèng uèn cña tiÕt 
+diÖn, cm3 
+Dßng 
+®iÖn 
+phô 
+t¶i, A
+h 
+b 
+c 
+r 
+Mét thanh 
+Hai 
+thanh 
+dÉn 
+ghÐp 
+®èi víi 
+trôc y0-
+y0, Wy 
+®èi víi 
+trôc x-
+x1, Wx 
+®èi víi 
+trôc y-
+y, Wy 
+
+===PAGE 94===
+Tra cuu thiet bi dien 
+ 
+94
+75 
+100 
+100 
+125 
+150 
+175 
+200 
+200 
+225 
+250 
+35 
+45 
+45 
+55 
+65 
+80 
+90 
+90 
+105 
+115 
+5,5 
+4,5 
+6,0 
+6,5 
+7,0 
+8,0 
+10 
+12 
+12,5 
+12,5 
+6 
+8 
+8 
+10 
+10 
+12 
+14 
+16 
+16 
+16 
+695 
+775 
+1010 
+1370 
+1785 
+2440 
+3435 
+4040 
+4880 
+5450 
+14,1 
+22,2 
+27 
+46,4 
+71 
+122 
+193 
+225 
+307 
+360 
+3,17 
+4,15 
+5,9 
+9,5 
+14,7 
+25 
+40 
+46,5 
+66,5 
+81 
+30,1 
+18,6 
+58 
+98,5 
+167 
+250 
+422 
+490 
+645 
+824 
+2670 
+2820 
+3500 
+4640 
+5650 
+6430 
+7550 
+8860 
+10300
+10800
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-72. Thanh dÉn b»ng ®ång trßn, icp ë nhiÖt ®é m«i tr−êng 350C vµ nhiÖt 
+®é thanh dÉn lµ 650C 
+(b¶ng 7.3 trang 364 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+§−êng kÝnh, 
+mm 
+TiÕt diÖn, 
+mm2 
+Träng 
+l−îng, kg/m
+VËt liÖu 
+Dßng mét chiÒu theo A vµ 
+xoay chiÒu d−íi 60 Hz 
+®−îc s¬n 
+®Ó trÇn 
+
+===PAGE 95===
+Tra cuu thiet bi dien 
+ 
+95
+5 
+8 
+10 
+16 
+20 
+32 
+50 
+19,6 
+50,3 
+78,5 
+210 
+314 
+804 
+1960 
+0,175 
+0,447 
+0,699 
+1,79 
+2,80 
+7,16 
+17,50 
+E-Cu F37 
+E-Cu F37 
+E-Cu F37 
+E-Cu F30 
+E-Cu F30 
+E-Cu F30 
+E-Cu F30 
+95 
+179 
+243 
+464 
+629 
+1160 
+1930 
+85 
+159 
+213 
+401 
+439 
+976 
+1610 
+ 
+B¶ng 1-73. Thanh dÉn nh«m m¹ ®ång, trßn, ®Æt trong nhµ, nhiÖt ®é m«i tr−êng 
+350C vµ nhiÖt ®é thanh dÉn lµ 650C 
+(b¶ng 7.4 trang 364 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+§−êng kÝnh, 
+mm 
+TiÕt diÖn, mm2
+Träng l−îng, 
+kg/m 
+Dßng mét chiÒu theo A mét 
+chiÒu vµ xoay chiÒu d−íi 60Hz 
+®−îc s¬n 
+®Ó trÇn 
+5 
+8 
+10 
+16 
+20 
+32 
+50 
+19,6 
+50,3 
+78,5 
+210 
+314 
+804 
+1960 
+0,0713 
+0,182 
+0,285 
+0,730 
+1,14 
+2,92 
+7,13 
+78 
+148 
+201 
+386 
+525 
+1000 
+1750 
+70 
+132 
+177 
+335 
+452 
+850 
+1500 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 96===
+Tra cuu thiet bi dien 
+ 
+96
+B¶ng 1-74. Thanh dÉn ®ång h×nh vµnh kh¨n, nhiÖt ®é m«i tr−êng 350C vµ nhiÖt 
+®é thanh dÉn lµ 650C 
+(b¶ng 7.5 trang 364 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+ 
+§−êng 
+kÝnh 
+ngoµi 
+(mm) 
+ 
+ChiÒu 
+dµy 
+(mm) 
+ 
+TiÕt 
+diÖn 
+(mm2)
+ 
+Träng 
+l−îng 
+(kg/m)
+ 
+ 
+VËt 
+liÖu 
+Dßng mét chiÒu 
+theo A 
+Dßng mét chiÒu 
+theo A 
+Mét chiÒu vµ xoay chiÒu d−íi 60Hz
+Trong nhµ 
+Ngoµi nhµ 
+®−îc 
+s¬n 
+®Ó trÇn
+®−îc 
+s¬n 
+®Ó trÇn
+
+===PAGE 97===
+Tra cuu thiet bi dien 
+ 
+97
+20 
+ 
+ 
+ 
+ 
+32 
+ 
+ 
+ 
+ 
+40 
+ 
+ 
+ 
+ 
+50 
+ 
+ 
+ 
+ 
+63 
+ 
+ 
+ 
+ 
+80 
+ 
+ 
+ 
+ 
+100 
+2 
+3 
+4 
+5 
+6 
+2 
+3 
+4 
+5 
+6 
+2 
+3 
+4 
+5 
+6 
+3 
+4 
+5 
+6 
+8 
+3 
+4 
+5 
+6 
+8 
+3 
+4 
+5 
+6 
+8 
+3 
+4 
+5 
+6 
+8 
+113 
+160 
+201 
+236 
+264 
+188 
+273 
+352 
+424 
+490 
+239 
+349 
+452 
+550 
+461 
+443 
+578 
+707 
+829 
+1060 
+565 
+741 
+911 
+1070 
+1380 
+726 
+955 
+1180 
+1400 
+1810 
+914 
+1210 
+1490 
+1770 
+2310 
+1,01 
+1,43 
+1,79 
+2,10 
+2,35 
+1,68 
+2,44 
+3,14 
+3,78 
+4,37 
+2,13 
+3,11 
+4,04 
+4,90 
+5,72 
+3,95 
+5,16 
+6,31 
+7,40 
+9,42 
+5,04 
+6,61 
+8,13 
+9,58 
+12,3 
+6,47 
+8,52 
+10,5 
+12,4 
+16,1 
+8,15 
+10,8 
+13,3 
+15,8 
+20,6 
+E-Cu 
+F37 
+E-Cu 
+F37 
+E-Cu 
+F30 
+E-Cu 
+F30 
+E-Cu 
+F25 
+E-Cu 
+F37 
+E-Cu 
+F37 
+E-Cu 
+F30 
+E-Cu 
+F30 
+E-Cu 
+F25 
+E-Cu 
+F37 
+E-Cu 
+F37 
+E-Cu 
+F30 
+E-Cu 
+F30 
+E-Cu 
+F25 
+E-Cu 
+F37 
+E-Cu 
+F30 
+E-Cu 
+F30 
+E-Cu 
+F25 
+E-Cu 
+F25 
+384 
+457 
+512 
+554 
+591 
+602 
+725 
+821 
+900 
+973 
+744 
+899 
+1020 
+1130 
+1220 
+1120 
+1270 
+1410 
+1530 
+1700 
+1390 
+1590 
+1760 
+1920 
+2150 
+1750 
+2010 
+2230 
+2430 
+2730 
+2170 
+2490 
+2760 
+3020 
+3410 
+329 
+392 
+438 
+475 
+506 
+508 
+611 
+693 
+760 
+821 
+624 
+753 
+857 
+944 
+1020 
+928 
+1060 
+1170 
+1270 
+1420 
+1150 
+1320 
+1460 
+1590 
+1780 
+1440 
+1650 
+1820 
+1990 
+2240 
+1770 
+2030 
+2250 
+2460 
+2780 
+460 
+548 
+613 
+664 
+708 
+679 
+818 
+927 
+1020 
+1100 
+816 
+986 
+1120 
+1240 
+1340 
+1190 
+1360 
+1500 
+1630 
+1820 
+1440 
+1650 
+1820 
+1990 
+2230 
+1760 
+2020 
+2230 
+2440 
+2740 
+2120 
+2430 
+2700 
+2950 
+3330 
+449 
+535 
+599 
+648 
+691 
+660 
+794 
+900 
+987 
+1070 
+790 
+955 
+1090 
+1200 
+1300 
+1150 
+1310 
+1450 
+1570 
+1750 
+1390 
+1590 
+1750 
+1910 
+2140 
+1690 
+1930 
+2140 
+2340 
+2630 
+2020 
+2320 
+2580 
+2820 
+3180 
+
+===PAGE 98===
+Tra cuu thiet bi dien 
+ 
+98
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-75. M« men chèng uèn cña c¸c lo¹i thanh dÉn  
+(b¶ng 7.6 trang 366 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Thanh ch÷ nhËt 
+Thanh ch÷ nhËt 
+rçng 
+Thanh trßn
+Thanh trßn 
+rçng 
+®Æt ®øng 
+®Æt n»m 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6
+h
+b
+W
+2
+.
+=
+ 
+6
+h
+b
+W
+2
+.
+=
+ 
+6
+h
+h
+W
+3
+1
+3 −
+=
+ 
+32
+D
+W
+3
+π
+=
+ 
+32
+d
+D
+W
+3
+3
+
+
+
+
+−
+π
+=
+ 
+ 
+B¶ng 1-76. HÖ sè hiÖu chØnh k1 vÒ nhiÖt ®é cña m«i tr−êng xung quanh ®èi víi 
+phô t¶i cña c¸p, d©y dÉn c¸ch ®iÖn vµ kh«ng c¸ch ®iÖn 
+(b¶ng 2-57, trang655, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+NhiÖt 
+®é tiªu 
+chuÈn 
+cña m«i 
+tr−êng 
+xung 
+quanh 
+0C 
+NhiÖt 
+®é lín 
+nhÊt 
+cho 
+phÐp 
+cña 
+d©y 0C
+HÖ sè k1 khi nhiÖt ®é thùc tÕ  cña m«i tr−êng xung quanh lµ 0C
+ 
+ 
+-5
+ 
+ 
+0 
+ 
+ 
++5
+ 
+ 
++1
+0 
+ 
+ 
++15
+ 
+ 
++2
+0 
+ 
+ 
++2
+5 
+ 
+ 
++30
+ 
+ 
++3
+5 
+ 
+ 
++40
+ 
+ 
++45
+ 
+ 
++5
+0 
+15 
+25 
+80 
+ 
+1,1
+4 
+1,2
+4 
+1,1
+1 
+1,2
+0 
+1,0
+8 
+1,1
+7 
+1,0
+4 
+1,1
+3 
+1,00
+1,09
+0,9
+6 
+1,0
+4 
+0,9
+2 
+1,0
+0 
+0,88
+0,95
+0,8
+3 
+0,8
+0 
+0,78
+0,85
+0,73
+0,80
+0,6
+8 
+0,7
+4 
+d 
+D
+h
+h1 
+b
+h
+h 
+b 
+D 
+
+===PAGE 99===
+Tra cuu thiet bi dien 
+ 
+99
+25 
+70 
+1,2
+9 
+1,2
+4 
+1,2
+0 
+1,1
+5 
+1,11
+10
+5 
+1,0
+0 
+0,94 0,8
+8 
+0,81 0,74 0,6
+7 
+15 
+25 
+65 
+1,1
+8 
+1,3
+2 
+1,1
+4 
+1,2
+7 
+1,1
+0 
+1,2
+2 
+1,0
+5 
+1,1
+7 
+1,00
+1,12
+0,9
+5 
+1,0
+6 
+0,8
+9 
+1,0
+0 
+0,84
+0,94
+0,7
+7 
+0,8
+7 
+0,71
+,0,7
+9 
+0,63
+0,71
+0,5
+5 
+0,6
+1 
+15 
+25 
+60 
+1,2
+0 
+1,3
+6 
+1,1
+5 
+1,3
+1 
+1,1
+2 
+1,2
+5 
+1,0
+6 
+1,2
+0 
+1,00
+1,13
+0,9
+4 
+1,0
+7 
+0,8
+8 
+1,0
+0 
+0,82
+0,93
+0,7
+5 
+0,8
+5 
+0,67
+0,76
+0,57
+0,66
+0,4
+7 
+0,5
+4 
+ 
+B¶ng 1-77. HÖ sè hiÖu chØnh k2 vÒ sè d©y c¸p ®Æt trong cïng 1 hÇm hoÆc 1 r·nh 
+c¸p 
+(b¶ng 2-58, trang 656, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Kho¶ng c¸ch 
+gi÷a  c¸c sîi 
+c¸p, mm 
+Sè sîi c¸p 
+1 
+2 
+3 
+4 
+5 
+6 
+7-10 
+100 
+200 
+300 
+1,00 
+1,00 
+1,00 
+0,90 
+0,92 
+0,93 
+0,85 
+0,87 
+0,90 
+0,80 
+0,84 
+0,87 
+0,78 
+0,82 
+0,86 
+0,75 
+0,81 
+0,85 
+0,7 
+0,8 
+0,8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-78. MËt ®é dßng ®iÖn kinh tÕ, A/mm2
+ 
+(B¶ng B.44, trang 180, m¹ng vµ hÖ thèng cña NguyÔn V¨n §¹m, Phan §¨ng 
+Kh¶i, NXB khoa häc vµ kü thuËt, Hµ Néi 1999) 
+
+===PAGE 100===
+Tra cuu thiet bi dien 
+ 
+10
+0 
+ 
+Thêi gian sö 
+dông c«ng 
+suÊt lín 
+nhÊt, h 
+D©y trÇn vµ thanh c¸i 
+C¸p bäc giÊy c¸ch ®iÖn vµ 
+d©y dÉn bäc cao su c¸ch 
+®iÖn 
+C¸p bäc cao 
+su c¸ch ®iÖn 
+vµ lâi ®ång
+§ång 
+Nh«m 
+§ång  
+Nh«m 
+1000-3000 
+3000-5000 
+5000-8760
+2,5 
+2,1 
+1,8 
+1,3 
+1,1 
+1,0 
+3,0 
+2,5 
+2,0 
+1,6 
+1,4 
+1,2 
+3,5 
+3,1 
+2,7 
+ 
+B¶ng 1-79. ChiÒu dµi kho¶ng v−ît theo ®iÖn ¸p ®−êng d©y 
+(B¶ng B.46, trang 180, m¹ng vµ hÖ thèng cña NguyÔn V¨n §¹m, Phan §¨ng 
+Kh¶i, NXB khoa häc vµ kü thuËt, Hµ Néi 1999) 
+ 
+§iÖn ¸p, 
+kV 
+6-10 
+20-35 
+110 
+220 
+330 
+500 
+ChiÒu dµi 
+kho¶ng 
+v−ît, m 
+50-100 
+100-200 
+170-250 
+250-350 
+300-400 
+350-450 
+ 
+B¶ng 1-80. Sè l−îng c¸ch ®iÖn trong chuçi c¸ch ®iÖn treo trªn c¸c cét bª t«ng cèt 
+thÐp vµ cét thÐp 
+(B¶ng B.47, trang 181, m¹ng vµ hÖ thèng cña NguyÔn V¨n §¹m, Phan §¨ng 
+Kh¶i, NXB khoa häc vµ kü thuËt, Hµ Néi 1999) 
+ 
+KiÓu c¸ch 
+®iÖn 
+§iÖn ¸p, kV 
+35 
+110 
+220 
+330 
+500 
+750 
+ПФК 
+ПФ 16- A
+ПФ 20- A
+ПC6 - A 
+ПC12 - A 
+ПC22 - A
+3 
+- 
+- 
+3 
+- 
+- 
+7 
+6 
+- 
+8 
+7 
+- 
+14 
+11 
+10 
+14 
+12 
+10 
+20 
+17 
+14 
+21 
+17 
+15 
+- 
+23 
+20 
+- 
+25 
+21 
+- 
+- 
+- 
+- 
+3x(38-41) 
+29-34 
+ 
+B¶ng 1-81. §Æc tÝnh cÊu t¹o vµ ph¹m vi øng dông cña c¸p c¸ch ®iÖn b»ng cao 
+
+===PAGE 101===
+Tra cuu thiet bi dien 
+ 
+10
+1 
+su ®iÖn ¸p 0,5 - 6 kV do Liªn X« chÕ t¹o 
+(b¶ng 2-59, trang 656, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Lo¹i c¸p 
+§Æc tÝnh cÊu t¹o 
+Ph¹m vi øng dông 
+CPΓ , 
+ACPΓ 
+C¸ch ®iÖn b»ng cao su cã vá 
+ch× trÇn 
+L¾p ®Æt trong nhµ, trong rnnh, trong 
+tuynen, kh«ng chÞu lùc kÐo, m«i 
+tr−êng kh«ng cã chÊt ¨n mßn 
+HPΓ, 
+AHPΓ 
+C¸ch ®iÖn b»ngcao su, cã vá 
+cao su kh«ng ch¸y 
+Ph¹m vi øng dông nh− trªn nh−ng 
+m«i tr−êng cã chÊt ¨n mßn 
+BPΓ, 
+ABPΓ 
+C¸ch ®iÖn b»ng cao su, cã vá 
+b»ng chÊt dÎo p«livinin-clorua 
+ngoµi bäc b»ng thÐp 
+ 
+L¾p ®Æt trong ®Êt chÞu lùc c¨ng 
+CPBΓ, 
+ACPBΓ 
+BPБΓ, 
+ABPБΓ 
+HPБΓ, 
+AHPБΓ 
+Nh− trªn, cã thªm líp b¶o vÖ 
+chèng ¨n mßn 
+Nh− trªn 
+CPΠ, 
+ACPΠ 
+C¸ch ®iÖn b»ngcao su, cã vá 
+ch×, ngoµi bäc d©y thÐp dÑt m¹ 
+kÏm, cã vá bäc b¶o vÖ 
+Nh− trªn 
+ 
+CPHΓ, 
+ACPHΓ 
+Nh− trªn, nh−ng kh«ng cã vá 
+bäc b¶o vÖ bªn ngoµi chèng ¨n 
+mßn 
+Nh− trªn 
+ 
+ 
+Chó thÝch: 
+A - c¸p ruét nh«m, kh«ng cã ch÷ A cã nghÜa lµ ruét ®ång; 
+Б - bäc b»ng b¨ng thÐp, bªn ngoµi cã líp chèng ¨n mßn; 
+Γ  bªn ngoµi cã phÇn vá kim lo¹i kh«ng cã líp chèng ¨n mßn; 
+C - vá b»ng ch×; 
+B - c¸ch ®iÖn b»ng chÊt dÎo polivinin clorua; 
+H - cã líp bäc kh«ng ch¸y; 
+P - c¸ch ®iÖn b»ng cao su; Π - C¸ch ®iÖn b»ng polyetilen; O - vá bäc kim lo¹i riªng 
+
+===PAGE 102===
+Tra cuu thiet bi dien 
+ 
+10
+2 
+cho tõng pha. 
+ 
+B¶ng 1-82. §Æc tÝnh cÊu t¹o vµ ph¹m vi øng dông cña c¸p ruét b»ng ®ång hoÆc 
+nh«m ®iÖn ¸p 1 - 35 kV do Liªn X« chÕ t¹o 
+(b¶ng 2-60, trang 657, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Lo¹i c¸p
+§Æc tÝnh cÊu t¹o 
+Ph¹m vi øng dông 
+§iÖn ¸p 
+kV 
+BBΓ 
+ABBΓ 
+C¸ch ®iÖn b»ng polyvinin-
+Clorua 
+§Æt trong nhµ, trong 
+rnnh, tuynen- kh«ng 
+chÞu lùc kÐo 
+ 
+ 
+1 
+ 
+ 
+ 
+6 
+ 
+ 
+10 - 20 
+ 
+35 
+ВВБ 
+ABBБ 
+ΠBБ 
+AΠBБ 
+C¸ch ®iÖn nh− trªn cã bäc b»ng 
+b¨ng thÐp, ngoaµi cã líp b¶o vÖ 
+§Æt trong ®Êt hoÆc hµo 
+c¸p, kh«ng chÞu lùc kÐo
+BBБ 
+ABBБ 
+Nh− trªn 
+§Æt trong kh«ng khÝ, 
+trong nhµ, tuynen kh«ng 
+chÞu lùc kÐo 
+ΠΟBБ 
+AΟΠBБ 
+C¸ch ®iÖn b»ng polyetylen, vá 
+bäc b»ng polyvinin- Clorua, vá 
+bäc b¨ng thÐp cã líp chèng ¨n 
+mßn 
+ 
+§Æt trong ®Êt, kh«ng 
+chÞu lùc kÐo 
+ 
+ΠΟΠБ/
+Γ 
+AΠΟ 
+ΠБΓ 
+CÊu t¹o nh− trªn nh−ng kh«ng 
+cã phÇn b¶o vÖ chèng ¨n mßn 
+§Æt trong kh«ng khÝ, 
+trong nhµ, trong hµo 
+c¸p, kh«ng chÞu lùc kÐo
+ 
+Chó thÝch: Xem b¶ng 1-81 
+B¶ng 1-83. §iÖn trë suÊt cña ®Êt 
+(b¶ng 2-65, trang 659, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+§Êt 
+ρ x 10 
+4
+ Ω/cm 
+C¸t 
+7 
+
+===PAGE 103===
+Tra cuu thiet bi dien 
+ 
+10
+3 
+C¸t pha 
+3 
+§Êt ®en 
+2 
+§Êt sÐt, ®Êt sÐt pha sái 
+1 
+§é dÇy cña líp ®Êt sÐt (1-3m) 
+1 
+§Êt v−ên, ruéng 
+0,4 
+§Êt bïn 
+0,2 
+ 
+B¶ng 1-84. HÖ sè hiÖu chØnh ®iÖn trë suÊt cña ®Êt 
+(b¶ng 2-66, trang 659, cung cÊp ®iÖn cña NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+Cùc nèi ®Êt  
+k1 
+k2 
+k3 
+- Thanh dÑt ch«n n»m ngang c¸ch mÆt ®Êt 0,5m 
+6,5 
+5,0 
+4,5 
+- Thanh dÑt ch«n n»m ngang c¸ch mÆt ®Êt 0,8m 
+3,0 
+2,0 
+1,6 
+- Cäc thÐp, èng thÐp, cäc thÐp gãc ®−îc ®ãng s©u 
+c¸ch mÆt ®Êt 0,5-0,8m 
+2,0 
+1,5 
+1,4 
+Chó thÝch: k1 - ®Êt Èm; k2 - ®Êt Èm trung b×nh; k3 - ®Êt kh« 
+ 
+ 
+B¶ng 1-85. Sè liÖu kü thuËt cña r¬ le dßng ®iÖn do Liªn X« chÕ t¹o 
+(b¶ng 2-61, trang 657, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+ 
+KiÓu r¬le
+Tham sè ®Çu vµo  
+Tham sè ®Çu ra 
+C«ng 
+suÊt 
+tiªu 
+thô,  
+VA 
+Giíi h¹n 
+dßng, A 
+ 
+ 
+ktv 
+ 
+ 
+ 
+tt®, gy
+ 
+Sè 
+tiÕp 
+®iÓm
+Dßng, 
+A 
+¸p, V 
+C«ng 
+suÊt 
+I®m 
+Ik® 
+ 
+ 
+=
+ 
+∼
+ 
+=
+ 
+∼
+= 
+W
+∼ 
+V
+A
+PT 
+40/0,2 
+ 
+0,2 
+0,5-1
+0,05-
+0,2 
+ 
+ 
+ 
+0,8-
+ 
+ 
+ 
+0,03-
+ 
+ 
+ 
+1§,1
+ 
+ 
+ 
+2
+ 
+ 
+ 
+2
+ 
+ 
+ 
+22
+ 
+ 
+ 
+22
+ 
+ 
+ 
+60
+ 
+ 
+ 
+30
+PT 
+40/0,6 
+1,6-
+3,2 
+0,15-
+0,6 
+
+===PAGE 104===
+Tra cuu thiet bi dien 
+ 
+10
+4 
+PT 40/2 
+5,8-
+7,6 
+0,5 -2
+0,85
+0,1
+M
+0
+0
+0
+PT 40/6 
+0,5 
+10-
+20 
+1,5 - 6
+PT 
+40/10 
+16-
+32 
+2,5 -
+10 
+PT 
+40/20 
+ 
+18-
+36 
+5 - 20
+PT 
+40/50 
+0,08
+25-
+50 
+12,5 -
+50 
+0,7-
+0,85 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PT 
+40/100 
+1,8 
+25 -
+100 
+ЭΤ∆,551
+/40 
+0,08
+- 
+10 -40
+ 
+0,5 
+ 
+0,1-
+0,3 
+ 
+1§ 
+ 
+0,
+5
+ 
+0,
+5
+ 
+22
+0
+ 
+22
+0
+ 
+20
+ 
+10
+0
+ЭT∆,551
+/50 
+ 
+0,08
+ 
+- 
+12,5 - 
+50 
+ЭT∆,551
+/60 
+15 - 
+60 
+PT 81/1 
+ 
+10 
+10 
+4 - 10
+0,8 
+0,5-4
+ 
+ 
+ 
+2
+ 
+22
+0
+ 
+22
+0
+ 
+20
+ 
+10
+0
+PT 81/2 
+5 
+2 - 5 
+PT 82/1 
+ 
+10 
+4-10 
+ 
+2-16
+PT 82/2 
+5 
+2-5 
+PT 83/1 
+10 
+4-10 
+ 
+1-4 
+PT 83/2 
+5 
+2-5 
+PT 84/1 
+10 
+4-10 
+ 
+1-16
+PT 84/2 
+5 
+2-5 
+ 
+B¶ng 1-86. Sè liÖu kü thuËt cña r¬ le ®iÖn ¸p do Liªn X« chÕ t¹o 
+(b¶ng 2-62, trang 658, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+Tham sè ®Çu vµo 
+Tham sè ®Çu ra 
+
+===PAGE 105===
+Tra cuu thiet bi dien 
+ 
+10
+5 
+ 
+KiÓu 
+r¬le 
+C«ng 
+suÊt 
+tiªu 
+thôV
+A 
+Giíi h¹n U (V)
+ 
+ktv 
+ 
+ttd, gy
+ 
+Sè 
+tiÕp 
+®iÓm
+Dßng 
+A 
+¸p ,V 
+C«ng 
+suÊt 
+ 
+U®m 
+ 
+U k® 
+ 
+=
+ 
+∼ 
+ 
+=
+ 
+∼
+= 
+W
+∼ 
+V
+A
+PH 
+53/60 
+ 
+30-60
+15-60
+ 
+ 
+ 
+ 
+ 
+1§, 
+1M 
+ 
+ 
+ 
+2
+ 
+ 
+ 
+ 
+ 
+PH 
+53/20
+0 
+100-
+200 
+50-
+200 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PH 
+53/40
+0 
+200-
+400 
+100-
+400 
+0,8 
+0,03-
+0,15 
+ 
+ 
+ 
+ 
+ 
+PH 
+53/60
+R 
+100-
+200 
+15-60
+ 
+ 
+2 
+22
+0
+22
+0
+30
+0
+60
+PH 
+54/48 
+30-60
+12-48
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PH 
+54/16
+0 
+100-
+200 
+40-
+160 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PH 
+54/32
+0 
+200-
+400 
+80-
+320 
+1,25
+0,15 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-87. Sè liÖu kü thuËt cña r¬ le thêi gian do liªn x« chÕ t¹o 
+(b¶ng 2-63, trang 658, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+KiÓu r¬le
+Tham sè ®Çu vµo 
+Sè tiÕp ®iÓm 
+
+===PAGE 106===
+Tra cuu thiet bi dien 
+ 
+10
+6 
+C«ng suÊt tiªu 
+thô 
+U®m,V 
+Uk® ,V 
+Thêi gian duy 
+tr×, s 
+ЭB-112 
+ 
+ 
+ 
+ 
+ 
+30 W 
+mét chiÒu 
+ 
+ 
+ 
+ 
+ 
+24-220 
+ 
+ 
+ 
+ 
+ 
+ 
+0,7U®m 
+ 
+0,1-1,3 
+ 
+1§, 1TC 
+1§, 1TC 
+ЭB-114 
+ЭB-122 
+ 
+0,25-3,5 
+ 
+1§, 1M 
+(1§C), 1§,  
+1TC 
+ЭB-124 
+ЭB-132 
+ 
+0,5-9 
+ 
+1§, 1M 
+(1§C), 1§, 
+1TC 
+ЭB-134 
+ЭB-142 
+ 
+1-20 
+ 
+1§, 1M 
+(1§C), 1§, 
+1TC 
+ЭB-144 
+ЭB-215 
+ 
+20 VA 
+xoay chiÒu 
+ 
+100-380 
+ 
+0,75U®m 
+0,1-1,3 
+ 
+ 
+1§, 1TC 
+(1§C) 
+ЭB-225 
+0,25-3,5 
+ЭB-235 
+0,5-9 
+ЭB-245 
+1-20 
+ 
+Chó thÝch:§ - ®ãng tøc thêi; M - më tøc thêi; TC - ®ãng tr−íc chËm; §C - ®ãng 
+chËm. 
+ 
+B¶ng 1-88. Sè liÖu kü thuËt cña r¬ le trung gian do liªn x« chÕ t¹o 
+(b¶ng 2-64, trang 659, cung cÊp ®iÖn, NguyÔn Xu©n Phó, NXB khoa häc vµ kü 
+thuËt) 
+ 
+ 
+KiÓu 
+Tham sè ®Çu vµo 
+Tham sè ®Çu ra 
+C«n
+Giíi h¹n ®iÖn ¸p, V 
+Sè tiÕp 
+Dßng, A 
+
+===PAGE 107===
+Tra cuu thiet bi dien 
+ 
+10
+7 
+r¬le  
+g 
+suÊt 
+tiªu 
+thô
+U®m (V) 
+Uk® 
+(V) 
+tt®, gy
+®iÓm
+= 
+∼ 
+ΡΠ−22
+1 
+5 
+ 
+ 
+110-220 
+ 
+0,5 
+U®m 
+ 
+ 
+0,01 
+2T 
+ 
+ 
+2 
+ 
+ 
+2 
+ΡΠ−22
+2 
+6 
+ 
+4§ 
+ΡΠ−21
+3 
+ 
+8 
+ 
+0,6 
+U®m 
+ΡΠ−21
+4 
+ΡΠ−21
+5 
+5 
+0,5 
+U®m 
+2§, 2M 
+ΡΠ−31
+1 
+8 
+100,127, 220
+0,7 
+U®m 
+0,05 
+2§, 2M 
+20 
+ΡΠ−35
+1 
+35 
+100,127, 220
+0,7 
+U®m 
+0,06 
+2§, 2M, 
+2T 
+2 
+2 
+ 
+Chó thÝch: § - ®ãng tøc thêi; M - më tøc thêi; T - ®ãng tr−íc cã thêi gian; §C - 
+®ãng chËm. 
+ 
+ 
+B¶ng 1-89. Sè liÖu kü thuËt cña r¬ le tÝn hiÖu lo¹i dßng ®iÖn 
+(b¶ng 1-6 trang 272, gi¸o tr×nh cung cÊp ®iÖn, NguyÔn Qu©n Nhu vµ Ph¹m Duy T©n, 
+tr−êng ®¹i häc kü thuËt C«ng nghiÖp Th¸i Nguyªn) 
+ 
+Lo¹i r¬ le 
+Dßng ®iÖn ®Þnh 
+møc, A 
+Dßng ®iÖn cho phÐp ng¾n 
+h¹n, A 
+§iÖn trë cuén 
+d©y, Ω 
+PY21/0,010
+0,010 
+0,03 
+2200 
+PY21/0,015
+0,015 
+0,045 
+1000 
+PY21/0,025
+0,025 
+0,075 
+320 
+PY21/0,050
+0,050 
+0,15 
+70 
+
+===PAGE 108===
+Tra cuu thiet bi dien 
+ 
+10
+8 
+PY21/0,075
+0,075 
+0,225 
+30 
+PY21/0,100
+0,100 
+0,3 
+18 
+PY21/0,150
+0,150 
+0,45 
+8 
+PY21/0,250
+0,250 
+0,75 
+3 
+PY21/0,500
+0,500 
+1,5 
+0,7 
+PY21/1,000
+1,000 
+3 
+0,2 
+PY21/2,000
+2,000 
+6 
+0,05 
+PY21/4,000
+4,000 
+12 
+0,015 
+ 
+B¶ng 1-90. Sè liÖu kü thuËt cña r¬ le tÝn hiÖu lo¹i ®iÖn ¸p 
+(b¶ng 1-7 trang 272, gi¸o tr×nh cung cÊp ®iÖn tËp 3, NguyÔn Qu©n Nhu vµ Ph¹m Duy 
+T©n, tr−êng ®¹i häc kü thuËt C«ng nghiÖp Th¸i Nguyªn) 
+Lo¹i r¬ le 
+§iÖn ¸p ®Þnh 
+møc, V 
+§iÖn ¸p ng¾n 
+m¹ch cho phÐp 
+(V) 
+§iÖn ¸p t¸c 
+®éng 
+§iÖn trë cuén 
+d©y (ohm) 
+PY21/220 
+220 
+242 
+160 
+28000 
+PY21/110 
+110 
+121 
+80 
+7500 
+PY21/48 
+48 
+53 
+35 
+1440 
+PY21/24 
+24 
+26,5 
+17,5 
+360 
+PY21/12 
+12 
+13,5 
+8,5 
+87 
+ 
+B¶ng 1-91. Sè liÖu kü thuËt cña ®ång hå ®o ®iÖn n¨ng ba pha 
+(b¶ng 7-12 trang 342, thiÕt kÕ CC§ cho xÝ nghiÖp c«ng nghiÖp, Phan §¨ng Kh¶i, 
+§¹i häc B¸ch khoa Hµ Néi, 1979) 
+Tªn gäi Ki
+Óu
+CÊp 
+chÝn
+h 
+x¸c
+Giíi h¹n ®o 
+KÝch 
+th−íc, 
+mm 
+Trùc tiÕp 
+Trùc tiÕp qua 
+m¸y biÕn dßng 
+M¸y biÕn dßng vµ 
+m¸y biÕn ®iÖn ¸p 
+I(A)
+U(V)
+I(A) 
+U(V)
+I(A) 
+U(V) 
+C«ng 
+t¬ t¸c 
+dông 
+C
+A3
+1,0
+10
+5;
+380
+220,
+ 
+(
+) 5
+2000
+10
+/
+÷
+ 
+380
+220,
+(
+) 5
+2000
+5
+/
+÷
+(
+) 100
+35000
+380
+/
+÷
+340x183
+x128 
+C«ng 
+t¬ ph¶n 
+kh¸ng 
+CP
+4 
+1,0
+10
+5;
+380
+220,
+ 
+(
+) 5
+2000
+20
+/
+÷
+ 
+380
+220,
+- 
+- 
+340x183
+x128 
+C«ng 
+t¬ ph¶n 
+kh¸ng 
+CP
+4 
+2,0
+10
+5;
+380
+220,
+ 
+(
+) 5
+2000
+20
+/
+÷
+ 
+380
+220,
+(
+) 5
+2000
+10
+/
+÷
+(
+) 100
+35000
+380
+/
+÷
+282x163
+x129 
+
+===PAGE 109===
+Tra cuu thiet bi dien 
+ 
+10
+9 
+C«ng 
+t¬ t¸c 
+dông 
+C
+A4
+2,0
+10
+5;
+380
+220,
+ 
+(
+) 5
+2000
+20
+/
+÷
+ 
+380
+220,
+- 
+- 
+282x163
+x129 
+C«ng 
+t¬ t¸c 
+dông 
+C
+A3
+Y 
+2,0
+- 
+- 
+- 
+- 
+1,5 
+100; 127; 
+220; 380 
+282x163
+x129 
+C«ng 
+t¬ t¸c 
+dông 
+C
+A3
+0,5
+- 
+- 
+(
+) 5
+2000
+10
+/
+÷
+ 
+380
+220,
+(
+) 5
+2000
+10
+/
+÷
+(
+) 100
+150000
+380
+/
+÷
+ 
+340x183
+x133 
+C«ng 
+t¬ t¸c 
+dông 
+C
+A3
+0,5
+- 
+- 
+- 
+- 
+1,5 
+100; 220; 
+380 
+340x183
+x133 
+C«ng 
+t¬ t¸c 
+dông 
+C
+A4
+Y 
+2,0
+- 
+- 
+- 
+- 
+5 
+380
+220 ÷
+ 
+282x163
+x129 
+C«ng 
+t¬ ph¶n 
+kh¸ng 
+CP
+4Y
+1,0
+- 
+- 
+- 
+- 
+5 
+380
+220 ÷
+ 
+340x183
+x128 
+C«ng 
+t¬ ph¶n 
+kh¸ng 
+CP
+4Y
+1,5
+10
+5;
+380
+220,
+ 
+(
+) 5
+2000
+20
+/
+÷
+ 
+380
+220,
+(
+) 5
+2000
+10
+/
+÷
+(
+) 100
+150000
+380
+/
+÷
+ 
+340x183
+x128 
+Chó thÝch: C¸c c«ng t¬ CA3, CA3Y, CA4Y, CP4 cã c«ng suÊt tiªu thô trªn mçi 
+cuén song song lµ 1,5 W vµ trªn mçi cuén nèi tiÕp lµ 0,5 W. 
+Ký hiÖu CA4 - ®Êu trùc tiÕp, dïng cho hÖ thèng 4 d©y; CA4Y - dïng cho hÖ thèng 4 
+d©y, lo¹i th«ng dông (®Êu qua TI bÊt kú). CA3 - ba pha, ®Êu trùc tiÕp (còng cã lo¹i 
+®Êu qua TI riªng, giíi h¹n ®Õn 600A). CA3Y - ba pha, lo¹i th«ng dông (®Êu qua TI 
+bÊt kú). 
+ 
+B¶ng 1-92. Sè liÖu kü thuËt cña c¸c ®ång hå ®o ®iÖn 
+(b¶ng 7-13 trang 343, thiÕt kÕ CC§ cho xÝ nghiÖp c«ng nghiÖp, Phan §¨ng Kh¶i, 
+§¹i häc B¸ch khoa Hµ Néi, 1979) 
+ 
+Tªn 
+gäi 
+KiÓu
+CÊp 
+chÝnh 
+x¸c 
+C«ng suÊt 
+tiªu thô 
+Giíi h¹n ®o 
+KÝch th−íc 
+Cuén 
+dßng 
+®iÖn
+Cuén 
+®iÖn 
+¸p 
+Trùc tiÕp 
+Gi¸n tiÕp
+ 
+V«n 
+mÐt 
+®iÖn tõ 
+Э-
+377 
+1,0 
+ 
+2,6 
+V
+600
+1÷
+ 
+kV
+450
+V
+450
+÷
+120x120x57
+
+===PAGE 110===
+Tra cuu thiet bi dien 
+ 
+11
+0 
+Am pe 
+mÐt 
+®iÖn tõ 
+Э-
+377 
+1,5 
+0,25
+ 
+A
+20
+1÷
+ 
+kA
+15
+A
+5
+÷
+120x120x57
+O¸t 
+mÐt s¾t 
+®iÖn 
+®éng 
+Д-
+335 
+1,5 
+0,5 
+1,5 
+MW
+800
+kW
+1
+÷
+ 
+ 
+120x180x95
+Var 
+mÐt s¾t 
+®iÖn 
+®éng 
+Д-
+335/1
+1,5 
+0,5 
+1,5 
+MVAR
+800
+kVAR
+1
+÷
+ 
+120x180x95
+Cos 
+mÐt s¾t 
+®iÖn 
+®éng 
+Д-
+301 
+1,5 
+4 
+5 
+ 
+ 
+286x215x182
+TÇn sè 
+kÕ rung 
+®éng 
+B80 
+1,0 
+ 
+2 
+Hz
+52
+48 ÷
+ 
+ 
+60x60x70 
+O¸t 
+mÐt s¾t 
+®iÖn 
+®éng 
+Д-
+305 
+1,5 
+0,5 
+1,5 
+MW
+800
+kW
+1
+÷
+ 
+ 
+160x160x77
+Var 
+mÐt s¾t 
+®iÖn 
+®éng 
+Д-
+305 
+1,5 
+0,5 
+1,5 
+MVAR
+800
+kVAR
+1
+÷
+ 
+160x160x77
+ 
+B¶ng 1-93. C¸c ®ång hå ®o ®iÖn l¾p b¶mg kÝch th−íc trung b×nh 
+(phô lôc 13 trang 146, ThiÕt kÕ nhµ m¸y ®iÖn vµ tr¹m biÕn ¸p cña NguyÔn H÷u Kh¸i, 
+NXB khoa häc vµ kü thuËt, Hµ néi -1999) 
+Tªn ®ång hå ®o 
+Ký 
+hiÖu 
+Lo¹i 
+CÊp chÝnh 
+x¸c 
+C«ng suÊt tiªu thô, VA 
+Cuén d©y 
+®iÖn ¸p 
+Cuén d©y 
+dßng ®iÖn 
+
+===PAGE 111===
+Tra cuu thiet bi dien 
+ 
+11
+1 
+Ampe mÐt 
+A 
+Э-378 
+Э-377 
+Э-335 
+Э-379 
+1,5 
+1,5 
+1,5 
+1,5 
+ 
+0,1 
+0,1 
+0,5 
+0,5 
+V«n mÐt 
+V 
+Э-378 
+Э-377 
+Э-335 
+Э-379 
+1,5 
+1,5 
+1,5 
+1,5 
+2 
+2 
+2 
+2 
+ 
+O¸t mÐt t¸c dông 
+W 
+Д-305 
+Д-335 
+Д-
+335/1 
+Д-304 
+Д-323 
+1,5 
+1,5 
+1,5 
+2,5 
+2,5 
+2 
+1,5 
+1,5 
+10 
+10 
+0,5 
+0,5 
+0,5 
+5 
+5 
+O¸t mÐt ph¶n 
+kh¸ng 
+VAR
+Д-305 
+Д-335 
+Д-
+335/1 
+Д-304 
+Д-345 
+1,5 
+1,5 
+1,5 
+1,5 
+1,5 
+2 
+1,5 
+1,5 
+2 
+1,5 
+0,5 
+0,5 
+0,5 
+0,5 
+0,5 
+ϕ
+cos mÐt 3 pha 
+ 
+ϕ
+cos mÐt 1 pha 
+ 
+ϕ 
+Д-301 
+Д-300 
+Д-31 
+Д-364 
+1,5 
+1,5 
+2,5 
+2,5 
+5 
+10 
+5 
+5 
+4 
+5 
+4 
+4 
+TÇn sè kÕ 
+Hz 
+Э-371 
+M-
+1756 
+Ф-
+5034 
+2,5 
+1,5 
+1,5 
+0,7-3 
+4-9 
+ 
+
+===PAGE 112===
+Tra cuu thiet bi dien 
+ 
+11
+2 
+Ampe mÐt tù ghi 
+H-343 
+H-344 
+H-316 
+H-
+3160 
+H-
+3140 
+2,5 
+1,5 
+2,5 
+2,5 
+2,5 
+- 
+- 
+- 
+- 
+- 
+10 
+10 
+10 
+10 
+10 
+V«n mÐt tù ghi 
+H-343 
+H-344 
+H-316 
+H-
+3160 
+H-
+3140 
+2,5 
+1,5 
+2,5 
+2,5 
+2,5 
+10 
+10 
+10 
+10 
+10 
+- 
+- 
+- 
+- 
+- 
+O¸t mÐt t¸c dông tù 
+ghi vµ 
+O¸t mÐt ph¶n 
+kh¸ng tù ghi 
+H-348 
+H-318 
+H-
+3180 
+1,5 
+2,5 
+2,5 
+10 
+10 
+10 
+10 
+10 
+10 
+TÇn sè kÕ tù ghi 
+H-345 
+H-315 
+H-
+3150 
+2,5 
+2,5 
+2,5 
+10 
+ 
+O¸t giê kÕ t¸c dông 
+dïng cho l−íi 3 d©y
+O¸t giê kÕ t¸c dông 
+dïng cho l−íi 4 d©y
+И-675 
+1,0 
+3W 
+2,5 
+ 
+И-
+672M 
+ 
+2,0 
+ 
+1,5W 
+ 
+2,5 
+O¸t giê kÕ ph¶n 
+kh¸ng dïng cho 
+l−íi 3 d©y 
+И-
+673M 
+2,0 
+3W 
+2,5 
+B¶ng 1-94. Chèng sÐt van do Siemens chÕ t¹o 
+(b¶ng 8-2 trang 380 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+VAR 
+W 
+VArh 
+Hz 
+V 
+A
+
+===PAGE 113===
+Tra cuu thiet bi dien 
+ 
+11
+3 
+Lo¹i
+ 
+ 
+N¬i 
+®Æt 
+cacbua silic (SiC) 
+Oxyt kim lo¹i (MO) 
+3EA1 3EG4 3E1 3EA2 3EF1,
+3EF2,
+3EF3,
+3EC2
+ 
+3EE2
+ 
+3EH2
+ 
+3EG5
+ 
+3EG6 3EK5 3EK6
+- §Çu 
+®−êng 
+d©y 
+x 
+ 
+ 
+x 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- HÖ 
+thèng 
+ph©n 
+phèi, 
+thiÕt bÞ 
+®ãng 
+c¾t 
+ 
+x 
+ 
+ 
+ 
+ 
+ 
+ 
+x 
+x 
+x 
+x 
+- HÖ 
+thèng 
+ph©n 
+phèi, 
+m¸y 
+ph¸t, 
+®éng 
+c¬, lß 
+®iÖn 
+ 
+ 
+x 
+ 
+ 
+ 
+x 
+ 
+ 
+ 
+ 
+ 
+- M¸y 
+biÕn 
+¸p 
+kh«, 
+®éng 
+c¬ 
+ 
+ 
+ 
+ 
+x 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- hÖ 
+thèng 
+DC, hÖ 
+thèng 
+vËn 
+chuyÓn
+ 
+ 
+ 
+ 
+ 
+x 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===PAGE 114===
+Tra cuu thiet bi dien 
+ 
+11
+4 
+- tr¹m 
+ph©n 
+phèi, 
+GIS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x 
+ 
+ 
+ 
+ 
+C¸c th«ng sè chÝnh 
+§iÖn 
+¸p lín 
+nhÊt 
+cña 
+l−íi 
+®iÖn 
+(kV) 
+1 
+24 
+36
+1 
+20 
+- 
+35 
+36 
+36 
+24 
+36 
+36 
+§iÖn 
+¸p lµm 
+viÖc 
+lín 
+nhÊt 
+(kV) 
+1 
+24 
+42
+1 
+24 
+2 
+45 
+45 
+45 
+30 
+45 
+45 
+Dßng 
+®iÖn 
+phãng 
+®Þnh 
+møc 
+(kA) 
+5 
+5 
+1 
+5 
+1 
+10 
+10 
+5 
+10 
+5/10
+10 
+10 
+VËt 
+liÖu vá
+Nhùa
+Sø 
+Sø
+Nhùa
+Nhùa 
+Sø 
+Sø 
+Sø 
+ThÐp
+Sø 
+Nhùa 
+Sø 
+Nhùa
+ 
+B¶ng 1-95. Chèng sÐt van do Siemens chÕ t¹o 
+(b¶ng 8-3 trang 381 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+Lo¹i
+Cacb
+Oxyt kim lo¹i (MO) 
+
+===PAGE 115===
+Tra cuu thiet bi dien 
+ 
+11
+5 
+ 
+N¬i ®Æt 
+ua 
+silic 
+(SiC)
+3EP
+1 
+3EP
+2 
+3EP
+3 
+3EQ1
+-B 
+3E
+Q1 
+ 
+3E
+Q2 
+ 
+3E
+Q3 
+3E
+R3
+3EP2-
+K 
+3EP2-
+K3 
+3EP3
+-K 
+- Tr¹m ph¸t, 
+tr¹m m¸y 
+biÕn ¸p  
+x 
+x 
+x 
+x 
+ 
+x 
+x 
+x 
+ 
+ 
+ 
+- HÖ thèng 
+DC, hÖ 
+thèng vËn 
+chuyÓn 
+ 
+ 
+ 
+ 
+x 
+ 
+ 
+ 
+ 
+ 
+ 
+- tr¹m ph¸t, 
+tr¹m biÕn 
+¸p, GIS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x 
+x 
+x 
+C¸c th«ng sè chÝnh 
+§iÖn ¸p lín 
+nhÊt cña 
+l−íi ®iÖn 
+(kV) 
+245
+170
+420
+765
+25 
+170
+525
+525
+170 
+170 
+525 
+§iÖn ¸p lµm 
+viÖc lín 
+nhÊt (kV) 
+216
+186
+384
+612
+37(A
+C) 
+4(DC
+) 
+189
+444
+444
+168 
+168 
+444 
+Dßng ®iÖn 
+phãng ®Þnh 
+møc (kA) 
+50/6
+3 
+40 
+50/
+63 
+100
+40 
+40
+63
+80
+63 
+63 
+63 
+VËt liÖu vá 
+Sø 
+Sø 
+Sø 
+Sø 
+Nhùa
+Nh
+ùa 
+Nh
+ùa 
+Nh
+ùa 
+thÐp 
+thÐp 
+thÐp 
+ 
+B¶ng 1-96. Chèng sÐt van h¹ ¸p do Siemens chÕ t¹o 
+(b¶ng 8-5 trang 383 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ néi 2002) 
+ 
+Lo¹i 
+U®m (kV) 
+Sè cùc 
+Dßng th¸o sÐt 
+(kA) 
+Khèi l−îng 
+(kg) 
+
+===PAGE 116===
+Tra cuu thiet bi dien 
+ 
+11
+6 
+5SD7 050 
+255 
+1 
+75 
+0,365 
+5SD7 052 
+275 
+1 
+15 
+0,125 
+5SD7 003 
+280 
+4 
+100 
+0,825 
+5SD7 002 
+280 
+1 
+5 
+0,265 
+5SD7 030 
+275 
+1 
+15 
+0,125 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-97. Chèng sÐt van do Liªn X« (cò) chÕ t¹o 
+(b¶ng 8-4 trang 382 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV 
+cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+ 
+Lo¹i 
+ 
+U®m (kV) 
+§iÖn ¸p cho 
+phÐp lín 
+nhÊt Umax 
+(kV) 
+§iÖn ¸p ®¸nh 
+thñng xung 
+kÝch khi tÇn 
+sè 50 Hz (kV)
+§iÖn ¸p ®¸nh 
+thñng xung 
+kÝch khi thêi 
+gian phãng 
+®iÖn 2 ®Õn 10 
+gi©y (kV) 
+ 
+Khèi 
+l−îng 
+1 
+2 
+3 
+4 
+5 
+6 
+РВН-1Y1 
+1 
+1 
+2,1 
+4,6 
+2,3 
+PBH-0,5Y1 
+0,5 
+0,5 
+2,5 
+3,5-4,5 
+2,0 
+PHK-0,5Y 
+0,5 
+0,5 
+1,3 
+1,9-2,5 
+2,3 
+PBT-3 
+3 
+3,8 
+7,5 
+7 
+14 
+РВП-3 
+3 
+3,8
+9, 
+21 
+3,4 
+PBO-3 
+3 
+3,8
+9 
+20 
+2,3 
+PBM-3 
+3 
+3,8
+7,5 
+8 
+28 
+PBT-6 
+6 
+7,6 
+15 
+14 
+17 
+
+===PAGE 117===
+Tra cuu thiet bi dien 
+ 
+11
+7 
+РВП-6 
+6 
+7,6
+15 
+35 
+4,6 
+PBO-6 
+6 
+7,6
+15 
+32 
+3,2 
+PBM-6 
+6 
+7,6
+15 
+10,5 
+28 
+PBC-10 
+10 
+12,7 
+16 
+50 
+6 
+РВП-10 
+10 
+12,7
+25 
+50 
+6 
+PBO-10 
+10 
+12,7
+26 
+48 
+4,2 
+PBM-10 
+10 
+12,7
+25 
+25,5 
+46,4 
+PBT-10 
+10 
+12,7
+25 
+23,5 
+34 
+PBC-20 
+20 
+25 
+49 
+80 
+58 
+PBM-20 
+20 
+25 
+47 
+74 
+104 
+PBC-35 
+35 
+40,5 
+78 
+125 
+73 
+PBM-35 
+35 
+40,5 
+75 
+125 
+165 
+PBO-35 
+35 
+40,5 
+78 
+150 
+38 
+PBC-110 
+110 
+126 
+200 
+285 
+212 
+PBT-110 
+110 
+110 
+150 
+240 
+280 
+PBC-220 
+220 
+220 
+400 
+530 
+405 
+PBT-220 
+220 
+220 
+300 
+460 
+500 
+PBT-500 
+500 
+500 
+630 
+930 
+1000 
+PBMГ-500 
+500 
+500 
+675 
+1700 
+1600 
+ 
+ 
+H×nh 4. §−êng cong 
+
+
+
+
+
+
+=
+∑
+∑
+r
+x
+f
+K xk
+ 
+
+===PAGE 118===
+Tra cuu thiet bi dien 
+ 
+11
+8 
+B¶ng 1-98. Dßng ®iÖn phô t¶i l©u dµi cho phÐp cña d©y dÉn vµ d©y mÒm, c¸ch ®iÖn b»ng 
+cao su vµ nhùa, lâi ®ång (ПРТО) vµ lâi nh«m (AПРТО). 
+(b¶ng 55, trang 235, Sæ tay thiÕt kÕ ®iÖn chiÕu s¸ng, NguyÔn ViÔn Sum, NXB Thanh Niªn) 
+TiÕt diÖn d©y 
+(mm2) 
+ 
+Dßng ®iÖn phô t¶i (A) cña d©y dÉn 1 lâi ®−îc ®Æt: 
+hë 
+trong 1 èng khi sè l−îng d©y dÉn b»ng: 
+2 
+3 
+4 
+5-6 
+7-9 
+0,5 
+11/- 
+- 
+- 
+- 
+- 
+- 
+0,75 
+15/- 
+- 
+- 
+- 
+- 
+- 
+1 
+17/- 
+16/- 
+15/- 
+14/- 
+11/- 
+11/- 
+1,5 
+23/- 
+19/- 
+17/- 
+16/- 
+15/- 
+14/- 
+2,5 
+30/24 
+27/20 
+25/19 
+25/19 
+20/16 
+19/15 
+4 
+41/32 
+38/28 
+35/28 
+30/23 
+28/22 
+26/20 
+6 
+50/39 
+46/36 
+42/32 
+40/30 
+34/26 
+31/25 
+10 
+80/60 
+70/50 
+60/47 
+50/39 
+54/37 
+50/35 
+16 
+100/75 
+85/60 
+80/60 
+75/55 
+68/54 
+63/50 
+25 
+140/105 
+115/85 
+100/80 
+90/70 
+95/72 
+88/66 
+35 
+170/130 
+135/100 
+125/95 
+115/85 
+- 
+- 
+50 
+215/165 
+185/140 
+170/130 
+150/120 
+-
+- 
+70 
+270/210 
+225/175 
+210/165 
+185/140 
+-
+- 
+95 
+330/225 
+275/215 
+255/200 
+225/175 
+-
+- 
+120 
+385/295 
+315/245 
+290/220 
+260/200 
+-
+- 
+150 
+440/340 
+360/275 
+330/255 
+- 
+-
+- 
+185 
+510/390 
+- 
+- 
+- 
+-
+- 
+240 
+605/465 
+- 
+- 
+- 
+-
+- 
+300 
+695/535 
+- 
+- 
+- 
+-
+- 
+400 
+830/645 
+- 
+- 
+- 
+-
+- 
+ 
+Chó thÝch: c¸c tö sè øng víi d©y ®iÖn lâi ®ång, mÉu sè øng víi d©y ®iÖn lâi nh«m. 
+ 
+B¶ng 1-99. Dßng ®iÖn phô t¶i cho phÐp l©u dµi cña d©y dÉn dïng trong nh÷ng tr−êng hîp di 
+®éng Ýt vµ d©y c¸p mÒm dïng trong tr−êng hîp di ®éng th−êng xuyªn. 
+(b¶ng 57, trang 236, Sè tay thiÕt kÕ ®iÖn chiÕu s¸ng, NguyÔn ViÔn Sum, NXB Thanh Niªn) 
+ 
+Sè 
+ruét
+Dßng ®iÖn phô t¶i (A) khi tiÕt diÖn cña ruét b»ng (mm2) 
+0,5 
+0,75
+1 
+1,5 
+2,5 
+4 
+6 
+10 
+16 
+25 
+35 
+50 
+70 
+
+===PAGE 119===
+Tra cuu thiet bi dien 
+ 
+11
+9 
+1 
+- 
+- 
+- 
+- 
+40 
+50 
+65 
+90 
+120
+160
+190
+235
+290
+2 
+12 
+16 
+18 
+23 
+33 
+43 
+55 
+75 
+95 
+125
+150
+185
+235
+3 
+- 
+14 
+16 
+20 
+28 
+36 
+45 
+60 
+80 
+105
+130
+160
+200
+ 
+ 
+ 
+B¶ng 1-100. TiÕt diÖn nhá nhÊt cho d©y trÇn nhiÒu sîi 
+(b¶ng 6-9 trang 221 - L−íi ®iÖn vµ hÖ thèng ®iÖn, TrÇn B¸ch, NXB KHKT, Hµ néi 2000) 
+ 
+Lo¹i d©y 
+N¬i kh«ng d©n c− 
+N¬i ®«ng d©n 
+kV
+35
+≥
+ 
+1-20kV 
+kV
+1
+≤
+ 
+kV
+35
+≥
+ 
+1-20kV 
+kV
+1
+≤
+ 
+§ång 
+25 
+10 
+10 
+25 
+16 
+16 
+AC 
+25 
+16 
+16 
+25 
+25 
+25 
+A 
+25 
+25 
+25 
+35 
+35 
+35 
+ 
+B¶ng 1-101. TiÕt diÖn tèi thiÓu cña ®−êng d©y trªn kh«ng theo ®iÒu kiÖn h¹n chÕ vÇng quang 
+(b¶ng 6-10, trang 222, L−íi ®iÖn vµ hÖ thèng ®iÖn, TrÇn B¸ch, NXB KHKT, Hµ néi 2000) 
+ 
+§iÖn ¸p, kV 
+§−êng kÝnh tèi thiÓu, mm 
+TiÕt diÖn tèi thiÓu, mm2 
+110 
+11,3 
+AC 70 
+150 
+15,2 
+AC 120 
+220 
+21,6 
+AC 240 
+330 
+33,1 
+ACO 600 
+2x21,6 
+2xACO 240 
+500 
+2x37,1 
+2xACO 700 
+3x27,2 
+3xACO 400 
+ 
+B¶ng 1-102. §Æc tÝnh kü thuËt cña ®ång hå ®Õm ®iÖn (®o CSTD) do Liªn 
+X« chÕ t¹o 
+(b¶ng 51, trang 222, Sè tay thiÕt kÕ ®iÖn chiÕu s¸ng, NguyÔn ViÔn Sum, NXB Thanh Niªn) 
+ 
+KiÓu 
+§Æc tÝnh kü thuËt 
+Dßng ®iÖn ®Þnh 
+møc (A) 
+§iÖn ¸p ®Þnh 
+møc (A) 
+
+===PAGE 120===
+Tra cuu thiet bi dien 
+ 
+12
+0 
+C0 
+Mét pha, ®Êu trùc tiÕp 
+5,10 
+127,220,380 
+CA3 
+Ba pha, ®Êu trùc tiÕp 
+5,10,20 
+127,220,380 
+CA3 
+Ba pha, ®Êu qua MBD ®iÖn riªng, giíi h¹n 
+®Õn 600A 
+5 
+100,127,220,380
+CA3Y 
+Ba pha, lo¹i th«ng dông (®Êu qua MBD ®iÖn 
+bÊt kú) 
+5 
+100,127,220,380
+CA4 
+§Êu trùc tiÕp, dïng cho hÖ thèng 4 d©y 
+5,10 
+220,380 
+CA4 
+Dïng cho hÖ thèng 4 d©y, ®Êu qua MBD ®iÖn 
+riªng, giíi h¹n ®Õn 2000A 
+5 
+220,380 
+CA4Y 
+Dïng cho hÖ thèng 4 d©y, lo¹i th«ng dông 
+(®Êu qua MBD ®iÖn bÊt kú) 
+5 
+220,380 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-103. Kh¶ n¨ng c¾t cña aptomat kiÓu AB 
+(b¶ng 2-39, trang 115, ThiÕt kÕ cung cÊp ®iÖn, Phan §¨ng Kh¶i) 
+ 
+KiÓu aptomat 
+KÕt cÊu aptomat 
+Ixk (kA) ë ®iÖn ¸p 
+400V 
+500V 
+AB-4 vµ AB-10
+TÊt c¶ c¸c kÕt cÊu 
+42 
+40 
+§Æt trong tñ ph©n phèi
+60 
+40 
+AB-15 
+Chän läc, cè ®Þnh 
+65 
+40 
+Kh«ng chän läc, cè ®Þnh, t¸c ®éng 
+tøc thêi 
+65 
+40 
+§Æt trong tñ ph©n phèi (di ®éng) 
+60 
+40 
+AB-20 
+Chän läc, cè ®Þnh 
+75 
+40 
+Kh«ng chän läc, cè ®Þnh, t¸c ®éng 
+tøc thêi 
+75 
+40 
+ 
+B¶ng 1-104: kho¶ng c¸ch nhá nhÊt gi÷a c¸c d©y trÇn, thanh c¸i trong m¹ng ®iÖn PX 
+Lo¹i d©y dÉn 
+Kho¶ng c¸ch gi÷a 2 sø liªn tiÕp (m) 
+2
+≤ 
+2-4 
+4-6 
+>6 
+ 
+Kho¶ng c¸ch gi÷a c¸c d©y dÉn (mm) 
+D©y trÇn 
+50 
+100 
+150 
+200 
+Thanh c¸i 
+50 
+75 
+100 
+100 
+
+===PAGE 121===
+Tra cuu thiet bi dien 
+ 
+12
+1 
+ 
+B¶ng 1-105: tiÕt diÖn nhá nhÊt cho phÐp cña d©y dÉn trong m¹ng ®iÖn ph©n x−ëng 
+§Æc ®iÓm cña d©y dÉn 
+TiÕt diÖn (mm2) 
+§ång 
+Nh«m 
+D©y cã vá bäc nèi vµo thiÕt bÞ ®iÖn sinh ho¹t, di 
+®éng 
+0,75 
+- 
+D©y cã vá bäc vµ c¸p nèi vµo thiÕt bÞ ®iÖn s¶n xuÊt, 
+di ®éng 
+1,5 
+- 
+C¸p nèi vµo c¸c thiÕt bÞ ®iÖn di ®éng 
+1,5 
+- 
+D©y dÉn 1 sîi hoÆc nhiÒu sîi m¾c trªn sø 
+1,0 
+- 
+D©y cã vá bäc l¾p ®Æt trong nhµ 
+- M¾c trªn puli 
+- M¾c trªn sø 
+ 
+1,0 
+1,5 
+ 
+2,5 
+4,0 
+D©y cã vá bäc l¾p ®Æt ngoµi trêi 
+- M¾c däc t−êng nhµ hoÆc trªn cét 
+- M¾c trªn puli d−íi m¸i che 
+ 
+2,5 
+1,5 
+ 
+4,0 
+2,5 
+D©y cã vá bäc, c¸p ®Æt trong èng thÐp hoÆc l¾p ®Æt 
+cè ®Þnh 
+1,0 
+2,5 
+D©y trÇn l¾p ®Æt trong nhµ 
+2,5 
+4,0 
+D©y trÇn l¾p ®Æt ngoµi trêi 
+4,0 
+10,0 
+ 
+ 
+ 
+ 
+B¶ng 1-106. C¸p ®ång h¹ ¸p 3, 4 lâi c¸ch ®iÖn PVC do h·ng LENS chÕ t¹o 
+(b¶ng 4-24 trang 249-250 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 
+500 kV cña Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+F, mm2 
+§−êng kÝnh, mm 
+Träng 
+l−îng 1 
+§iÖn trë 
+d©y dÉn, 
+Icp (A) 
+lâi 
+vá 
+Trong 
+Ngoµi 
+
+===PAGE 122===
+Tra cuu thiet bi dien 
+ 
+12
+2 
+Min 
+Max 
+km ®−êng 
+d©y 
+kg/km 
+km
+/
+Ω
+ë 
+200C 
+nhµ
+trêi
+C¸p 3 lâi 
+3 G 1,5 
+3 G 2,5 
+3 G 4 
+3 G 6 
+3 G 10 
+ 
+3 G 16 
+3 G 25 
+3 G 35 
+3 G 50 
+3 G 70 
+ 
+3 G 95 
+3 G 120 
+3 G 150 
+3 G 185 
+3 G 240 
+3 G 300 
+1,4 
+1,8 
+2,25 
+2,90 
+3,80 
+ 
+4,8 
+6,0 
+7,1 
+8,4 
+10,0 
+ 
+12,1 
+12,6 
+14,0 
+15,6 
+17,9 
+20,1 
+9,2 
+10,0 
+11,0 
+12,0 
+13,5 
+ 
+15,5 
+19,0 
+21,0 
+24,5 
+28,5 
+ 
+32,5 
+36,0 
+40,0 
+44,5 
+50,5 
+56,0 
+11,0 
+12,5 
+13,5 
+15,0 
+17,0 
+ 
+19,5 
+23,5 
+26,0 
+29,0 
+34,0 
+ 
+28,5 
+42,5 
+47,5 
+53,0 
+59,5 
+66,0 
+148 
+188 
+255 
+323 
+479 
+ 
+681 
+1095 
+1435 
+1885 
+2645 
+ 
+3450 
+4425 
+5440 
+6810 
+8815 
+10725 
+12,1 
+7,41 
+4,61 
+3,08 
+1,83 
+ 
+1,15 
+0,727 
+0,524 
+0,387 
+0,268 
+ 
+0,193 
+0,153 
+0,124 
+0,0991 
+0,0754 
+0,0601 
+31 
+41 
+53 
+66 
+87 
+ 
+113 
+144 
+174 
+206 
+254 
+ 
+301 
+343 
+387 
+434 
+501 
+565 
+23 
+31 
+42 
+54 
+75 
+ 
+100 
+127 
+158 
+192 
+246 
+ 
+298 
+346 
+395 
+450 
+538 
+621 
+C¸p 4 lâi 
+
+===PAGE 123===
+Tra cuu thiet bi dien 
+ 
+12
+3 
+4 G 1,5 
+4 G 2,5 
+4 G 4 
+4 G 6 
+4 G 10 
+ 
+4 G 16 
+4 G 25 
+4 G 35 
+4 G 50 
+4 G 70 
+ 
+4 G 95 
+4 G 120 
+4 G 150 
+4 G 185 
+1,4 
+1,8 
+2,25 
+2,90 
+3,80 
+ 
+4,8 
+6,0 
+7,1 
+8,4 
+10,0 
+ 
+11,1 
+12,6 
+14,0 
+15,6 
+9,8 
+10,5 
+12,0 
+13,0 
+15,0 
+ 
+17,0 
+20,5 
+23,0 
+27,0 
+31,5 
+ 
+36,0 
+40,0 
+44,5 
+50,0 
+12,0 
+13,0 
+14,5 
+16,0 
+18,5 
+ 
+21,0 
+25,5 
+28,5 
+32,5 
+37,5 
+ 
+42,5 
+47,5 
+52,5 
+59,0 
+176 
+227 
+298 
+406 
+600 
+ 
+851 
+1294 
+1730 
+2276 
+3195 
+ 
+4150 
+5310 
+6605 
+8175 
+12,1 
+7,41 
+4,61 
+3,08 
+1,83 
+ 
+1,150 
+0,727 
+0,524 
+0,387 
+0,268 
+ 
+0,193 
+0,153 
+0,124 
+0,0991 
+31 
+41 
+53 
+66 
+87 
+ 
+114 
+144 
+174 
+206 
+254 
+ 
+301 
+343 
+387 
+434 
+23 
+31 
+42 
+54 
+75 
+ 
+100 
+127 
+158 
+192 
+246 
+ 
+298 
+346 
+395 
+450 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-107. D©y ®iÖn h¹ ¸p lâi ®ång mÒm nhiÒu sîi do CADIVI chÕ t¹o 
+(b¶ng 4.8 trang 231 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV, 
+Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+ 
+ 
+Lo¹i d©y
+Ruét dÉn ®iÖn 
+ChiÒu 
+dµy c¸ch 
+®iÖn PVC
+ChiÒu 
+dµy vá 
+ngoµi 
+PVC 
+§iÖn trë 
+d©y dÉn 
+ë 200C 
+§−êng 
+kÝnh tæng 
+thÓ 
+Dßng 
+®iÖn phô 
+t¶i 
+TiÕt diÖn 
+®Þnh møc
+Sè 
+sîi/®−êng 
+kÝnh 1 sîi
+mm2 
+N0/mm 
+mm 
+mm 
+km
+/
+Ω
+ 
+mm 
+A 
+
+===PAGE 124===
+Tra cuu thiet bi dien 
+ 
+12
+4 
+ 
+ 
+D©y ®¬n 
+mÒm 
+VCm 
+0,50 
+0,75 
+1,00 
+1,25 
+1,50 
+2,50 
+16/020 
+24/020 
+32/020 
+40/020 
+30/025 
+50/025 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+ 
+37,10 
+24,74 
+18,56 
+14,90 
+12,68 
+7,60 
+2,6 
+2,8 
+3,0 
+3,1 
+3,2 
+3,7 
+5 
+7 
+10 
+12 
+16 
+25 
+ 
+ 
+D©y ®«i 
+mÒm 
+xo¾n 
+VCm 
+2 x 0,50 
+2 x 0,75 
+2 x 1,00 
+2 x 1,25 
+2 x 1,50 
+2 x 2,50 
+2 x 
+16/020 
+2 x 
+24/020 
+2 x 
+32/020 
+2 x 
+40/020 
+2 x 
+30/025 
+2 x 
+50/025 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+ 
+39,34 
+26,22 
+19,67 
+15,62 
+13,44 
+8,06 
+5,2 
+5,6 
+6,0 
+6,2 
+6,4 
+7,4 
+5 
+7 
+10 
+12 
+16 
+25 
+ 
+ 
+D©y ®«i 
+mÒm dÑt 
+VCm 
+2 x 0,50 
+2 x 0,75 
+2 x 1,00 
+2 x 1,25 
+2 x 1,50 
+2 x 2,50 
+2 x 
+16/020 
+2 x 
+24/020 
+2 x 
+32/020 
+2 x 
+40/020 
+2 x 
+30/025 
+2 x 
+50/025 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+ 
+37,10 
+24,74 
+18,56 
+14,90 
+12,68 
+7,60 
+2,6 x 5,2 
+2,8 x 
+0,75 
+3,0 x 6,0 
+3,1 x 6,2 
+3,2 x 6,4 
+3,7 x 7,4
+5 
+7 
+10 
+12 
+16 
+25 
+
+===PAGE 125===
+Tra cuu thiet bi dien 
+ 
+12
+5 
+ 
+ 
+D©y ®«i 
+mÒm trßn 
+VCm 
+2 x 0,50 
+2 x 0,75 
+2 x 1,00 
+2 x 1,25 
+2 x 1,50 
+2 x 2,50 
+2 x 
+16/020 
+2 x 
+24/020 
+2 x 
+32/020 
+2 x 
+40/020 
+2 x 
+30/025 
+2 x 
+50/025 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+0,8 
+1 
+1 
+1 
+1 
+1 
+1 
+39,34 
+26,22 
+19,67 
+15,62 
+13,44 
+8,06 
+7,2 
+7,6 
+8,0 
+8,2 
+8,4 
+8,4 
+5 
+7 
+10 
+12 
+16 
+25 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-108: Tñ ph©n phèi h¹ ¸p cña h·ng SAREL (Ph¸p) 
+(PL IV.16., trang 290,  thiÕt kÕ cÊp ®iÖn, Ng« Hång Quang, NXB KHKT, Hµ Néi 
+1998) 
+ 
+KÝch th−íc khung tñ, 
+mm 
+Sè c¸nh cöa 
+tñ 
+C¸nh tñ 
+ph¼ng 
+C¸nh tñ 
+ph¼ng khung 
+ph¼ng 
+c¸nh tñ tr¸ng 
+men 
+Cao 
+Réng
+S©u 
+
+===PAGE 126===
+Tra cuu thiet bi dien 
+ 
+12
+6 
+1800 
+600 
+400 
+500 
+600 
+800 
+1 
+1 
+1 
+1 
+61264 
+61265 
+61266 
+61268 
+67564 
+67565 
+67566 
+67568 
+61564 
+61565 
+61566 
+61568 
+800 
+400 
+500 
+600 
+1 
+1 
+1 
+61274 
+61275 
+61276 
+67574 
+67575 
+67576 
+61574 
+61575 
+61576 
+1000
+400 
+400 
+600 
+600 
+2 
+1 
+2 
+1 
+61279 
+61479 
+61281 
+61481 
+67579 
+67779 
+67581 
+67781 
+61579 
+61779 
+61581 
+61781 
+1200
+400 
+500 
+600 
+2 
+2 
+2 
+61284 
+61285 
+61286 
+67584 
+67585 
+67586 
+61584 
+61585 
+61586 
+2000 
+400 
+500 
+600 
+1 
+1 
+61345 
+61346 
+ 
+ 
+600 
+400 
+500 
+600 
+800 
+1 
+1 
+1 
+1 
+61314 
+61315 
+61316 
+61318 
+67614 
+67615 
+67616 
+67618 
+61614 
+61615 
+61616 
+61618 
+800 
+400 
+500 
+600 
+800 
+1 
+1 
+1 
+1 
+61324 
+61325 
+61326 
+61328 
+67624 
+67625 
+67626 
+67628 
+61624 
+61625 
+61626 
+61628 
+1000
+400 
+400 
+500 
+500 
+600 
+600 
+800 
+800 
+2 
+1 
+2 
+1 
+2 
+1 
+2 
+1 
+61329 
+61529 
+61330 
+61530 
+61331 
+61531 
+61333 
+61533 
+67629 
+67829 
+67630 
+67830 
+67631 
+67831 
+67633 
+67833 
+61629 
+61829 
+61630 
+61830 
+61631 
+61831 
+61633 
+61833 
+
+===PAGE 127===
+Tra cuu thiet bi dien 
+ 
+12
+7 
+1200
+400 
+500 
+600 
+800 
+2 
+2 
+2 
+2 
+61334 
+61335 
+61336 
+61338 
+67634 
+67635 
+67636 
+67638 
+61334 
+61635 
+61636 
+61638 
+2200 
+600 
+600 
+800 
+1 
+1 
+61366 
+61368 
+67666 
+67668 
+61666 
+61668 
+800 
+600 
+800 
+1 
+1 
+61376 
+61378 
+67676 
+67678 
+61676 
+61678 
+1200
+600 
+800 
+2 
+2 
+61386 
+61388 
+67686 
+67688 
+61686 
+61688 
+Chó thÝch: SAREl chØ chÕ t¹o c¸c lo¹i vá tñ chø kh«ng l¾p ®Æt s½n c¸c thiÕt bÞ ®ãng 
+c¾t vµo trong tñ. Víi 3 kÝch th−íc: cao tõ 
+mm
+2200
+1200 ÷
+; réng tõ 
+mm
+1200
+600 ÷
+vµ s©u 
+tõ 
+mm
+800
+400 ÷
+víi c¸c tæ hîp kh¸c nhau, c¸ch bè trÝ c¸nh tñ kh¸c nhau v,v... SAREl 
+®n chÕ t¹o hµng tr¨m mÉu tñ kh¸c nhau, trªn khung tñ ®n lµm s½n c¸c lç g¸ dµy ®Æc 
+®Ó cã thÓ l¾p c¸c gi¸ ®ì tuú ý theo thiÕt bÞ chän l¾p ®Æt. Tñ SAREl v÷ng cøng, ®a 
+chøc n¨ng, dÔ th¸o l¾p, linh ho¹t víi kÝch cì tuú thÝch cña kh¸ch hµng, ®−îc ®Æt tiÖn 
+lîi trªn nÒn l¸ng xim¨ng. 
+ 
+B¶ng 1-109: Tñ h¹ ¸p do SIEMENS chÕ t¹o 
+(PL IV.18, trang 292,  thiÕt kÕ cÊp ®iÖn, Ng« Hång Quang, NXB KHKT, Hµ Néi 
+1998) 
+ 
+SIEMENS chÕ t¹o 3 lo¹i tñ h¹ ¸p: 
+Tñ ph©n phèi ®Æt ë thanh c¸i tr¹m biÕn ¸p ph©n phèi. 
+Tñ ®éng lùc ®Æt t¹i khu vùc s¶n xuÊt ®Ó cÊp ®iÖn cho c¸c ®éng c¬ hoÆc cÊp ®iÖn cho 
+c¸c b¶ng ®iÖn sinh ho¹t. C¸c tñ nµy ®n l¾p ®Æt s½n thiÕt bÞ ®ãng c¾t theo s¬ ®å chuÈn. 
+Khi mua hµng cÇn lùa chän theo catolog. D−íi ®©y lµ th«ng sè kü thuËt cña 3 lo¹i tñ 
+do SIEMENS chÕ t¹o. 
+ 
+Lo¹i tñ 
+ThiÕt bÞ 
+N¬i dÆt 
+KÝch th−íc  
+Dµi 
+Réng 
+S©u 
+Tñ ph©n 
+phèi 
+¸pt«m¸t 
+Thanh c¸i 
+TBA 
+2200 
+400,500,600,800 
+400,500,600,800,1000
+1000 
+400 
+600 
+1000 
+
+===PAGE 128===
+Tra cuu thiet bi dien 
+ 
+12
+8 
+Tñ ®éng 
+lùc (hoÆc 
+tñ PP) 
+CD-CC vµ 
+K§T 
+CÊp cho 
+®éng c¬ 
+2200 
+1000 
+400 
+600 
+1000 
+Tñ ®éng 
+lùc (hoÆc 
+tñ PP) 
+CD-CC 
+hoÆc CD 
+CÊp ®iÖn 
+cho c¸c 
+b¶ng ®iÖn 
+sinh ho¹t 
+2200 
+1000 
+400 
+600 
+1000 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B¶ng 1-110. Tô ®iÖn bï 
+ϕ
+cos ®iÖn ¸p 220 V do DEA YEONG chÕ t¹o 
+(b¶ng 6.4 trang 339 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV, 
+Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+U®m 
+(V) 
+Qb(kVAr)
+C 
+(
+)
+F
+(µ
+ 
+M· hiÖu 
+TÇn sè 
+(Hz) 
+I®m(A) 
+kÝch th−íc 
+1 pha 
+3 pha 
+1 
+pha 
+3 
+pha 
+Cao 
+thïng
+Cao 
+toµn 
+bé 
+
+===PAGE 129===
+Tra cuu thiet bi dien 
+ 
+12
+9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+220 
+10 
+657,7 
+DLE-
+2B10KSS
+DLE-
+2B10K5T 
+50 
+45,2
+26,2
+265 
+325 
+548,1 
+DLE-
+2B10K6S
+DLE-
+2B10K6T 
+60 
+220 
+280 
+15 
+986,5 
+DLE-
+2B15K5S
+DLE-
+2B15K5T 
+50 
+68,2
+39,4
+250 
+315 
+822,1 
+DLE-
+2B15K6S
+DLE-
+2B15K6T 
+60 
+225 
+290 
+20 
+1315,3
+DLE-
+2B20K5S
+DLE-
+2B20K5T 
+50 
+90,9
+52,5
+300 
+365 
+1096,1
+DLE-
+2B20K6S
+DLE-
+2B20K6T 
+60 
+25 
+1644,1
+DLE-
+2B25K5S
+DLE-
+2B25K5T 
+50 
+113,6
+65,6
+250 
+315 
+1370,1
+DLE-
+2B25K6S
+DLE-
+2B25K6T 
+60 
+300 
+365 
+30 
+1973,0
+DLE-
+2B30K5S
+DLE-
+2B30K5T 
+50 
+136,4
+78,7
+260 
+325 
+1644,2
+DLE-
+2B30K6S
+DLE-
+2B30K6T 
+60 
+250 
+315 
+35 
+2301,8
+DLE-
+2B35K5S
+DLE-
+2B35K5T 
+50 
+159,1
+91,9
+310 
+375 
+1918,2
+DLE-
+2B35K6S
+DLE-
+2B35K6T 
+60 
+290 
+355 
+40 
+2630,7
+DLE-
+2B40K5S
+DLE-
+2B40K5T 
+50 
+181,8
+105,0
+350 
+415 
+2192,2
+DLE-
+2B40K6S
+DLE-
+2B40K6T 
+60 
+300 
+365 
+45 
+2959,5
+DLE-
+2B45K5S
+DLE-
+2B45K5T 
+50 
+204,5
+118,1
+390 
+455 
+2466,2
+DLE-
+2B45K6S
+DLE-
+2B45K6T 
+60 
+340 
+405 
+50 
+3288,3
+DLE-
+2B50K5S
+DLE-
+2B50K5T 
+50 
+227,3
+131,2
+400 
+465 
+2740,3
+DLE-
+2B50K6S
+DLE-
+2B50K6T 
+60 
+350 
+415 
+
+===PAGE 130===
+Tra cuu thiet bi dien 
+ 
+13
+0 
+ 
+B¶ng 1-111. Tô ®iÖn bï 
+ϕ
+cos ®iÖn ¸p 380, 440 V do DEA YEONG chÕ t¹o 
+(b¶ng 6.5 trang 340 - sè tay lùa chän vµ tra cøu thiÕt bÞ ®iÖn 0,4 ®Õn 500 kV, 
+Ng« Hång Quang, NXB khoa häc vµ kü thuËt, Hµ Néi 2002) 
+ 
+U®m (V) 
+Qb(kVAr)
+C 
+(
+)
+F
+(µ
+Mn hiÖu 
+I®m(A) 
+KÝch th−íc (mm) 
+Cao 
+thïng 
+Cao toµn 
+bé 
+ 
+380 
+100 
+2,205
+DLE-3H100K5T
+151,9 
+500 
+605 
+125 
+2,757
+DLE-3H125K5T
+189,0 
+550 
+655 
+150 
+3,308
+DLE-3H150K5T
+227,9 
+600 
+705 
+ 
+400 
+100 
+1,645
+DLE-4D100K5T
+131,2 
+450 
+555 
+125 
+2,056
+DLE-4D125K5T
+164,0 
+500 
+605 
+150 
+2,467
+DLE-4D150K5T
+196,8 
+550 
+655 
+ 
+B¶ng 1-112: Th«ng sè kü thuËt cña tô ®iÖn bï 
+ϕ
+cos h¹ ¸p vµ cao ¸p do Liªn X« (cò) 
+chÕ t¹o 
+(PL IV.13, trang 288,  thiÕt kÕ cÊp ®iÖn, Ng« Hång Quang, NXB KHKT, Hµ Néi 
+1998) 
+ 
+Lo¹i 
+C«ng suÊt 
+danh ®Þnh, 
+kVAr 
+§iÖn dung 
+danh ®Þnh, 
+F
+µ 
+KiÓu chÕ 
+t¹o 
+ChiÒu cao 
+H, mm 
+Khèi 
+l−îng, kg
+1 
+2 
+3 
+4 
+5 
+6 
+Lo¹i 1 
+KM1-3,15-2Y1 
+KM1-6,3-12-
+2Y1 
+KM1-10,5-12-
+2Y1 
+KM2-3,15-24-
+2Y1 
+KM2-8,3-24-
+2Y1 
+KM2-10,5-24-
+2Y1 
+12 
+12 
+12 
+24 
+24 
+24 
+3,8 
+1,0 
+0,35 
+7,7 
+1,9 
+0,7 
+1 pha 
+1 pha 
+1 pha 
+1 pha 
+1 pha 
+1 pha 
+466 
+506 
+546 
+781 
+821 
+861 
+- 
+- 
+- 
+- 
+- 
+- 
+
+===PAGE 131===
+Tra cuu thiet bi dien 
+ 
+13
+1 
+Lo¹i 2 
+KC1-0,22-6-
+3Y1 
+KC1-0,38-14-
+3Y1 
+KC1-0,5-14-
+3Y1 
+KC1-0,66-16-
+3Y1 
+KC2-0,22-12-
+3Y3 
+KC2-0,38-36-
+3Y3 
+KC2-0,5-36-
+3Y3 
+KC2-0,66-40-
+3Y3 
+KC2-0,22-12-
+3Y1 
+KC2-0,38-28-
+3Y1 
+KC2-0,5-28-
+3Y1 
+KC2-0,66-32-
+3Y1 
+6 
+14 
+14 
+14 
+12 
+36 
+36 
+40 
+12 
+28 
+28 
+32 
+395 
+309 
+178 
+117 
+790 
+794 
+458 
+292 
+790 
+618 
+357 
+234 
+1 pha vµ 3 
+pha 
+472 
+472 
+472 
+472 
+725 
+725 
+725 
+739 
+787 
+787 
+787 
+787 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Lo¹i 3 
+
+===PAGE 132===
+Tra cuu thiet bi dien 
+ 
+13
+2 
+KC1-0,22-8-
+3Y3 
+KC1-0,38-25-
+3Y3 
+KC1-0,66-25-
+331 
+KC1-0,22-8-
+3Y1 
+KC1-0,38-20-
+Y1 
+KC1-0,66-20-
+3Y1 
+KC1-1,05-37,5-
+2Y3 
+KC1-3,15-37,5-
+2Y3 
+KC1-6,3-37,5-
+2Y3 
+KC1-10,5-37,5-
+2Y3 
+KC1-1,05-30-
+2Y1 
+KC1-3,15-30-
+2Y1 
+KC1-6,3-30-
+2Y1 
+KC1-10,5-30-
+2Y1 
+KC2-0,22-16-
+3Y3 
+KC2-0,38-50-
+3Y3 
+KC2-0,66-50-
+3Y3 
+KC2-0,22-16-
+3Y1 
+KC2-0,38-40-
+3Y1 
+KC2-0,66-40-
+3Y1 
+KC2-1,05-75-
+2Y3 
+KC2-3,15-75-
+2Y3 
+8 
+25 
+25 
+8 
+20 
+20 
+37,5 
+37,5 
+37,5 
+37,5 
+30 
+30 
+30 
+30 
+16 
+50 
+50 
+16 
+40 
+40 
+75 
+75 
+75 
+75 
+60 
+60 
+60 
+60 
+526 
+551 
+183 
+526 
+442 
+146 
+108 
+12 
+3 
+1 
+867 
+10 
+2 
+1 
+1052 
+1102 
+366 
+1052 
+884 
+292 
+217 
+24 
+6 
+2 
+173 
+19 
+5 
+2 
+1 pha vµ 3 
+pha 
+410 
+410 
+418 
+472 
+472 
+466 
+418 
+441 
+471 
+526 
+466 
+466 
+506 
+504 
+725 
+725 
+739 
+787 
+787 
+787 
+739 
+756 
+786 
+841 
+787 
+781 
+821 
+861 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+30 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+60 
+
+===PAGE 133===
+Tra cuu thiet bi dien 
+ 
+13
+3 
+Lo¹i 4 
+
+===PAGE 134===
+Tra cuu thiet bi dien 
+ 
+13
+4 
+KCO-0,22-4-
+3Y3 
+KCO-0,38-12,5-
+3Y3 
+KCO-0,66-12,5-
+3Y3 
+KCO-3,15-25-
+2Y3 
+KCO-6,3-25-
+2Y3 
+KCO-10,5-25-
+2Y3 
+KC1-3,15-50-
+2Y3 
+KC1-3,15-50-
+2Y3 
+KC1-10,5-50-
+2Y3 
+KC1-3,15-37,5-
+2Y1 
+KC1-6,3-37,5-
+2Y1 
+KC1-10,5-37,5-
+2Y1 
+KC1-3,15-100-
+2Y3 
+KC2-6,3-100-
+2Y3 
+KC2-10,5-100-
+2Y3 
+KC2-3,15-75-
+2Y1 
+KC2-6,3-75-
+2Y1 
+KC2-10,5-75-
+2Y1 
+KCП-0,66-36-
+T1 
+KCTC-0,38-9,4-
+Y2 
+4 
+12,5 
+12,5 
+26 
+25 
+25 
+50 
+50 
+50 
+37,5 
+37,5 
+37,5 
+100 
+100 
+100 
+75 
+75 
+75 
+36 
+9,4 
+260 
+275 
+92 
+8 
+2 
+1 
+16 
+3 
+1,4 
+12 
+3 
+1,1 
+32,7 
+8 
+2,9 
+24 
+6 
+2,2 
+263 
+207 
+1 pha vµ 
+3 pha 
+ 
+1 pha 
+260 
+260 
+274 
+296 
+326 
+390 
+441 
+471 
+526 
+466 
+506 
+546 
+756 
+786 
+741 
+781 
+821 
+861 
+787 
+305 
+18 
+18 
+18 
+18 
+18 
+18 
+30 
+30 
+30 
+30 
+30 
+30 
+60 
+60 
+60 
+60 
+60 
+60 
+- 
+19 
+
+===PAGE 135===
+Tra cuu thiet bi dien 
+ 
+13
+5 
+ 
+Chó thÝch:  K – tô ®iÖn c«sin; M vµ C – tÈm dÇu hoÆc chÊt láng tæng hîp; П – cho 
+thiÕt bÞ bï däc; TC cho MBA hµn; 0, 1, 2 – kÝch th−íc cña vá kh«ng, mét, hai. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+H×nh 5a. §−êng cong tÝnh to¸n cña m¸y ph¸t nhiÖt ®iÖn c«ng suÊt trung 
+b×nh: §−êng nÐt liÒn dïng cho m¸y ph¸t cã T§K, ®−êng nÐt ®øt dïng cho 
+m¸y ph¸t kh«ng cã T§K. 
+
+===PAGE 136===
+Tra cuu thiet bi dien 
+ 
+13
+6 
+ 
+ 
+ 
+H×nh 5b. §−êng cong tÝnh to¸n cña m¸y ph¸t nhiÖt ®iÖn cã T§K. 
+
+===PAGE 137===
+Tra cuu thiet bi dien 
+ 
+13
+7 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+H×nh 6a. §−êng cong tÝnh to¸n cña m¸y ph¸t thuû ®iÖn c«ng suÊt trung b×nh: 
+§−êng nÐt liÒn dïng cho m¸y ph¸t cã T§K, ®−êng nÐt ®øt dïng cho m¸y 
+ph¸t kh«ng cã T§K. 
+
+===PAGE 138===
+Tra cuu thiet bi dien 
+ 
+13
+8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+H×nh 6b. §−êng cong tÝnh to¸n cña m¸y ph¸t thuû ®iÖn (®èi víi m¸y ph¸t cã 
+cuén c¶n, xtt cÇn céng thªm 0,07; khi ®ã nÕu 
+sec
+,1
+0
+t ≤
+ tra theo ®−êng nÐt 
+®øt; nÕu
+sec
+,1
+0
+t >
+tra theo ®−êng nÐt liÒn) 
+
+===PAGE 139===
+Tra cuu thiet bi dien 
+ 
+13
+9 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,230 @@
+     ĐẠI HỌC BÁCH KHOA HÀ NỘI
+  TRƯỜNG ĐIỆN ĐIỆN TỬ - KHOA ĐIỆNP                Hà Nội, ngày …. tháng …. năm ….
+
+
+           NHIỆM VỤ THIẾT KẾ ĐỒ ÁN II: CUNG CẤP ĐIỆN
+
+Họ và tên sinh viên:……………………………………………
+Lớp:…………………………………………………………….
+Khóa:…………………………………………………………...
+
+  I. ĐẦU ĐỀ THIẾT KẾ
+        Thiết kế đồ án cung cấp điện cho một nhà máy cơ khí công nghiệp địa phương
+  II. CÁC SỐ LIỆU BAN ĐẦU
+        1. Phụ tải điện của nhà máy (Hình 1 và Bảng 1)
+        2. Phụ tải điện của phân xưởng sửa chữa cơ khí (Hình 2 và Bảng 2)
+        3. Điện áp nguồn: Uđm = 22kV hoặc 35kV
+        4. Dung lượng ngắn mạch về phía hạ áp của trạm biến áp khu vực:
+           200/250/300/350MVA
+        5. Đường dây cung cấp điện cho nhà máy: Dùng dây nhôm lõi thép (AC) đặt
+           treo trên không
+        6. Khoảng cách từ nguồn đến nhà máy: 2/ 3/ 5/ 7/ 9/ 11 km
+        7. Công suất của nguồn điện: Vô cùng lớn
+        8. Nhà máy làm việc: 3 ca, Tmax = 4000/4500/4800/5000/5500 giờ
+  III. NỘI DUNG CÁC PHẦN THUYẾT MINH VÀ TÍNH TOÁN
+        1. Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí và toàn nhà
+           máy.
+        2. Thiết kế mạng điện cao áp cho toàn nhà máy.
+        3. Thiết kế mạng điện hạ áp cho phân xưởng sửa chữa cơ khí.
+
+  IV. CÁC BẢN VẼ A3 DÙNG CHO BẢO VỆ
+        1. Biểu đồ phụ tải toàn nhà máy và các phương án thiết kế mạng điện cao áp
+           của nhà máy.
+        2. Sơ đồ nguyên lý mạng điện cao áp của nhà máy.
+        3. Sơ đồ nguyên lý và đi dây mạng điện hạ áp phân xưởng sửa chữa cơ khí.
+
+                                                CÁN BỘ HƯỚNG DẪN
+                                                 (Ký và ghi rõ họ tên)
+
+
+
+
+                                       1
+B¶ng 1. Phô t¶i cña nhµ m¸y c¬ khÝ c«ng nghiÖp ®Þa ph­¬ng
+ TT             Tªn ph©n x­ëng                C«ng suÊt ®Æt (kW)         Lo¹i hé tiªu thô
+  1    Ph©n x­ëng (PX) tiÖn c¬ khÝ           1500/1800/2000/2300                 I
+  2    PX dËp                                1300/1500/1800/2000                 I
+  3    PX l¾p r¸p sè 1                       800/1000/1200/1400                  I
+  4    PX l¾p r¸p sè 2                          900/1300/1600                    I
+  5    PX söa ch÷a c¬ khÝ                       Theo tÝnh to¸n                  III
+  6    Phßng thÝ nghiÖm trung t©m                200/400/500                  I / III
+  7    Phßng kiÓm ®Þnh thö nghiÖm                400/500/700                     I
+  8    Tr¹m b¬m                                  150/250/350                    III
+  9    Phßng thiÕt kÕ                            100/200/300                    III
+ 10    ChiÕu s¸ng ph©n x­ëng                    Theo diÖn tÝch
+
+
+
+
+                                                       Tõ HÖ thèng ®iÖn ®Õn
+
+
+                                     3
+            1                                      4
+                                                                         8
+
+            2
+
+                                         6
+                                                                         7
+
+
+
+                  5
+                                         9
+
+
+                                                                          Tû lÖ : 1/4000
+
+
+        H×nh 1. S¬ ®å mÆt b»ng toµn nhµ m¸y c¬ khÝ c«ng nghiÖp ®Þa ph­¬ng
+
+
+
+
+                                         2
+B¶ng 2. Danh s¸ch thiÕt bÞ cña PX SCCK
+                                                                P®m (kW)
+ TT         Tªn ph©n x­ëng               SL   Nh·n m¸y
+                                                         1 m¸y       Toµn bé
+      Bé phËn m¸y
+  1   M¸y c­a kiÓu ®ai                   1      8551      1
+  2   Bµn                                2       -         -
+  3   Khoan bµn                          1    MC-12A     0,65
+  4   M¸y Ðp tay                         1    APO-274     -
+  5   M¸y mµi th«                        1     3M634      2,8
+  6   M¸y khoan ®øng                     1     2A125      2,8
+  7   M¸y bµo ngang                      1      736       4,5
+  8   M¸y xäc                            1     7A420      2,8
+  9   M¸y mµi trßn v¹n n¨ng              1     3A130      2,8
+ 10   M¸y phay r¨ng                      1      552      4,5
+ 11   M¸y phay v¹n n¨ng                  1     5M82       7
+ 12   M¸y tiÖn ren                       1     1A62       8,1
+ 13   M¸y tiÖn ren                       1     IX620      10
+ 14   M¸y tiÖn ren                       1      163       14
+ 15   M¸y tiÖn ren                       1      1616      4,5
+ 16   M¸y tiÖn ren                       1     153      10
+ 17   M¸y tiÖn ren                       1     163A       20
+      Bé phËn l¾p r¸p
+ 18   M¸y khoan ®øng                     1      2118     0,85
+ 19   CÈu trôc                           1     KH-204    24,2
+ 20   Bµn l¾p r¸p                        2       -         -
+ 21   Bµn                                1       -       0,85
+ 22   M¸y khoan bµn                      1    HC-12A     0,85
+ 23   M¸y c©n b»ng tÜnh                  1       -         -
+ 24   Bµn                                1       -         -
+ 25   M¸y Ðp tay                         1       -         -
+ 26   BÓ dÇu cã t¨ng nhiÖt               1       -        2,5
+
+
+                                     3
+                                                             P®m (kW)
+TT            Tªn ph©n x­ëng          SL   Nh·n m¸y
+                                                      1 m¸y       Toµn bé
+27   M¸y c¹o                          1       -        0,1
+28   BÓ ng©m n­íc nãng                1
+29   BÓ ng©m NaOH                     1       -         -
+30   M¸y mµi kh«                      1     3M634      2,8
+     Bé phËn hµn h¬i
+31   M¸y nÐn c¾t liªn hîp             1     Hb31       1,7
+32   Bµn ®Ó hµn                       1       -         -
+33   M¸y mµi ph¸                      1     3M634      2,8
+34   Qu¹t lß rÌn                      1       -        1,5
+35   Lß trßn                          1       -         -
+36   M¸y Ðp tay                       1    APO-274     -
+37   Bµn                              1       -         -
+38   M¸y khoan ®øng                   1      2118     0,85
+39   Bµn n¾n                          1       -         -
+40   Bµn ®¸nh dÊu                     1       -         -
+     Bé phËn söa ch÷a ®iÖn
+41   BÓ ng©m dung dÞch kiÒm           1       -        3
+42   BÓ ng©m n­íc nãng                1       -         3
+43   Bµn                              3       -         -
+44   Dao c¾t vËt liÖu c¸ch ®iÖn       1       -         -
+45   M¸y Ðp tay                       1    APO-274     -
+46   M¸y cuèn d©y                     1       -        1,2
+47   M¸y cuèn d©y                     1       -         1
+48   BÓ ng©m tÈm cã t¨ng nhiÖt        1       -        3
+49   Tñ sÊy                           1       -         3
+50   M¸y khoan bµn                    1    HC-12A     0,65
+51   M¸y c©n b»ng tÜnh                1       -         -
+52   M¸y mµi th«                      1     3M634      2,8
+53   Bµn thö nghiÖm thiÕt bÞ          1       -        7
+
+
+                                  4
+                                                            P®m (kW)
+TT          Tªn ph©n x­ëng           SL   Nh·n m¸y
+                                                     1 m¸y       Toµn bé
+     Bé phËn ®óc ®ång
+54   Dao c¾t cã tay ®ßn              1    BMC-101      -
+55   BÓ khö dÇu mì                   1       -         3
+56   Lß ®iÖn ®Ó luyÖn khu«n          1       -        5
+57   Lß ®iÖn ®Ó nÊu ch¶y babit       1       -        10
+58   Lß ®iÖn ®Ó n¹p thiÕc            1       -        3,5
+59   Lß ®iÖn ®Ó ®æ babit             1       -         -
+60   Qu¹t lß ®óc ®ång                1       -        1,5
+61   Bµn                             1       -         -
+62   M¸y khoan bµn                   1    HC-12A     0,65
+63   Bµn n¾n                         1       -         -
+64   M¸y uèn c¸c tÊm nãng            1     C-237      1,7
+65   M¸y mµi ph¸                     1     3M634      2,8
+66   M¸y hµn ®iÓm                    1    MT-25M     25
+     Buång n¹p ®iÖn
+67   Tñ n¹p ¾c quy                   1    I I-022     -
+68   Gi¸ ®ì thiÕt bÞ                 1    I I-022     -
+69   ChØnh l­u Sªlªnium              1    BCA-bM      0,6
+70   Bµn                             1       -         -
+
+
+
+
+                                 5
+                    10          11                                                                                                                  39                  37             35
+                                                                                                    21              23        24          26
+                                                  15        16                                                                                                38              36
+                                                                                    18
+                                                                                                          22                       25
+                                                                                                                                          27
+                                                                          17                                                                        40        Bé phËn
+                                                                                                         Bé phËn l¾p r¸p
+          Phßng         9       12           13            14                                                                                                 hµn h¬i                  34
+        sinh ho¹t                                                                                   20                   20                    28
+
+                                                                                                                                   Khu                   31             32
+                                                                                                                                   th¸o        29                                 33
+                                                                                                                                    dì
+
+                                                                                               19
+                     8      Bé phËn m¸y c«ng cô
+Phßng sinh ho¹t
+
+                                                            4                       3
+                                 6           5                                                                                                                     30
+                    7                                                                                               1
+                                                       2                       2
+
+
+                                                                                          51                   53                                                                      67
+                                 63                                                                                                41                              Buång
+                                                  65                                                52
+                                            64                  66                                                                                                  n¹p
+                    Tr¹m b¬m                                                   54                                                         Kho vËt liÖu
+                                       62                                                50          Bé phËn söa                   42
+                                                                                                                                           phô tïng                 ®iÖn
+                       n­íc                                                                                                                                                            68
+                     ng­ng tô    61                                                      43           ch÷a ®IÖn
+                                       Bé phËn ®óc ®ång                                                                                                                      69
+                                                                                   55                                    45        44
+                                                                                         49    48   47     46                                                           70
+                                       60         59   58            57   56                                        43        43
+
+
+
+
+                                      H×nh 2. S¬ ®å mÆt b»ng ph©n x­ëng söa ch÷a c¬ khÝ
+
+
+
+                                                                          Trang 6
+

@@ -3,10 +3,10 @@
 So sánh [main.tex](main.tex) với `Bài mẫu.pdf` (mục lục, danh sách bảng). Đề 6: U = 35 kV, S_N = 250 MVA, L = 11 km, Tmax = 5000 h.
 
 ## Phần mở đầu / chung
-- [ ] Danh sách bảng (`\listoftables`) và danh sách hình – kiểm tra đã xuất hiện trong PDF
-- [ ] Chương 1: mục "Các phân xưởng có trong nhà máy" và "Các thiết bị trong PXSCCK" (liệt kê đầy đủ, nay mới có bảng ở phần Yêu cầu)
-- [ ] Kết luận: viết nội dung thật (hiện chỉ có "...")
-- [ ] Đánh số/tên bảng, hình đồng nhất; thêm `\label` + `\ref` cho mọi bảng
+- [x] Danh sách bảng (`\listoftables`) và danh sách hình – kiểm tra đã xuất hiện trong PDF
+- [x] Chương 1: mục "Các phân xưởng có trong nhà máy" và "Các thiết bị trong PXSCCK" (liệt kê đầy đủ, nay mới có bảng ở phần Yêu cầu)
+- [x] Kết luận: viết nội dung thật (hiện chỉ có "...")
+- [x] Đánh số/tên bảng, hình đồng nhất; thêm `\label` + `\ref` cho mọi bảng
 
 ## Chương 1 – Phụ tải tính toán
 - [x] 1.5 Phụ tải các phân xưởng còn lại: tính P_tt, Q_tt, S_tt (K_nc, cosφ) cho PX 1–4, 6–9 + chiếu sáng theo diện tích → bảng tổng hợp (bài mẫu: Bảng 3)
@@ -30,14 +30,14 @@ So sánh [main.tex](main.tex) với `Bài mẫu.pdf` (mục lục, danh sách b�
 - [x] Chọn dây dẫn 35 kV (mục 2.3.1) và cáp cao áp (2.3.2): hiện chỉ có đề bài, chưa tính
 
 ## Chương 3 – Mạng hạ áp PXSCCK (gần như trống)
-- [ ] 3.1 Sơ đồ nối dây hạ áp + hình sơ đồ nguyên lý
-- [ ] Chọn aptomat tổng, aptomat nhánh cho TPP, TĐL1–n (Bảng 32 bài mẫu: chọn aptomat PXSCCK)
-- [ ] Chọn cáp từ TBA tới TPP, TPP → TĐL, TĐL → từng thiết bị (Bảng 33), kiểm tra ΔU ≤ 5%
-- [ ] Chọn thanh góp cho TPP và TĐL (Bảng 34)
-- [ ] Tính ngắn mạch lưới hạ áp (I_N^(3), I_N^(1)), kiểm tra aptomat/cáp
-- [ ] Chọn thiết bị trong từng tủ động lực (cầu chì, khởi động từ, rơ le nhiệt) + dây dẫn tới thiết bị
-- [ ] Bảng tổng hợp thiết bị PXSCCK (Bảng 35)
-- [ ] Nối đất an toàn (hiện mục trống) và chiếu sáng (kiểm tra aptomat/dây tủ chiếu sáng)
+- [x] 3.1 Sơ đồ nối dây hạ áp + hình sơ đồ nguyên lý
+- [x] Chọn aptomat tổng, aptomat nhánh cho TPP, TĐL1–n (Bảng 32 bài mẫu: chọn aptomat PXSCCK)
+- [x] Chọn cáp từ TBA tới TPP, TPP → TĐL, TĐL → từng thiết bị (Bảng 33), kiểm tra ΔU ≤ 5%
+- [x] Chọn thanh góp cho TPP và TĐL (Bảng 34)
+- [x] Tính ngắn mạch lưới hạ áp (I_N^(3), I_N^(1)), kiểm tra aptomat/cáp
+- [x] Chọn thiết bị trong từng tủ động lực (cầu chì, khởi động từ, rơ le nhiệt) + dây dẫn tới thiết bị
+- [x] Bảng tổng hợp thiết bị PXSCCK (Bảng 35)
+- [x] Nối đất an toàn (hiện mục trống) và chiếu sáng (kiểm tra aptomat/dây tủ chiếu sáng)
 
 ## Bản vẽ (theo đề, A3)
 - [ ] Biểu đồ phụ tải + các phương án mạng cao áp

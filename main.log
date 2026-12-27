@@ -1,9 +1,10 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.7)  23 DEC 2026 20:07
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.8.7)  27 DEC 2026 19:42
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./main.tex
-(main.tex
+**d:/Projektoj/HTCCD/main.tex
+(d:/Projektoj/HTCCD/main.tex
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
 (C:\Users\buinh\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
@@ -1151,19 +1152,19 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- [2] (main.lot)
+ [2] (main.lot [3
+
+])
 \tf@lot=\write6
 \openout6 = `main.lot'.
 
- [3
-
-] (main.lof)
+ [4] (main.lof)
 \tf@lof=\write7
 \openout7 = `main.lof'.
 
- [4
+ [5
 
-] [5
+] [6
 
 ]
 Chương 1.
@@ -1178,14 +1179,14 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 File: figures/so_do_phan_xuong.pdf Graphic file (type pdf)
 <use figures/so_do_phan_xuong.pdf>
  [10] [11] [12] [13] [14] [15]
-Overfull \hbox (6.53923pt too wide) detected at line 629
+Overfull \hbox (6.53923pt too wide) detected at line 633
 [] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = [] = [] \OMS/cmsy/m/n/12 ^^Y \OT1/cmr
 /m/n/12 0[]60 \OMS/cmsy/m/n/12 ) [] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = 1[]3
 33
  []
 
 [16]
-Overfull \hbox (12.41417pt too wide) detected at line 672
+Overfull \hbox (12.41417pt too wide) detected at line 676
 [] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = [] = [] \OMS/cmsy/m/n/12 ^^Y \OT1/cmr
 /m/n/12 0[]76 \OMS/cmsy/m/n/12 ) [] \OML/cmm/m/it/12 '[] \OT1/cmr/m/n/12 = 0[]8
 55
@@ -1195,7 +1196,7 @@ Overfull \hbox (12.41417pt too wide) detected at line 672
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 [17] [18] [19] [20]
-Overfull \hbox (11.1836pt too wide) in paragraph at lines 876--877
+Overfull \hbox (11.1836pt too wide) in paragraph at lines 880--881
  [][] 
  []
 
@@ -1213,79 +1214,72 @@ Chương 2.
 ] [26] [27]
 File: figures/so_do_nha_may.pdf Graphic file (type pdf)
 <use figures/so_do_nha_may.pdf>
- [28] [29] [30] [31] [32] [33] [34] [35]
-Overfull \hbox (8.18848pt too wide) in paragraph at lines 1501--1502
-\TU/TimesNewRoman(0)/m/n/12 giảm được $\OT1/cmr/m/n/12 155954[]61[]$ \TU/TimesN
-ewRoman(0)/m/n/12 (giảm $\OT1/cmr/m/n/12 32[]7[]$\TU/TimesNewRoman(0)/m/n/12 ) 
-tổn thất điện năng, tiết kiệm $\OT1/cmr/m/n/12 237[]83[]$
- []
-
-[36] [37] [38] [39]
-LaTeX Font Info:    Calculating math sizes for size <5.5> on input line 1676.
+ [28] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] [39]
+LaTeX Font Info:    Calculating math sizes for size <5.5> on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <5.5> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.84998> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <2.75> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <5.5> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.84998> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <2.75> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <5.5> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.84998> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <2.75> not available
-(Font)              size <5> substituted on input line 1676.
+(Font)              size <5> substituted on input line 1680.
 
-LaTeX Font Info:    Calculating math sizes for size <5.8> on input line 1781.
+LaTeX Font Info:    Calculating math sizes for size <5.8> on input line 1785.
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.05998> not available
-(Font)              size <5> substituted on input line 1781.
+(Font)              size <5> substituted on input line 1785.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <2.9> not available
-(Font)              size <5> substituted on input line 1781.
+(Font)              size <5> substituted on input line 1785.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.05998> not available
-(Font)              size <5> substituted on input line 1781.
+(Font)              size <5> substituted on input line 1785.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <2.9> not available
-(Font)              size <5> substituted on input line 1781.
+(Font)              size <5> substituted on input line 1785.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.05998> not available
-(Font)              size <5> substituted on input line 1781.
+(Font)              size <5> substituted on input line 1785.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <2.9> not available
-(Font)              size <5> substituted on input line 1781.
+(Font)              size <5> substituted on input line 1785.
 
-[40] [41] [42] [43] [44] [45] [46] [47]
-Overfull \hbox (20.99974pt too wide) in paragraph at lines 2096--2097
+[40] [41] [42] [43] [44] [45] [46]
+Overfull \hbox (20.99974pt too wide) in paragraph at lines 2100--2101
 \OML/cmm/m/it/12 I[] \OT1/cmr/m/n/12 = 400[] \OMS/cmsy/m/n/12 ^^] \OML/cmm/m/it
 /12 I[] \OT1/cmr/m/n/12 = 28[]87[]$\TU/TimesNewRoman(0)/m/n/12 , $\OML/cmm/m/it
 /12 i[] \OT1/cmr/m/n/12 = 42[] \OML/cmm/m/it/12 > \OT1/cmr/m/n/12 6[]420[]$\TU/
@@ -1293,75 +1287,110 @@ TimesNewRoman(0)/m/n/12 , $\OML/cmm/m/it/12 I[] \OT1/cmr/m/n/12 = 10[] \OML/cmm
 /m/it/12 > I[][] \OT1/cmr/m/n/12 =
  []
 
-LaTeX Font Info:    Calculating math sizes for size <4.3> on input line 2227.
+[47]
+LaTeX Font Info:    Calculating math sizes for size <4.3> on input line 2231.
+
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.3> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.00998> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <2.15> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.3> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.00998> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <2.15> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.3> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.00998> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <2.15> not available
-(Font)              size <5> substituted on input line 2227.
+(Font)              size <5> substituted on input line 2231.
 
-LaTeX Font Info:    Calculating math sizes for size <5.4> on input line 2231.
+LaTeX Font Info:    Calculating math sizes for size <5.4> on input line 2235.
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.77997> not available
-(Font)              size <5> substituted on input line 2231.
+(Font)              size <5> substituted on input line 2235.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <2.7> not available
-(Font)              size <5> substituted on input line 2231.
+(Font)              size <5> substituted on input line 2235.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.77997> not available
-(Font)              size <5> substituted on input line 2231.
+(Font)              size <5> substituted on input line 2235.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <2.7> not available
-(Font)              size <5> substituted on input line 2231.
+(Font)              size <5> substituted on input line 2235.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.77997> not available
-(Font)              size <5> substituted on input line 2231.
+(Font)              size <5> substituted on input line 2235.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <2.7> not available
-(Font)              size <5> substituted on input line 2231.
+(Font)              size <5> substituted on input line 2235.
 
 [48] [49] [50] [51] [52]
 Chương 3.
+LaTeX Font Info:    Calculating math sizes for size <4.6> on input line 2392.
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.21999> not available
+(Font)              size <5> substituted on input line 2392.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <2.3> not available
+(Font)              size <5> substituted on input line 2392.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.21999> not available
+(Font)              size <5> substituted on input line 2392.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <2.3> not available
+(Font)              size <5> substituted on input line 2392.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.21999> not available
+(Font)              size <5> substituted on input line 2392.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <2.3> not available
+(Font)              size <5> substituted on input line 2392.
+
 [53
 
-] [54
+] [54] [55] [56] [57] [58] [59] [60]
+Overfull \hbox (5.58429pt too wide) in paragraph at lines 2650--2651
+\OT1/cmr/m/n/12 0[]928$ \TU/TimesNewRoman(0)/m/n/12 ($\OML/cmm/m/it/12 > \OT1/c
+mr/m/n/12 0[]90$\TU/TimesNewRoman(0)/m/n/12 ), giảm $\OT1/cmr/m/n/12 173 394[]9
+8[]$ \TU/TimesNewRoman(0)/m/n/12 tổn thất điện năng và tiết kiệm $\OT1/cmr/m/n/
+12 264[]43[]$\TU/TimesNewRoman(0)/m/n/12 . 
+ []
 
-] [55
+[61
+
+] [62
 
 ] (main.aux)
  ***********
@@ -1374,15 +1403,15 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 2.85pt have occurred.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: B8EFDF0AF78C025B03AFDE7A88E49ECC;18279.
+(rerunfilecheck)             Checksum: 552EB161889EFBC11F1D2B0AB927375E;19265.
  ) 
 Here is how much of TeX's memory you used:
- 35955 strings out of 402629
- 757117 string characters out of 5439128
- 1344177 words of memory out of 5000000
- 64566 multiletter control sequences out of 15000+600000
- 645794 words of font info for 182 fonts, out of 8000000 for 9000
+ 36532 strings out of 402629
+ 769656 string characters out of 5439128
+ 1360827 words of memory out of 5000000
+ 65139 multiletter control sequences out of 15000+600000
+ 647753 words of font info for 194 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 84i,14n,112p,1325b,7100s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,14n,112p,1342b,7100s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (61 pages).
+Output written on main.pdf (69 pages).
