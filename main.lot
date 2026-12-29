@@ -1,10 +1,10 @@
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {1.1}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Phụ tải của nhà máy cơ khí công nghiệp địa phương.}}{3}{table.caption.6}%
-\contentsline {table}{\numberline {1.2}{Danh sách thiết bị của phân xưởng sửa chữa cơ khí.}}{4}{table.1.2}%
+\contentsline {table}{\numberline {1.2}{Danh sách thiết bị của phân xưởng sửa chữa cơ khí.}}{3}{table.1.2}%
 \contentsline {table}{\numberline {1.3}{Bảng phân nhóm phụ tải phân xưởng sửa chữa cơ khí.}}{12}{table.1.3}%
-\contentsline {table}{\numberline {1.4}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Tổng hợp phụ tải động lực các nhóm của PXSCCK.}}{18}{table.caption.8}%
-\contentsline {table}{\numberline {1.5}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Tổng hợp phụ tải tính toán của các phân xưởng và toàn nhà máy.}}{22}{table.caption.9}%
-\contentsline {table}{\numberline {1.6}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Diện tích, tọa độ tâm phụ tải và thông số biểu đồ phụ tải các phân xưởng.}}{24}{table.caption.10}%
+\contentsline {table}{\numberline {1.4}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Tổng hợp phụ tải động lực các nhóm của PXSCCK.}}{17}{table.caption.8}%
+\contentsline {table}{\numberline {1.5}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Tổng hợp phụ tải tính toán của các phân xưởng và toàn nhà máy.}}{21}{table.caption.9}%
+\contentsline {table}{\numberline {1.6}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Diện tích, tọa độ tâm phụ tải và thông số biểu đồ phụ tải các phân xưởng.}}{23}{table.caption.10}%
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {2.1}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Tọa độ các trạm và chiều dài tuyến cáp trong mặt bằng nhà máy.}}{27}{table.caption.12}%
 \contentsline {table}{\numberline {2.2}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Kết quả chọn dung lượng MBA và kiểm tra quá tải sự cố cho 6 TBAPX.}}{28}{table.caption.13}%
@@ -25,7 +25,7 @@
 \contentsline {table}{\numberline {2.17}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Bảng kiểm tra máy cắt $35\text { kV}$ loại 36GI-E16 (Schneider) tại TPPTT.}}{45}{table.caption.31}%
 \contentsline {table}{\numberline {2.18}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Lựa chọn BI, BU và chống sét van $35\text { kV}$ tại TPPTT \cite {SoTay}.}}{46}{table.caption.32}%
 \contentsline {table}{\numberline {2.19}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Lựa chọn cầu chì $35\text { kV}$, dao cách ly $35\text { kV}$ và aptomat hạ áp $0{,}4\text { kV}$ cho 6 TBAPX.}}{48}{table.caption.33}%
-\contentsline {table}{\numberline {2.20}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Kết quả tính toán và lựa chọn tụ bù DAE YEONG ($380\text { V}$ -- $50\text { Hz}$, 3 pha) tại 6 TBAPX.}}{51}{table.caption.35}%
+\contentsline {table}{\numberline {2.20}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Kết quả tính toán và lựa chọn tụ bù DAE YEONG ($380\text { V}$ -- $50\text { Hz}$, 3 pha) tại 6 TBAPX.}}{50}{table.caption.35}%
 \contentsline {table}{\numberline {2.21}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces So sánh công suất biểu kiến và tổn thất điện năng hàng năm trước và sau khi bù.}}{52}{table.caption.36}%
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {3.1}{\ignorespaces \xpg@aux {}{vietnamese}\ignorespaces Lựa chọn aptomat tổng và các lộ nhánh từ TPP đi TĐL1--TĐL5, TCS.}}{54}{table.caption.38}%

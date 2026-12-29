@@ -2,22 +2,22 @@
 \contentsline {chapter}{LỜI NÓI ĐẦU}{vi}{chapter*.4}%
 \contentsline {chapter}{\numberline {1}XÁC ĐỊNH PHỤ TẢI TÍNH TOÁN CỦA PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ VÀ TOÀN NHÀ MÁY}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Khái quát về nhà máy cơ khí công nghiệp địa phương}{1}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Yêu cầu đề ra}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.2}Yêu cầu đề ra}{1}{section.1.2}%
 \contentsline {section}{\numberline {1.3}Cơ sở lí thuyết các phương pháp xác định phụ tải tính toán}{6}{section.1.3}%
-\contentsline {subsection}{\numberline {1.3.1}Xác định phụ tải tính toán theo công suất đặt và hệ số nhu cầu}{7}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.1}Xác định phụ tải tính toán theo công suất đặt và hệ số nhu cầu}{6}{subsection.1.3.1}%
 \contentsline {subsection}{\numberline {1.3.2}Xác định phụ tải tính toán theo hệ số hình dáng và công suất trung bình}{7}{subsection.1.3.2}%
-\contentsline {subsection}{\numberline {1.3.3}Xác định phụ tải tính toán theo công suất trung bình và độ lệch khỏi giá trị trung bình}{8}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.3}Xác định phụ tải tính toán theo công suất trung bình và độ lệch khỏi giá trị trung bình}{7}{subsection.1.3.3}%
 \contentsline {subsection}{\numberline {1.3.4}Xác định phụ tải tính toán theo hệ số cực đại và công suất trung bình}{8}{subsection.1.3.4}%
 \contentsline {subsection}{\numberline {1.3.5}Xác định phụ tải tính toán theo suất chi phí điện năng cho một đơn vị sản phẩm}{9}{subsection.1.3.5}%
 \contentsline {subsection}{\numberline {1.3.6}Xác định phụ tải tính toán theo suất trang bị điện trên một đơn vị diện tích}{9}{subsection.1.3.6}%
-\contentsline {section}{\numberline {1.4}Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí (PXSCCK)}{10}{section.1.4}%
-\contentsline {subsection}{\numberline {1.4.1}Lựa chọn phương pháp tính toán phụ tải}{10}{subsection.1.4.1}%
-\contentsline {subsection}{\numberline {1.4.2}Phân nhóm phụ tải cho PXSCCK}{10}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.4}Xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí (PXSCCK)}{9}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Lựa chọn phương pháp tính toán phụ tải}{9}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Phân nhóm phụ tải cho PXSCCK}{11}{subsection.1.4.2}%
 \contentsline {subsection}{\numberline {1.4.3}Tính toán phụ tải động lực của PXSCCK}{14}{subsection.1.4.3}%
 \contentsline {subsection}{\numberline {1.4.4}Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK}{18}{subsection.1.4.4}%
-\contentsline {section}{\numberline {1.5}Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}{19}{section.1.5}%
-\contentsline {subsection}{\numberline {1.5.1}Phương pháp tính và thông số tra bảng}{19}{subsection.1.5.1}%
-\contentsline {subsection}{\numberline {1.5.2}Tính toán phụ tải cho từng phân xưởng}{20}{subsection.1.5.2}%
+\contentsline {section}{\numberline {1.5}Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}{18}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Phương pháp tính và thông số tra bảng}{18}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Tính toán phụ tải cho từng phân xưởng}{19}{subsection.1.5.2}%
 \contentsline {subsection}{\numberline {1.5.3}Tổng hợp phụ tải tính toán toàn nhà máy}{21}{subsection.1.5.3}%
 \contentsline {section}{\numberline {1.6}Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy}{22}{section.1.6}%
 \contentsline {subsection}{\numberline {1.6.1}Xác định tâm phụ tải của các phân xưởng và toàn nhà máy}{22}{subsection.1.6.1}%

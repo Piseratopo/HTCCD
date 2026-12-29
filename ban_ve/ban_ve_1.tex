@@ -1,0 +1,228 @@
+% !TEX program = xelatex
+\documentclass[12pt]{article}
+\usepackage[paperwidth=420mm, paperheight=297mm, margin=0mm]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\usepackage{polyglossia}
+\setdefaultlanguage{vietnamese}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{calc, patterns, arrows.meta}
+\pagestyle{empty}
+
+\begin{document}
+\noindent
+\begin{tikzpicture}[x=1mm, y=1mm]
+   % --- Khung tờ giấy A3 (420 x 297 mm) và khung bản vẽ chuẩn ---
+   \useasboundingbox (0,0) rectangle (420,297);
+   \draw[line width=1.4pt] (20,5) rectangle (415,292);
+   \draw[line width=0.5pt] (21.5,6.5) rectangle (413.5,290.5);
+
+   % --- Tiêu đề chính ---
+   \node[font=\Large\bfseries] at (217.5, 281) {BIỂU ĐỒ PHỤ TẢI TOÀN NHÀ MÁY VÀ CÁC PHƯƠNG ÁN MẠNG ĐIỆN CAO ÁP};
+   \node[font=\small\itshape] at (217.5, 274) {(Nhà máy cơ khí công nghiệp địa phương -- Đề số 06: $U_{\text{đm}} = 35\text{ kV}$, $S_N = 250\text{ MVA}$, $L = 11\text{ km}$, $T_{\max} = 5000\text{ giờ/năm}$)};
+
+   % =========================================================
+   % BÊN TRÁI: BIỂU ĐỒ PHỤ TẢI TOÀN NHÀ MÁY (tỉ lệ 1/4000, m=10 kVA/mm2)
+   % =========================================================
+   \node[font=\large\bfseries, text=blue!75!black] at (113, 260) {A. BIỂU ĐỒ PHỤ TẢI ĐIỆN TOÀN NHÀ MÁY};
+   \node[font=\footnotesize] at (113, 253.5) {Tỉ lệ mặt bằng: $1/4000$; tỉ lệ xích công suất: $m = 10\text{ kVA/mm}^2$};
+
+   \begin{scope}[shift={(39.5, 130)}, scale=1.0]
+      \newcommand{\loadcircle}[4]{%
+         \filldraw[pattern=north east lines, pattern color=black!80, draw=black, line width=0.55pt]
+            (#1,#2) -- ($(#1,#2) + (90:#3mm)$)
+            arc[start angle=90, end angle={450-#4}, radius=#3mm] -- cycle;
+         \filldraw[fill=white, draw=black, line width=0.55pt]
+            (#1,#2) -- ($(#1,#2) + ({90-#4}:#3mm)$)
+            arc[start angle={90-#4}, end angle=90, radius=#3mm] -- cycle;
+         \fill[black] (#1,#2) circle[radius=0.35mm];
+      }
+
+      % Khung mặt bằng nhà máy
+      \draw[line width=0.8pt] (0,0) rectangle (146.939,91.609);
+
+      % Hệ trục tọa độ Oxy
+      \draw[-{Stealth[length=2.4mm]}, line width=0.65pt] (0,0) -- (153,0) node[below, font=\footnotesize] {$x\text{ (m)}$};
+      \draw[-{Stealth[length=2.4mm]}, line width=0.65pt] (0,0) -- (0,97) node[left, font=\footnotesize] {$y\text{ (m)}$};
+      \node[below left, font=\footnotesize] at (0,0) {$O$};
+      \foreach \x/\lbl in {25/100, 50/200, 75/300, 100/400, 125/500} {
+         \draw (\x,0) -- (\x,-1.5) node[below, font=\scriptsize] {\lbl};
+      }
+      \foreach \y/\lbl in {25/100, 50/200, 75/300} {
+         \draw (0,\y) -- (-1.5,\y) node[left, font=\scriptsize] {\lbl};
+      }
+
+      % Mũi tên nguồn
+      \node[above, font=\scriptsize\bfseries] at (100.20, 81.5) {Từ HTĐ $35\text{ kV}$ đến};
+      \draw[-{Stealth[length=2.8mm, width=2.0mm]}, line width=1.0pt, red!75!black] (100.20, 81.0) -- (100.20, 67.6);
+
+      % Đường bao 9 phân xưởng
+      \draw[cyan!75!blue, line width=0.7pt] (8.382,64.177) rectangle (28.152,72.771);
+      \draw[cyan!75!blue, line width=0.7pt] (8.382,49.869) rectangle (28.152,58.462);
+      \draw[cyan!75!blue, line width=0.7pt] (53.890,60.579) -- (60.240,60.579) -- (60.240,69.046) -- (72.940,69.046) -- (72.940,76.454) -- (53.890,76.454) -- cycle;
+      \draw[cyan!75!blue, line width=0.7pt] (79.798,58.251) rectangle (89.874,76.242);
+      \draw[cyan!75!blue, line width=0.7pt] (21.082,21.505) rectangle (35.814,27.771);
+      \draw[cyan!75!blue, line width=0.7pt] (61.299,41.360) rectangle (76.031,47.625);
+      \draw[cyan!75!blue, line width=0.7pt] (112.861,35.814) rectangle (127.635,42.079);
+      \draw[cyan!75!blue, line width=0.7pt] (114.977,56.981) rectangle (126.323,67.225);
+      \draw[cyan!75!blue, line width=0.7pt] (54.949,25.442) -- (54.949,15.663) -- (79.798,15.663) -- (79.798,25.231) -- (75.142,25.231) -- (75.142,20.320) -- (59.140,20.320) -- (59.140,25.442) -- cycle;
+
+      % 9 vòng tròn phụ tải
+      \loadcircle{18.267}{68.474}{6.59}{17.35}
+      \loadcircle{18.267}{54.165}{7.02}{14.24}
+      \loadcircle{61.664}{70.560}{4.42}{42.44}
+      \loadcircle{84.836}{67.247}{5.00}{31.41}
+      \loadcircle{28.448}{24.638}{2.21}{68.42}
+      \loadcircle{68.665}{44.492}{4.08}{26.29}
+      \loadcircle{120.248}{38.947}{3.67}{32.35}
+      \loadcircle{120.650}{62.103}{2.76}{38.30}
+      \loadcircle{67.431}{19.331}{2.59}{73.41}
+
+      % Nhãn công suất từng phân xưởng
+      \node[above, font=\scriptsize] at (18.27, 75.5) {\textbf{(1)} $1366{,}31$};
+      \node[below, font=\scriptsize] at (18.27, 46.7) {\textbf{(2)} $1549{,}79$};
+      \node[above, font=\scriptsize] at (63.40, 76.9) {\textbf{(3)} $612{,}45$};
+      \node[below, font=\scriptsize] at (84.84, 57.6) {\textbf{(4)} $785{,}09$};
+      \node[above, font=\scriptsize] at (28.45, 28.2) {\textbf{(5)} $153{,}92$};
+      \node[below, font=\scriptsize] at (68.66, 39.8) {\textbf{(6)} $522{,}54$};
+      \node[right, font=\scriptsize] at (128.1, 38.95) {\textbf{(7)} $422{,}68$};
+      \node[right, font=\scriptsize] at (126.8, 62.10) {\textbf{(8)} $239{,}87$};
+      \node[below, font=\scriptsize] at (67.43, 15.0) {\textbf{(9)} $210{,}12$};
+
+      % Tâm phụ tải M(X0; Y0)
+      \draw[red!80!black, line width=0.65pt] (47.58,57.31) -- (51.98,57.31) (49.78,55.11) -- (49.78,59.51);
+      \filldraw[fill=white, draw=red!80!black, line width=0.7pt] (49.78,57.31) circle[radius=1.2mm];
+      \fill[red!80!black] (49.78,57.31) circle[radius=0.45mm];
+      \node[below, font=\scriptsize\bfseries, text=red!80!black] at (49.78,54.5) {$M(199{,}11;\,229{,}23)$};
+
+      % Chú giải
+      \draw[line width=0.55pt, fill=white] (93.5,2.5) rectangle (144.8,24.5);
+      \filldraw[pattern=north east lines, pattern color=black!80, draw=black, line width=0.45pt] (96.0,19.2) rectangle (101.0,22.2);
+      \node[right, font=\scriptsize] at (102.0,20.7) {Phụ tải động lực};
+      \filldraw[fill=white, draw=black, line width=0.45pt] (96.0,14.2) rectangle (101.0,17.2);
+      \node[right, font=\scriptsize] at (102.0,15.7) {Phụ tải chiếu sáng};
+      \filldraw[fill=white, draw=red!80!black, line width=0.6pt] (98.5,10.7) circle[radius=1.0mm];
+      \fill[red!80!black] (98.5,10.7) circle[radius=0.4mm];
+      \node[right, font=\scriptsize] at (102.0,10.7) {Tâm phụ tải toàn nhà máy};
+      \node[right, font=\scriptsize] at (95.5,5.5) {Đơn vị ghi trên hình: $\text{kVA}$};
+   \end{scope}
+
+   % Bảng tổng hợp phụ tải dưới hình A
+   \node[anchor=north west, font=\scriptsize] at (32, 114) {
+      \begin{tabular}{|c|l|r|r|r|r|c|}
+         \hline
+         \textbf{TT} & \textbf{Phân xưởng / phòng ban} & \textbf{$P_{\text{tt}}$ (kW)} & \textbf{$Q_{\text{tt}}$ (kVAr)} & \textbf{$S_{\text{tt}}$ (kVA)} & \textbf{$R_i$ (mm)} & \textbf{Loại} \\ \hline
+         1 & PX tiện cơ khí & 845,77 & 1073,07 & 1366,31 & 6,59 & I \\ \hline
+         2 & PX dập & 1030,77 & 1157,31 & 1549,79 & 7,02 & I \\ \hline
+         3 & PX lắp ráp số 1 & 396,77 & 466,55 & 612,45 & 4,42 & I \\ \hline
+         4 & PX lắp ráp số 2 & 498,50 & 606,52 & 785,09 & 5,00 & I \\ \hline
+         5 & PX sửa chữa cơ khí (PXSCCK) & 116,60 & 100,48 & 153,92 & 2,21 & III \\ \hline
+         6 & Phòng thí nghiệm trung tâm & 404,54 & 330,75 & 522,54 & 4,08 & I \\ \hline
+         7 & Phòng kiểm định thử nghiệm & 329,62 & 264,60 & 422,68 & 3,67 & I \\ \hline
+         8 & Trạm bơm & 209,82 & 116,25 & 239,87 & 2,76 & III \\ \hline
+         9 & Phòng thiết kế & 188,42 & 93,00 & 210,12 & 2,59 & III \\ \hline
+         \multicolumn{2}{|c|}{\textbf{Toàn nhà máy ($K_{\text{đt}} = 0{,}85$)}} & \textbf{3417,69} & \textbf{3577,25} & \textbf{4947,46} & \textbf{$\cos\varphi=0{,}69$} & -- \\ \hline
+      \end{tabular}
+   };
+
+   % Đường phân cách dọc
+   \draw[dashed, gray!60!black, line width=0.6pt] (217.5, 48) -- (217.5, 267);
+
+   % =========================================================
+   % BÊN PHẢI: PHƯƠNG ÁN MẠNG ĐIỆN CAO ÁP (PA1 & PA2)
+   % =========================================================
+   \node[font=\large\bfseries, text=blue!75!black] at (315, 260) {B. PHƯƠNG ÁN BỐ TRÍ MẠNG ĐIỆN CAO ÁP -- HẠ ÁP};
+   \node[font=\footnotesize] at (315, 253.5) {PA1: TBATG $35/10{,}5\text{ kV}$ ($2\times 4000\text{ kVA}$) \quad|\quad PA2 (chọn): TPPTT $35\text{ kV}$ dẫn sâu};
+
+   \begin{scope}[shift={(242, 130)}, scale=1.0]
+      \node[anchor=south west, inner sep=0] at (-2.40, -2.73) {\includegraphics[scale=1, clip]{../figures/so_do_nha_may.pdf}};
+
+      % Trạm trung tâm
+      \filldraw[fill=red!20, draw=red!75!black, line width=0.8pt] (94.75, 62.44) rectangle (105.75, 67.56);
+      \node[font=\fontsize{4.8pt}{5.3pt}\selectfont\bfseries, text=red!75!black, align=center] at (100.25, 65.00) {TBATG /\\TPPTT};
+
+      % 6 TBAPX
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (28.15, 66.8) rectangle (31.3, 70.2);
+      \node[above, font=\tiny\bfseries, text=blue!75!black] at (29.7, 70.3) {B1};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (26.8, 46.8) rectangle (30.2, 49.87);
+      \node[left, font=\tiny\bfseries, text=blue!75!black] at (26.5, 48.0) {B2};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (64.8, 66.246) rectangle (68.3, 69.046);
+      \node[right, font=\tiny\bfseries, text=blue!75!black] at (68.5, 67.65) {B3};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (83.0, 55.451) rectangle (86.5, 58.251);
+      \node[left, font=\tiny\bfseries, text=blue!75!black] at (82.8, 56.85) {B4};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (76.03, 42.8) rectangle (79.2, 46.2);
+      \node[right, font=\tiny\bfseries, text=blue!75!black] at (79.4, 44.5) {B5};
+      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.6pt] (118.5, 42.08) rectangle (122.0, 44.9);
+      \node[left, font=\tiny\bfseries, text=blue!75!black] at (118.2, 43.8) {B6};
+
+      % 6 tuyến cáp trung áp lộ kép
+      \draw[blue!75!black, line width=0.9pt] (98.9, 62.44) -- (98.9, 52.6) -- (35.5, 52.6) -- (35.5, 68.5) -- (31.3, 68.5);
+      \draw[blue!75!black, line width=0.9pt] (100.6, 62.44) -- (100.6, 51.2) -- (33.5, 51.2) -- (33.5, 48.3) -- (30.2, 48.3);
+      \draw[blue!75!black, line width=0.9pt] (97.2, 62.44) -- (97.2, 54.0) -- (66.55, 54.0) -- (66.55, 66.246);
+      \draw[blue!75!black, line width=0.9pt] (95.5, 62.44) -- (95.5, 56.85) -- (86.5, 56.85);
+      \draw[blue!75!black, line width=0.9pt] (102.3, 62.44) -- (102.3, 49.8) -- (77.6, 49.8) -- (77.6, 46.2);
+      \draw[blue!75!black, line width=0.9pt] (104.2, 62.44) -- (104.2, 52.4) -- (119.3, 52.4) -- (119.3, 44.9);
+
+      % 3 tuyến cáp hạ áp 0,4 kV
+      \draw[green!55!black, densely dashed, line width=0.95pt] (28.5, 46.8) -- (28.5, 27.77);
+      \node[right, font=\tiny, text=green!45!black, fill=white, inner sep=1pt] at (29.0, 36.5) {$0{,}4\text{ kV}$ ($95\text{ m}$)};
+      \draw[green!55!black, densely dashed, line width=0.95pt] (77.6, 42.8) -- (77.6, 25.23);
+      \node[right, font=\tiny, text=green!45!black, fill=white, inner sep=1pt] at (78.2, 33.5) {$0{,}4\text{ kV}$ ($85\text{ m}$)};
+      \draw[green!55!black, densely dashed, line width=0.95pt] (121.2, 44.9) -- (121.2, 56.98);
+      \node[right, font=\tiny, text=green!45!black, fill=white, inner sep=1pt] at (121.7, 50.8) {$0{,}4\text{ kV}$ ($65\text{ m}$)};
+
+      % Chú giải dưới hình
+      \draw[fill=gray!4, draw=black!50, line width=0.5pt] (0, -15.5) rectangle (146.94, -4.5);
+      \filldraw[fill=red!20, draw=red!75!black] (3.0, -9.2) rectangle (7.5, -6.7);
+      \node[anchor=west, font=\scriptsize] at (8.5, -7.95) {PA1: TBATG $35/10{,}5\text{ kV}$ ($2\times 4000\text{ kVA}$) \;|\; PA2: TPPTT $35\text{ kV}$};
+      \filldraw[fill=blue!20, draw=blue!75!black] (3.0, -13.6) rectangle (7.5, -11.1);
+      \node[anchor=west, font=\scriptsize] at (8.5, -12.35) {TBAPX B1--B6 (2 MBA)};
+      \draw[blue!75!black, line width=0.9pt] (48.0, -12.35) -- (54.0, -12.35);
+      \node[anchor=west, font=\scriptsize] at (55.0, -12.35) {Cáp lộ kép $10/35\text{ kV}$};
+      \draw[green!55!black, densely dashed, line width=0.9pt] (94.0, -12.35) -- (100.0, -12.35);
+      \node[anchor=west, font=\scriptsize] at (101.0, -12.35) {Cáp hạ áp $0{,}4\text{ kV}$};
+   \end{scope}
+
+   % Bảng so sánh kinh tế - kĩ thuật PA1 vs PA2
+   \node[anchor=north west, font=\scriptsize] at (228, 108) {
+      \begin{tabular}{|l|r|r|}
+         \hline
+         \textbf{Chỉ tiêu so sánh kinh tế -- kĩ thuật} & \textbf{PA1 (TBATG $35/10{,}5\text{ kV}$)} & \textbf{PA2 (TPPTT $35\text{ kV}$)} \\ \hline
+         Tổng tổn thất điện năng $\Delta A$ (kWh/năm) & 476\,995,31 & 321\,040,70 \\ \hline
+         Vốn đầu tư ban đầu $V$ (triệu đồng) & 11\,102,03 & 11\,599,63 \\ \hline
+         Chi phí khấu hao \& thu hồi vốn (tr.đ/năm) & 3\,330,61 & 3\,479,89 \\ \hline
+         Chi phí tổn thất điện năng (tr.đ/năm) & 727,42 & 489,59 \\ \hline
+         \textbf{Hàm chi phí quy đổi $Z$ (tr.đ/năm)} & \textbf{4\,058,03} & \textbf{3\,969,48 (CHỌN)} \\ \hline
+      \end{tabular}
+   };
+
+   % Ghi chú chọn MBA 6 TBAPX
+   \node[anchor=north west, font=\scriptsize, text width=180mm, align=left] at (228, 69) {
+      \textbf{Cấu hình 6 TBAPX (PA2 -- $35/0{,}4\text{ kV}$, Đông Anh):}\\
+      B1: $2\times 1000\text{ kVA}$ (PX1);
+      B2: $2\times 1250\text{ kVA}$ (PX2 + PX5);
+      B3: $2\times 560\text{ kVA}$ (PX3);\\
+      B4: $2\times 630\text{ kVA}$ (PX4);
+      B5: $2\times 400\text{ kVA}$ (PX6 + PX9);
+      B6: $2\times 400\text{ kVA}$ (PX7 + PX8).
+   };
+
+   % =========================================================
+   % KHUNG TÊN CHUẨN ĐHBK HÀ NỘI (GÓC DƯỚI PHẢI)
+   % =========================================================
+   \draw[line width=0.9pt, fill=white] (228.5, 6.5) rectangle (413.5, 42.5);
+   \draw[line width=0.5pt] (228.5, 24.5) -- (413.5, 24.5);
+   \draw[line width=0.5pt] (228.5, 15.5) -- (360, 15.5);
+   \draw[line width=0.5pt] (300, 6.5) -- (300, 24.5);
+   \draw[line width=0.5pt] (360, 6.5) -- (360, 42.5);
+   \node[font=\footnotesize\bfseries, align=center] at (294.25, 33.5) {ĐẠI HỌC BÁCH KHOA HÀ NỘI -- TRƯỜNG ĐIỆN -- ĐIỆN TỬ\\BÀI TẬP LỚN HỆ THỐNG CUNG CẤP ĐIỆN (ĐỀ 06 -- 175762-027)};
+   \node[font=\scriptsize\bfseries, align=center] at (386.75, 33.5) {BẢN VẼ SỐ\\{\large 01 / 03}};
+   \node[font=\scriptsize, anchor=west] at (231, 20) {\textbf{SV:} Bùi Nhật Minh};
+   \node[font=\scriptsize, anchor=west] at (231, 11) {\textbf{MSSV:} 20232585};
+   \node[font=\scriptsize, anchor=west] at (302, 20) {\textbf{Tên BV:} Biểu đồ phụ tải};
+   \node[font=\scriptsize, anchor=west] at (302, 11) {\& phương án mạng cao áp};
+   \node[font=\scriptsize, align=center] at (386.75, 15.5) {\textbf{Khổ giấy: A3}\\Tỉ lệ: $1/4000$};
+\end{tikzpicture}
+\end{document}

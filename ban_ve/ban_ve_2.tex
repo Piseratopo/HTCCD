@@ -1,0 +1,189 @@
+% !TEX program = xelatex
+\documentclass[12pt]{article}
+\usepackage[paperwidth=420mm, paperheight=297mm, margin=0mm]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\usepackage{polyglossia}
+\setdefaultlanguage{vietnamese}
+\usepackage{amsmath, amssymb}
+\usepackage{tikz}
+\usetikzlibrary{calc, arrows.meta}
+\pagestyle{empty}
+
+\begin{document}
+\noindent
+\begin{tikzpicture}[x=1mm, y=1mm, >=Stealth]
+   % --- Khung tờ giấy A3 (420 x 297 mm) ---
+   \useasboundingbox (0,0) rectangle (420,297);
+   \draw[line width=1.4pt] (20,5) rectangle (415,292);
+   \draw[line width=0.5pt] (21.5,6.5) rectangle (413.5,290.5);
+
+   % --- Tiêu đề chính ---
+   \node[font=\Large\bfseries] at (217.5, 281) {SƠ ĐỒ NGUYÊN LÍ MẠNG ĐIỆN CAO ÁP $35\text{ kV}$ TOÀN NHÀ MÁY};
+   \node[font=\small\itshape] at (217.5, 274) {(Phương án 2 được chọn -- Trạm phân phối trung tâm TPPTT $35\text{ kV}$ dẫn sâu, bù phân tán $2600\text{ kVAr}$ tại 6 TBAPX)};
+
+   % --- Macro kí hiệu ---
+   \newcommand{\mcSym}[2]{%
+      \filldraw[fill=white, draw=black, line width=0.7pt] (#1-2.0,#2-2.0) rectangle (#1+2.0,#2+2.0);
+      \draw[line width=0.5pt] (#1-2.0,#2-2.0) -- (#1+2.0,#2+2.0);
+   }
+   \newcommand{\biSym}[2]{%
+      \draw[line width=0.6pt] (#1,#2+0.8) circle[radius=1.2mm];
+      \draw[line width=0.6pt] (#1,#2-0.8) circle[radius=1.2mm];
+   }
+   \newcommand{\clSym}[2]{%
+      \draw[fill=white] (#1,#2+1.4) circle[radius=0.65mm];
+      \draw[fill=white] (#1,#2-1.4) circle[radius=0.65mm];
+      \draw[line width=0.7pt] (#1,#2-1.4) -- (#1+2.0,#2+1.0);
+   }
+   \newcommand{\ccSym}[2]{%
+      \filldraw[fill=white, draw=black, line width=0.65pt] (#1-1.3,#2-2.8) rectangle (#1+1.3,#2+2.8);
+      \draw[line width=0.55pt] (#1,#2-2.8) -- (#1,#2+2.8);
+   }
+   \newcommand{\atmSym}[2]{%
+      \draw[line width=0.7pt] (#1-1.5,#2+1.5) -- (#1+1.5,#2-1.5);
+      \draw[line width=0.7pt] (#1+1.5,#2+1.5) -- (#1-1.5,#2-1.5);
+      \draw[fill=white] (#1,#2-1.9) circle[radius=0.55mm];
+      \draw[fill=white] (#1,#2+1.9) circle[radius=0.55mm];
+   }
+   \newcommand{\csvSym}[3]{% (x, y, label)
+      \draw[line width=0.55pt] (#1,#2) -- (#1+5.5,#2) -- (#1+5.5,#2-2.8);
+      \draw[fill=white, line width=0.55pt] (#1+4.2,#2-2.8) rectangle (#1+6.8,#2-6.8);
+      \draw[line width=0.55pt] (#1+5.5,#2-6.8) -- (#1+5.5,#2-8.5);
+      \draw[line width=0.55pt] (#1+3.8,#2-8.5) -- (#1+7.2,#2-8.5);
+      \draw[line width=0.5pt] (#1+4.4,#2-9.3) -- (#1+6.6,#2-9.3);
+      \node[right, font=\tiny] at (#1+7.1,#2-4.8) {#3};
+   }
+   \newcommand{\capSym}[2]{% tụ bù 3 pha (x,y)
+      \draw[line width=0.6pt] (#1,#2) -- (#1,#2-3.5);
+      \draw[line width=0.8pt] (#1-2.2,#2-3.5) -- (#1+2.2,#2-3.5);
+      \draw[line width=0.8pt] (#1-2.2,#2-5.0) -- (#1+2.2,#2-5.0);
+      \draw[line width=0.6pt] (#1,#2-5.0) -- (#1,#2-7.0);
+      \draw[line width=0.5pt] (#1-1.6,#2-7.0) -- (#1+1.6,#2-7.0);
+   }
+
+   % --- Nguồn 35 kV ---
+   \node[font=\normalsize\bfseries] at (217.5, 261) {Từ Trạm biến áp khu vực $35\text{ kV}$ ($S_N = 250\text{ MVA}$) -- ĐDK lộ kép AC-50 ($L = 11\text{ km}$)};
+   \foreach \sx/\lbl in {135/Lộ 1, 300/Lộ 2} {
+      \draw[line width=1.0pt, ->] (\sx, 256) -- (\sx, 246);
+      \draw[line width=0.95pt] (\sx, 246) -- (\sx, 200);
+      \node[left, font=\footnotesize\bfseries] at (\sx-2.5, 251) {\lbl};
+      \csvSym{\sx}{243}{3EG5}
+      \clSym{\sx}{232}
+      \node[left, font=\scriptsize] at (\sx-2.2, 232) {РВЗ-1/35/400};
+      \biSym{\sx}{221}
+      \node[left, font=\scriptsize] at (\sx-2.2, 221) {4ME16 ($100/5\text{ A}$)};
+      \mcSym{\sx}{209}
+      \node[left, font=\scriptsize] at (\sx-2.6, 209) {36GI-E16};
+   }
+
+   % --- Khung bao TPPTT 35 kV ---
+   \draw[dashed, red!70!black, line width=0.8pt] (30, 173) rectangle (405, 244.5);
+   \node[anchor=north west, font=\scriptsize\bfseries, text=red!70!black, fill=white, inner sep=1.2pt, align=left] at (34, 242.5) {TRẠM PHÂN PHỐI TRUNG TÂM TPPTT $35\text{ kV}$\\(15 MC 36GI-E16, TG đồng M$25\times 3\text{ mm}^2$)};
+
+   % --- Thanh góp TG1, TG2 và MC_PĐ ---
+   \draw[line width=2.8pt, blue!75!black] (34, 200) -- (203, 200);
+   \draw[line width=2.8pt, blue!75!black] (232, 200) -- (401, 200);
+   \node[above, font=\small\bfseries, text=blue!75!black] at (64, 202.2) {TG1 -- M$25\times 3$ ($35\text{ kV}$)};
+   \node[above, font=\small\bfseries, text=blue!75!black] at (371, 202.2) {TG2 -- M$25\times 3$ ($35\text{ kV}$)};
+   \draw[line width=0.9pt] (203, 200) -- (232, 200);
+   \mcSym{217.5}{200}
+   \node[above, font=\footnotesize\bfseries] at (217.5, 203.2) {MC$_{\text{PĐ}}$};
+   \node[below, font=\scriptsize, text=red!70!black] at (217.5, 197.0) {36GI-E16 (ATS)};
+
+   % --- BU trên 2 phân đoạn thanh góp ---
+   \foreach \bx in {188, 247} {
+      \draw[line width=0.7pt] (\bx, 200) -- (\bx, 214);
+      \draw[fill=white, line width=0.7pt] (\bx, 216.2) circle[radius=2.2mm];
+      \draw[fill=white, line width=0.7pt] (\bx, 219.2) circle[radius=2.2mm];
+      \node[above, font=\scriptsize] at (\bx, 222.2) {НОМ-35};
+   }
+
+   % --- 6 TBAPX (B1..B6) nối hình tia lộ kép từ TG1 & TG2 ---
+   \foreach \i/\cx/\name/\mba/\len/\fuse/\atm/\cap/\sub in {
+      1/57/B1/1000/405/40 A/S2500/750/PX1 (Loại I),
+      2/121/B2/1250/365/40 A/S3200/800/{PX2 + PX5 (95 m)},
+      3/185/B3/560/240/20 A/S1250/300/PX3 (Loại I),
+      4/250/B4/630/105/20 A/S1600/400/PX4 (Loại I),
+      5/314/B5/400/195/10 A/S1000/200/{PX6 + PX9 (85 m)},
+      6/378/B6/400/175/10 A/S1000/150/{PX7 + PX8 (65 m)}
+   } {
+      \pgfmathsetmacro{\xa}{\cx - 14}
+      \pgfmathsetmacro{\xb}{\cx + 14}
+      \pgfmathsetmacro{\ta}{42 + (\i - 1)*26.5}
+      \pgfmathsetmacro{\tb}{260 + (\i - 1)*26.5}
+      \pgfmathsetmacro{\ya}{164 - (\i - 1)*3.6}
+      \pgfmathsetmacro{\yb}{162 - (6 - \i)*3.6}
+
+      % Lộ xuất tuyến từ TG1
+      \draw[line width=0.65pt] (\ta, 200) -- (\ta, \ya) -- (\xa, \ya) -- (\xa, 114);
+      \mcSym{\ta}{189}
+      \biSym{\ta}{179}
+      \node[above, font=\fontsize{5pt}{5.5pt}\selectfont, fill=white, inner sep=0.6pt] at (\xa+2, \ya+0.8) {\len\ m};
+
+      % Lộ xuất tuyến từ TG2
+      \draw[line width=0.65pt] (\tb, 200) -- (\tb, \yb) -- (\xb, \yb) -- (\xb, 114);
+      \mcSym{\tb}{189}
+      \biSym{\tb}{179}
+
+      % Khung bao TBAPX
+      \draw[dashed, blue!65!black, line width=0.65pt] (\cx-26.5, 68) rectangle (\cx+26.5, 134);
+      \node[above, font=\scriptsize\bfseries, text=blue!75!black, fill=white, inner sep=1.2pt] at (\cx, 134.5) {\name\ ($2\times \mba\text{ kVA}$ -- $35/0{,}4\text{ kV}$)};
+
+      % Hai nhánh MBA
+      \foreach \px in {\xa, \xb} {
+         \clSym{\px}{126}
+         \ccSym{\px}{115}
+         \draw[fill=white, line width=0.8pt] (\px, 102.5) circle[radius=4.0mm];
+         \draw[fill=white, line width=0.8pt] (\px, 96.5) circle[radius=4.0mm];
+         \draw[line width=0.7pt] (\px, 92.5) -- (\px, 81);
+         \atmSym{\px}{86.5}
+      }
+      \node[font=\fontsize{5.5pt}{6pt}\selectfont, text=gray!75!black] at (\cx, 120) {РВЗ-1};
+      \node[font=\fontsize{5.5pt}{6pt}\selectfont, text=gray!75!black] at (\cx, 113) {ПК-35 (\fuse)};
+
+      % Thanh góp hạ áp 0,4 kV phân đoạn
+      \draw[line width=2.2pt, green!50!black] (\cx-24, 81) -- (\cx-4, 81);
+      \draw[line width=2.2pt, green!50!black] (\cx+4, 81) -- (\cx+24, 81);
+      \draw[line width=0.7pt] (\cx-4, 81) -- (\cx+4, 81);
+      \atmSym{\cx}{81}
+
+      % Tụ bù DAE YEONG đặt trên thanh cái hạ áp
+      \capSym{\cx-21}{81}
+      \capSym{\cx+21}{81}
+      \node[font=\fontsize{5pt}{5.5pt}\selectfont, text=red!70!black] at (\cx, 72.5) {Tụ bù: \cap\ kVAr};
+
+      % Lộ ra phụ tải
+      \draw[line width=0.65pt, ->] (\cx-11, 81) -- (\cx-11, 61);
+      \draw[line width=0.65pt, ->] (\cx+11, 81) -- (\cx+11, 61);
+      \node[below, font=\scriptsize\bfseries] at (\cx, 60.5) {\sub};
+      \node[below, font=\fontsize{5.5pt}{6pt}\selectfont, text=gray!75!black] at (\cx, 55.5) {ATM: \atm/F3 (Clipsal)};
+   }
+
+   % --- Bảng chú thích thiết bị chính (góc dưới trái) ---
+   \draw[fill=gray!4, draw=black!50, line width=0.6pt] (28, 6.5) rectangle (220, 42.5);
+   \node[anchor=north west, font=\scriptsize, align=left] at (32, 40.5) {
+      \textbf{DANH MỤC THIẾT BỊ CHÍNH MẠNG CAO ÁP $35\text{ kV}$:}\\
+      -- ĐDK nguồn về TPPTT: Lộ kép AC-50, $L = 11\text{ km}$ ($R_{\text{đd}} = 7{,}15\ \Omega$, $X_{\text{đd}} = 4{,}345\ \Omega$/1 mạch).\\
+      -- TPPTT $35\text{ kV}$: 15 MC 36GI-E16 ($36\text{ kV}$, $1250\text{ A}$, $I_c=16\text{ kA}$), BI 4ME16 ($100/5$ \& $50/5\text{ A}$),\\
+      \quad BU НОМ-35 (6 máy), CSV 3EG5 (2 bộ), DCL РВЗ-1/35/400, TG M$25\times 3$, sứ ОФ-35-375.\\
+      -- Cáp ngầm trung áp: 12 lộ Cu/XLPE $3\times 35\text{ mm}^2$ ($20/35\text{ kV}$); kiểm tra ổn định nhiệt đạt ($F_{\text{ôđn}} = 10{,}75\text{ mm}^2$).\\
+      -- TBAPX B1--B6: 12 MBA dầu Đông Anh, 12 bộ (CSV 3EG5 + DCL РВЗ-1 + CC ПК-35), 18 ATM Clipsal S.\\
+      -- Tụ bù hạ áp DAE YEONG ($380\text{ V}$): 22 bộ, tổng $2600\text{ kVAr}$ ($\cos\varphi$: $0{,}69 \to 0{,}928$).
+   };
+
+   % --- KHUNG TÊN CHUẨN ĐHBK HÀ NỘI ---
+   \draw[line width=0.9pt, fill=white] (228.5, 6.5) rectangle (413.5, 42.5);
+   \draw[line width=0.5pt] (228.5, 24.5) -- (413.5, 24.5);
+   \draw[line width=0.5pt] (228.5, 15.5) -- (360, 15.5);
+   \draw[line width=0.5pt] (300, 6.5) -- (300, 24.5);
+   \draw[line width=0.5pt] (360, 6.5) -- (360, 42.5);
+   \node[font=\footnotesize\bfseries, align=center] at (294.25, 33.5) {ĐẠI HỌC BÁCH KHOA HÀ NỘI -- TRƯỜNG ĐIỆN -- ĐIỆN TỬ\\BÀI TẬP LỚN HỆ THỐNG CUNG CẤP ĐIỆN (ĐỀ 06 -- 175762-027)};
+   \node[font=\scriptsize\bfseries, align=center] at (386.75, 33.5) {BẢN VẼ SỐ\\{\large 02 / 03}};
+   \node[font=\scriptsize, anchor=west] at (231, 20) {\textbf{SV:} Bùi Nhật Minh};
+   \node[font=\scriptsize, anchor=west] at (231, 11) {\textbf{MSSV:} 20232585};
+   \node[font=\scriptsize, anchor=west] at (302, 20) {\textbf{Tên BV:} Sơ đồ nguyên lí};
+   \node[font=\scriptsize, anchor=west] at (302, 11) {mạng điện cao áp $35\text{ kV}$};
+   \node[font=\scriptsize, align=center] at (386.75, 15.5) {\textbf{Khổ giấy: A3}\\Phương án 2};
+\end{tikzpicture}
+\end{document}

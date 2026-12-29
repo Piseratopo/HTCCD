@@ -138,7 +138,7 @@ Hệ thống cung cấp điện đảm bảo năng lượng cho toàn bộ dây 
 
 Bài tập lớn môn \textit{Hệ thống cung cấp điện} với đề tài ``Thiết kế cung cấp điện cho một nhà máy cơ khí công nghiệp địa phương'' (Đề số 06 -- mã đề 175762-027) gồm ba phần chính: xác định phụ tải tính toán của phân xưởng sửa chữa cơ khí và toàn nhà máy; thiết kế mạng điện cao áp $35\text{ kV}$ và bù công suất phản kháng cho toàn nhà máy; thiết kế mạng điện hạ áp $0{,}4\text{ kV}$ và nối đất an toàn cho phân xưởng sửa chữa cơ khí.
 
-Sinh viên xin chân thành cảm ơn giảng viên hướng dẫn cùng các thầy cô thuộc Trường Điện -- Điện tử, Đại học Bách khoa Hà Nội đã hướng dẫn và cung cấp tài liệu chuyên môn trong quá trình thực hiện bài tập lớn. Do hạn chế về kinh nghiệm thực tế, thuyết minh khó tránh khỏi thiếu sót; tác giả mong nhận được ý kiến đóng góp từ giảng viên hướng dẫn để tiếp tục hoàn thiện.
+Em xin chân thành cảm ơn giảng viên, Đại học Bách khoa Hà Nội đã hướng dẫn và cung cấp tài liệu chuyên môn trong quá trình thực hiện bài tập lớn.
 
 \newpage
 \pagenumbering{arabic}
@@ -151,14 +151,9 @@ Sinh viên xin chân thành cảm ơn giảng viên hướng dẫn cùng các th
 \section{Khái quát về nhà máy cơ khí công nghiệp địa phương}
 Nhà máy cơ khí công nghiệp địa phương chế tạo, gia công chi tiết máy, lắp ráp thiết bị và sửa chữa phục hồi máy móc cơ -- điện phục vụ sản xuất tại địa phương. Nhà máy làm việc 3 ca, thời gian sử dụng công suất lớn nhất $T_{\max} = 5000\text{ giờ/năm}$.
 
-Mặt bằng tổng thể của nhà máy (tỉ lệ $1/4000$) được quy hoạch thành các phân xưởng sản xuất chính, các bộ phận phụ trợ và khu hành chính -- kĩ thuật, cụ thể gồm 9 phân xưởng/phòng ban và hệ thống chiếu sáng:
-\begin{itemize}
-   \item \textbf{Khối sản xuất chính:} Phân xưởng tiện cơ khí, Phân xưởng dập, Phân xưởng lắp ráp số 1 và Phân xưởng lắp ráp số 2. Đây là các phân xưởng có quy mô công suất lớn, tập trung nhiều máy móc gia công cơ khí và dây chuyền lắp ráp liên hoàn.
-   \item \textbf{Khối kĩ thuật và kiểm định:} Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm, đảm nhiệm công tác đo lường, kiểm tra chất lượng vật liệu và sản phẩm.
-   \item \textbf{Khối phụ trợ và thiết kế:} Phân xưởng sửa chữa cơ khí (gồm các bộ phận: máy công cụ, lắp ráp, hàn hơi, sửa chữa điện, đúc đồng và buồng nạp điện), Trạm bơm và Phòng thiết kế.
-\end{itemize}
+Mặt bằng tổng thể của nhà máy (tỉ lệ $1/4000$) được quy hoạch thành các phân xưởng sản xuất chính, các bộ phận phụ trợ và khu hành chính -- kĩ thuật, cụ thể gồm 9 phân xưởng/phòng ban và hệ thống chiếu sáng: Phân xưởng tiện cơ khí, Phân xưởng dập, Phân xưởng lắp ráp số 1, Phân xưởng lắp ráp số 2, Phòng thí nghiệm trung tâm, Phòng kiểm định thử nghiệm, Phân xưởng sửa chữa cơ khí (PXSCCK), Trạm bơm và Phòng thiết kế.
 
-Xét về yêu cầu độ tin cậy cung cấp điện, phần lớn các phân xưởng sản xuất chính và phòng thí nghiệm, kiểm định (gồm PX tiện cơ khí, PX dập, PX lắp ráp số 1, PX lắp ráp số 2, Phòng thí nghiệm trung tâm và Phòng kiểm định thử nghiệm) đều thuộc hộ tiêu thụ loại I. Việc mất điện đột ngột tại các khu vực này có thể gây hư hỏng sản phẩm, ngưng trệ dây chuyền sản xuất hàng loạt và thiệt hại lớn về kinh tế, do đó đòi hỏi hệ thống cung cấp điện phải có độ tin cậy cao (được cấp từ hai nguồn độc lập hoặc có phương án dự phòng phù hợp). Các khu vực còn lại như PX sửa chữa cơ khí, Trạm bơm và Phòng thiết kế thuộc hộ tiêu thụ loại III, cho phép gián đoạn cung cấp điện trong thời gian sửa chữa, thay thế thiết bị sự cố.
+Xét về yêu cầu độ tin cậy cung cấp điện, phần lớn các phân xưởng sản xuất chính và phòng thí nghiệm, kiểm định đều thuộc hộ tiêu thụ loại I. Việc mất điện đột ngột tại các khu vực này có thể gây hư hỏng sản phẩm, ngưng trệ dây chuyền sản xuất hàng loạt và thiệt hại lớn về kinh tế, do đó đòi hỏi hệ thống cung cấp điện phải có độ tin cậy cao. Các khu vực còn lại như PXSCCK, Trạm bơm và Phòng thiết kế thuộc hộ tiêu thụ loại III, cho phép gián đoạn cung cấp điện trong thời gian sửa chữa, thay thế thiết bị sự cố.
 
 \begin{figure}[h]
    \centering
@@ -342,8 +337,8 @@ Phương pháp này thường được dùng để xác định phụ tải tín
 \end{equation}
 Trong đó:
 \begin{itemize}
-   \item $k_{\text{nc}}$: hệ số nhu cầu của thiết bị hoặc nhóm thiết bị (tra trong sổ tay kĩ thuật).
-   \item $P_{\text{đ}}$: tổng công suất đặt của thiết bị hoặc nhóm thiết bị ($\text{kW}$); trong tính toán kĩ thuật có thể xem gần đúng $P_{\text{đ}} \approx P_{\text{đm}}$.
+   \item $k_{\text{nc}}$: hệ số nhu cầu của thiết bị hoặc nhóm thiết bị.
+   \item $P_{\text{đ}}$: tổng công suất đặt của thiết bị hoặc nhóm thiết bị ($\text{kW}$); có thể xem gần đúng $P_{\text{đ}} \approx P_{\text{đm}}$.
 \end{itemize}
 Phụ tải phản kháng và phụ tải toàn phần tính toán được xác định theo công thức:
 \begin{equation}
@@ -360,12 +355,12 @@ Phương pháp này được áp dụng khi đã biết đồ thị phụ tải 
 \end{equation}
 Trong đó:
 \begin{itemize}
-   \item $k_{\text{hd}}$: hệ số hình dáng của đồ thị phụ tải (tra sổ tay).
+   \item $k_{\text{hd}}$: hệ số hình dáng của đồ thị phụ tải.
    \item $P_{\text{tb}}$: công suất trung bình của một thiết bị hoặc nhóm thiết bị ($\text{kW}$):
    \begin{equation}
       P_{\text{tb}} = \frac{\displaystyle\int_{0}^{t} P(t)\,dt}{t} = \frac{A}{t}
    \end{equation}
-   với $A$ là điện năng tiêu thụ ($\text{kWh}$) trong khoảng thời gian khảo sát $t$ ($\text{giờ}$).
+   với $A$ là điện năng tiêu thụ ($\text{kWh}$) trong khoảng thời gian $t$ ($\text{giờ}$).
 \end{itemize}
 
 \subsection{Xác định phụ tải tính toán theo công suất trung bình và độ lệch khỏi giá trị trung bình}
@@ -376,7 +371,7 @@ Khi xét đến sự dao động ngẫu nhiên của đồ thị phụ tải qua
 Trong đó:
 \begin{itemize}
    \item $P_{\text{tb}}$: công suất trung bình của thiết bị hoặc nhóm thiết bị ($\text{kW}$).
-   \item $\sigma$: độ lệch bình phương trung bình (độ lệch chuẩn) của đồ thị phụ tải khỏi giá trị trung bình ($\text{kW}$).
+   \item $\sigma$: độ lệch chuẩn của đồ thị phụ tải khỏi giá trị trung bình ($\text{kW}$).
    \item $\beta$: hệ số tán xạ.
 \end{itemize}
 
@@ -407,7 +402,7 @@ Trình tự xác định số thiết bị hiệu quả $n_{\text{hq}}$ gồm 4 
    \begin{equation}
       n_{\text{hq}}^* = \frac{0{,}95}{\dfrac{P_*^2}{n_*} + \dfrac{(1 - P_*)^2}{1 - n_*}}
    \end{equation}
-   \textit{(Chú ý: Nếu $P_*$ nhỏ và $n_*$ nhỏ không có trong bảng tra thì cho phép lấy $n_{\text{hq}}^* = 1$.)}
+   \textit{(Nếu $P_*$ nhỏ và $n_*$ nhỏ không có trong bảng tra thì có thiểu lấy $n_{\text{hq}}^* = 1$.)}
    \item Tính số thiết bị hiệu quả: $n_{\text{hq}} = n_{\text{hq}}^* \cdot n$ (làm tròn về số nguyên gần nhất).
 \end{enumerate}
 
@@ -430,7 +425,7 @@ Phương pháp này thường được áp dụng để tính phụ tải chiế
 \end{equation}
 Trong đó:
 \begin{itemize}
-   \item $p_0$: suất phụ tải (suất trang bị điện hoặc suất chiếu sáng) trên một đơn vị diện tích ($\text{W/m}^2$ hoặc $\text{kW/m}^2$).
+   \item $p_0$: suất phụ tải trên một đơn vị diện tích ($\text{W/m}^2$ hoặc $\text{kW/m}^2$).
    \item $S$: diện tích đặt thiết bị hoặc diện tích mặt bằng phân xưởng ($\text{m}^2$).
 \end{itemize}
 
@@ -2126,7 +2121,6 @@ Kết quả lựa chọn thiết bị cao áp và aptomat hạ áp cho cả 6 TB
    \end{tblr}
 \end{table}
 
-\subsubsection*{3. Sơ đồ nguyên lí mạng điện cao áp toàn nhà máy}
 Tổng hợp toàn bộ các phần tử đã lựa chọn từ nguồn $35\text{ kV}$ qua TPPTT đến 6 TBAPX (B1--B6), sơ đồ nguyên lí cung cấp điện cao áp của toàn nhà máy được trình bày trên Hình \ref{fig:sodo_nguyenly_ca_daydu}.
 
 \begin{figure}[htbp]
