@@ -6,7 +6,13 @@ Ngày 31/12/2026, xét trên commit `1688a2e`. File này liệt kê các lỗi t
 - Đọc bản PDF: [main.pdf](https://github.com/Piseratopo/HTCCD/blob/ban-sua-de-xuat/main.pdf)
 - Xem từng chỗ đã sửa: [so sánh với `main`](https://github.com/Piseratopo/HTCCD/compare/main...ban-sua-de-xuat)
 
-Cách trả lời: File này nằm ở nhánh `note-doi-chieu`, không có trên `main`. Mở file trên GitHub, bấm biểu tượng bút chì, đổi `[ ]` thành `[x]` ở ô chọn, ghi thêm ở dòng "Ý kiến" nếu cần, rồi commit thẳng vào nhánh này. Trong lúc chờ, nếu bạn sửa `main.tex` hoặc bản vẽ thì ghi vào cuối file để tránh chồng lên nhau.
+## Việc cần làm
+1. Đọc phần 1, xem bản sửa ở hai link trên nếu cần.
+2. Mở file này trên GitHub ở nhánh `note-doi-chieu` (không có trên `main`), bấm biểu tượng bút chì.
+3. Ở mỗi mục 1.1 đến 1.5, đổi `[ ]` thành `[x]` ở một ô. Muốn làm khác thì ghi vào dòng "Ý kiến".
+4. Commit thẳng vào nhánh `note-doi-chieu`, rồi nhắn lại là đã chốt.
+
+Chưa gộp `ban-sua-de-xuat` vào `main` khi chưa chốt xong. Trong lúc chờ, nếu bạn sửa `main.tex` hoặc bản vẽ thì ghi vào cuối file này để hai bên không sửa chồng lên nhau.
 
 ## 1. Cần chốt
 
