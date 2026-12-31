@@ -17,26 +17,28 @@ Chưa gộp `ban-sua-de-xuat` vào `main` khi chưa chốt xong. Trong lúc ch�
 ## 1. Cần chốt
 
 **1.1. Dùng bản sửa cho các lỗi ở phần 2?**
-- [ ] Dùng hết
+- [x] Dùng hết
 - [ ] Chỉ dùng các mục: ...
 
 **1.2. Chiếu sáng Phòng thiết kế.** Bài lấy 15 W/m², đèn sợi đốt. Giáo trình Cung cấp điện trang 34 ghi xưởng thiết kế 25–30 W/m² và dùng đèn tuýp.
-- [ ] 25 W/m², đèn tuýp (đề xuất). Phụ tải 210,1 → 256,3 kVA, kéo theo trạm B5 từ 2×400 lên 2×560 kVA
+- [x] 25 W/m², đèn tuýp (đề xuất). Phụ tải 210,1 → 256,3 kVA, kéo theo trạm B5 từ 2×400 lên 2×560 kVA
 - [ ] Giữ 15 W/m², ghi lý do: ...
 
 **1.3. Đơn giá thiết bị.** Bài không ghi nguồn. Hai phương án chỉ chênh 2,3%; máy cắt 35 kV đắt thêm 4,7% là đảo thứ hạng.
 - [ ] Ghi rõ là giả thiết, thêm bảng độ nhạy, vẫn chọn phương án 2 vì giảm 34% tổn thất và bớt một cấp biến áp (đề xuất)
+- [x] Tìm nguồn để báo giá thật. Nếu không tìm được mới quay lại giả thiết
 - [ ] Có báo giá thật, nguồn: ...
 
 **1.4. Máy hàn điểm (số 66).** Bài coi đấu vào điện áp dây 380 V, hệ số quy đổi √3.
-- [ ] Giữ √3 (đề xuất, theo Giáo trình Cung cấp điện trang 40)
+- [x] Giữ √3 (đề xuất, theo Giáo trình Cung cấp điện trang 40)
 - [ ] Dùng hệ số 3 (đấu điện áp pha), nếu giảng viên yêu cầu
 
 **1.5. Đất và cáp 35 kV.** Đề không cho điện trở suất đất; sách không có bảng cho cáp 35 kV.
 - [ ] Giữ giả thiết: đất 100 Ω·m; cáp 35 kV có Icp 165 A, x0 0,145 Ω/km
+- [x] Tìm số liệu báo giá thật. Nếu không tìm được mới quay lại giả thiết
 - [ ] Có số liệu khác: ...
 
-Ý kiến:
+Ý kiến: Đã chốt dùng toàn bộ bản sửa. Phòng thiết kế dùng 25 W/m² với đèn tuýp. Máy hàn điểm giữ hệ số √3. Ưu tiên tìm nguồn báo giá thiết bị và số liệu đất/cáp 35 kV; nếu không tìm được thì quay lại dùng giả thiết tương ứng đã nêu ở mục 1.3 và 1.5.
 
 ## 2. Lỗi tìm được và cách đã sửa
 
