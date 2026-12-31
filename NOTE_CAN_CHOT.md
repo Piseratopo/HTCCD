@@ -2,7 +2,9 @@
 
 Ngày 31/12/2026, xét trên commit `1688a2e`. File này liệt kê các lỗi tìm được, cách đã sửa thử và những điểm cần bạn chốt.
 
-**Bản sửa chưa có trong repo.** Đã sửa thử trên một bản riêng (`main.tex`, ba bản vẽ, `todo.md`), build không lỗi. Bạn chốt phần 1 xong thì bản sửa mới được đưa lên.
+**Bản sửa nằm ở nhánh `ban-sua-de-xuat`, chưa gộp vào `main`.** Gồm `main.tex`, ba bản vẽ, `todo.md` và các file PDF đã build. Bạn chốt phần 1 xong thì mới gộp.
+- Đọc bản PDF: [main.pdf](https://github.com/Piseratopo/HTCCD/blob/ban-sua-de-xuat/main.pdf)
+- Xem từng chỗ đã sửa: [so sánh với `main`](https://github.com/Piseratopo/HTCCD/compare/main...ban-sua-de-xuat)
 
 Cách trả lời: File này nằm ở nhánh `note-doi-chieu`, không có trên `main`. Mở file trên GitHub, bấm biểu tượng bút chì, đổi `[ ]` thành `[x]` ở ô chọn, ghi thêm ở dòng "Ý kiến" nếu cần, rồi commit thẳng vào nhánh này. Trong lúc chờ, nếu bạn sửa `main.tex` hoặc bản vẽ thì ghi vào cuối file để tránh chồng lên nhau.
 
