@@ -15,8 +15,8 @@
 \contentsline {subsection}{\numberline {1.4.2}Phân nhóm phụ tải cho PXSCCK}{11}{subsection.1.4.2}%
 \contentsline {subsection}{\numberline {1.4.3}Tính toán phụ tải động lực của PXSCCK}{14}{subsection.1.4.3}%
 \contentsline {subsection}{\numberline {1.4.4}Tính toán phụ tải chiếu sáng và tổng hợp phụ tải PXSCCK}{18}{subsection.1.4.4}%
-\contentsline {section}{\numberline {1.5}Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}{18}{section.1.5}%
-\contentsline {subsection}{\numberline {1.5.1}Phương pháp tính và thông số tra bảng}{18}{subsection.1.5.1}%
+\contentsline {section}{\numberline {1.5}Xác định phụ tải tính toán của các phân xưởng còn lại và toàn nhà máy}{19}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Phương pháp tính và thông số tra bảng}{19}{subsection.1.5.1}%
 \contentsline {subsection}{\numberline {1.5.2}Tính toán phụ tải cho từng phân xưởng}{19}{subsection.1.5.2}%
 \contentsline {subsection}{\numberline {1.5.3}Tổng hợp phụ tải tính toán toàn nhà máy}{21}{subsection.1.5.3}%
 \contentsline {section}{\numberline {1.6}Xác định tâm phụ tải và vẽ biểu đồ phụ tải toàn nhà máy}{22}{section.1.6}%
@@ -28,27 +28,28 @@
 \contentsline {subsection}{\numberline {2.1.2}Chọn số lượng, dung lượng và tra thông số MBA thực}{26}{subsection.2.1.2}%
 \contentsline {section}{\numberline {2.2}Đề xuất và lựa chọn phương án cung cấp điện}{28}{section.2.2}%
 \contentsline {subsection}{\numberline {2.2.1}Các phương án cấp điện từ nguồn 35 kV}{28}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {2.2.2}Chọn sơ bộ cáp và máy cắt cao áp cho 2 phương án}{28}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.2}Chọn sơ bộ cáp và máy cắt cao áp cho 2 phương án}{29}{subsection.2.2.2}%
 \contentsline {subsection}{\numberline {2.2.3}So sánh kinh tế -- kĩ thuật và chọn phương án tối ưu}{33}{subsection.2.2.3}%
-\contentsline {section}{\numberline {2.3}Tính toán chi tiết phương án đã chọn}{37}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Chọn dây dẫn đường dây trên không 35 kV từ nguồn về TPPTT}{37}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}Lựa chọn sơ đồ trạm phân phối trung tâm (TPPTT) và các TBAPX}{39}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}Chọn cáp cao áp trong nhà máy}{41}{subsection.2.3.3}%
-\contentsline {subsection}{\numberline {2.3.4}Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động}{42}{subsection.2.3.4}%
-\contentsline {subsection}{\numberline {2.3.5}Lựa chọn các thiết bị phân phối điện khác và sơ đồ nguyên lí mạng cao áp}{46}{subsection.2.3.5}%
-\contentsline {section}{\numberline {2.4}Tính toán bù công suất phản kháng}{48}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Xác định dung lượng bù và vị trí đặt thiết bị bù}{48}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Lựa chọn tụ bù và phân bố tại 6 TBAPX}{50}{subsection.2.4.2}%
-\contentsline {subsection}{\numberline {2.4.3}Hiệu quả kinh tế -- kĩ thuật và kiểm tra thiết bị sau khi bù}{51}{subsection.2.4.3}%
-\contentsline {chapter}{\numberline {3}THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ}{53}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Lựa chọn sơ đồ nối dây mạng điện hạ áp}{53}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ}{53}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Chọn aptomat cho TPP, TĐL1--TĐL5 và TCS}{53}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Chọn cáp từ TBAPX B2 đến TPP, TĐL1--TĐL5 và TCS}{55}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {3.2.3}Chọn thanh góp cho TPP, TĐL1--TĐL5 và TCS}{55}{subsection.3.2.3}%
-\contentsline {subsection}{\numberline {3.2.4}Chọn thiết bị bảo vệ và dây dẫn tới từng thiết bị trong PXSCCK}{56}{subsection.3.2.4}%
-\contentsline {section}{\numberline {3.3}Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị}{58}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Tính toán nối đất an toàn cho PXSCCK}{59}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Tổng hợp thiết bị chính mạng điện hạ áp PXSCCK}{60}{section.3.5}%
-\contentsline {chapter}{KẾT LUẬN}{61}{chapter*.42}%
-\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{62}{chapter*.43}%
+\contentsline {section}{\numberline {2.3}Tính toán chi tiết phương án đã chọn}{38}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Chọn dây dẫn đường dây trên không 35 kV từ nguồn về TPPTT}{38}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Lựa chọn sơ đồ trạm phân phối trung tâm (TPPTT) và các TBAPX}{40}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Chọn cáp cao áp trong nhà máy}{42}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Tính toán ngắn mạch và kiểm tra ổn định nhiệt, ổn định động}{43}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Lựa chọn các thiết bị phân phối điện khác và sơ đồ nguyên lí mạng cao áp}{47}{subsection.2.3.5}%
+\contentsline {section}{\numberline {2.4}Tính toán bù công suất phản kháng}{50}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Xác định dung lượng bù và vị trí đặt thiết bị bù}{50}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Lựa chọn tụ bù và phân bố tại 6 TBAPX}{52}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Hiệu quả kinh tế -- kĩ thuật và kiểm tra thiết bị sau khi bù}{53}{subsection.2.4.3}%
+\contentsline {chapter}{\numberline {3}THIẾT KẾ MẠNG ĐIỆN HẠ ÁP CHO PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ}{56}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Lựa chọn sơ đồ nối dây mạng điện hạ áp}{56}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Lựa chọn dây dẫn, cáp hạ áp và thiết bị đóng cắt bảo vệ}{56}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Chọn aptomat cho TPP, TĐL1--TĐL5 và TCS}{56}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Chọn cáp từ TBAPX B2 đến TPP, TĐL1--TĐL5 và TCS}{58}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Chọn thanh góp cho TPP, TĐL1--TĐL5 và TCS}{58}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Chọn thiết bị bảo vệ và dây dẫn tới từng thiết bị trong PXSCCK}{59}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Kiểm tra điều kiện mở máy của động cơ}{62}{subsection.3.2.5}%
+\contentsline {section}{\numberline {3.3}Tính toán ngắn mạch phía hạ áp và kiểm tra thiết bị}{64}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Tính toán nối đất an toàn cho PXSCCK}{65}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Tổng hợp thiết bị chính mạng điện hạ áp PXSCCK}{66}{section.3.5}%
+\contentsline {chapter}{KẾT LUẬN}{67}{chapter*.46}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{68}{chapter*.47}%
