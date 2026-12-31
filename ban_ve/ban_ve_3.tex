@@ -21,7 +21,7 @@
 
    % --- Tiêu đề chính ---
    \node[font=\Large\bfseries] at (217.5, 281) {SƠ ĐỒ NGUYÊN LÍ VÀ ĐI DÂY MẠNG ĐIỆN HẠ ÁP PHÂN XƯỞNG SỬA CHỮA CƠ KHÍ};
-   \node[font=\small\itshape] at (217.5, 274) {(Nguồn cấp từ TBAPX B2 -- $2\times 1250\text{ kVA}$, $35/0{,}4\text{ kV}$ qua cáp Cu/PVC $3\times 95 + 50\text{ mm}^2$, $L = 95\text{ m}$)};
+   \node[font=\small\itshape] at (217.5, 274) {(Nguồn cấp từ TBAPX B2 -- $2\times 1250\text{ kVA}$, $35/0{,}4\text{ kV}$ qua cáp Cu/PVC $3\times 120 + 70\text{ mm}^2$, $L = 95\text{ m}$)};
 
    % =========================================================
    % PHÍA TRÊN: SƠ ĐỒ NGUYÊN LÍ MẠNG HẠ ÁP PXSCCK
@@ -39,23 +39,23 @@
 
       \node[above, font=\footnotesize\bfseries] at (94, 72) {Thanh cái $0{,}4\text{ kV}$ -- TBAPX B2 ($I_N^{(3)} = 27{,}36\text{ kA}$/1 MBA)};
       \draw[line width=0.95pt, ->] (94, 71) -- (94, 62);
-      \node[right, font=\scriptsize] at (96, 66.5) {Cu/PVC $3\times 95 + 50\text{ mm}^2$, $L = 95\text{ m}$, $\Delta U = 2{,}01\%$};
+      \node[right, font=\scriptsize] at (96, 66.5) {Cu/PVC $3\times 120 + 70\text{ mm}^2$, $L = 95\text{ m}$, $\Delta U = 1{,}82\%$};
 
       \draw[line width=0.95pt] (94, 62) -- (94, 43);
-      \drawMCCB{94}{52.5}{NSX400F 3P -- 300 A ($I_{\text{cu}}=36\text{ kA}$)}
+      \drawMCCB{94}{49.3}{NS400H 3P -- 300 A ($I_{\text{cu}}=20\text{ kA}$)}
 
       \draw[dashed, blue!70!black, line width=0.7pt] (4, 24) rectangle (184, 61);
-      \node[anchor=north west, font=\scriptsize\bfseries, text=blue!70!black, fill=white, inner sep=1.2pt] at (7, 59.8) {Tủ phân phối chính TPP -- TG M$25\times 3\text{ mm}^2$ ($I_N^{(3)}=9{,}10\text{ kA}$, $I_N^{(1)}=3{,}76\text{ kA}$)};
+      \node[anchor=north west, font=\scriptsize\bfseries, text=blue!70!black, fill=white, inner sep=1.2pt] at (7, 59.8) {Tủ phân phối chính TPP -- TG M$30\times 4\text{ mm}^2$ ($I_N^{(3)}=10{,}25\text{ kA}$, $I_N^{(1)}=4{,}83\text{ kA}$)};
 
       \draw[line width=2.4pt, green!50!black] (8, 43) -- (180, 43);
 
       \foreach \x/\name/\atm/\cable/\len/\desc/\kva/\du in {
-         20/TĐL1/80 A/{$3\times 16+10$}/20 m/{6 máy công cụ}/{$33{,}29\text{ kVA}$}/{2,36\%},
-         50/TĐL2/80 A/{$3\times 16+10$}/16 m/{9 máy công cụ}/{$35{,}19\text{ kVA}$}/{2,30\%},
-         80/TĐL3/100 A/{$3\times 25+16$}/34 m/{Lắp ráp \& hàn}/{$19{,}46\text{ kVA}$}/{2,24\%},
-         110/TĐL4/63 A/{$3\times 10+6$}/38 m/{SC điện \& nạp}/{$23{,}90\text{ kVA}$}/{2,96\%},
-         140/TĐL5/125 A/{$3\times 35+16$}/14 m/{Đúc đồng}/{$51{,}58\text{ kVA}$}/{2,24\%},
-         170/TCS/50 A/{$3\times 10+6$}/18 m/{Chiếu sáng PX}/{$22{,}16\text{ kVA}$}/{2,51\%}
+         20/TĐL1/80 A/{$4\times 16$}/18 m/{6 máy công cụ}/{$33{,}29\text{ kVA}$}/{2{,}14\%},
+         50/TĐL2/80 A/{$4\times 16$}/30 m/{9 máy công cụ}/{$35{,}19\text{ kVA}$}/{2{,}38\%},
+         80/TĐL3/125 A/{$4\times 50$}/23 m/{Lắp ráp \& hàn}/{$33{,}13\text{ kVA}$}/{1{,}98\%},
+         110/TĐL4/63 A/{$4\times 16$}/45 m/{SC điện \& nạp}/{$23{,}90\text{ kVA}$}/{2{,}54\%},
+         140/TĐL5/125 A/{$4\times 35$}/29 m/{Đúc đồng}/{$51{,}58\text{ kVA}$}/{2{,}29\%},
+         170/TCS/50 A/{$4\times 16$}/6 m/{Chiếu sáng PX}/{$22{,}16\text{ kVA}$}/{1{,}93\%}
       } {
          \draw[line width=0.7pt] (\x, 43) -- (\x, 12);
          \drawMCCB{\x}{33}{\atm}
@@ -67,7 +67,7 @@
          \node[left, font=\tiny, text=gray!75!black] at (\x-1.0, 18.5) {\len};
          \draw[line width=0.6pt, ->] (\x, 0) -- (\x, -6);
       }
-      \node[below, font=\scriptsize, text=gray!75!black] at (94, -6.5) {Các lộ nhánh hình tia đi tới 45 thiết bị động lực (iC60N 6--50 A, NSX 63--125 A) và mạng đèn chiếu sáng};
+      \node[below, font=\scriptsize, text=gray!75!black] at (94, -6.5) {Các lộ nhánh hình tia đi tới 45 thiết bị động lực (C60H 6--63 A, NS160H 125 A) và mạng đèn chiếu sáng};
    \end{scope}
 
    % =========================================================
@@ -75,69 +75,79 @@
    % =========================================================
    \node[font=\large\bfseries, text=blue!75!black] at (120, 155.5) {B. SƠ ĐỒ MẶT BẰNG ĐI DÂY MẠNG HẠ ÁP PXSCCK};
 
-   \begin{scope}[shift={(34, 42)}, scale=0.80]
-      % Khung mặt bằng sơ lược PXSCCK (từ góc trên-trái sang phải theo 6 bộ phận)
-      \draw[line width=1.1pt, fill=gray!3] (0,0) rectangle (210,112);
+   \begin{scope}[shift={(26, 149.5)}]
+      % Mặt bằng gốc (Hình 1.2) thu nhỏ còn 0,80; toạ độ tính bằng mm từ góc trên trái
+      \node[anchor=north west, inner sep=0, opacity=0.55] at (0,0) {\includegraphics[scale=0.8]{../figures/so_do_phan_xuong.pdf}};
 
-      % Vách chia các khu vực chính
-      \draw[dashed, gray!65!black, line width=0.6pt] (0,46) -- (210,46);
-      \draw[dashed, gray!65!black, line width=0.6pt] (105,46) -- (105,112);
-      \draw[dashed, gray!65!black, line width=0.6pt] (90,0) -- (90,46);
-      \draw[dashed, gray!65!black, line width=0.6pt] (175,0) -- (175,46);
+      % Dây từ các tủ động lực đến 45 thiết bị (đi vuông góc trong ống dưới nền)
+      \draw[blue!80!black, line width=0.35pt] (45.90,-7.65) -| (39.44,-24.62); \fill[blue!80!black] (39.44,-24.62) circle[radius=0.5mm];
+      \draw[blue!80!black, line width=0.35pt] (45.90,-7.65) -| (38.85,-12.43); \fill[blue!80!black] (38.85,-12.43) circle[radius=0.5mm];
+      \draw[blue!80!black, line width=0.35pt] (45.90,-7.65) -| (52.71,-12.67); \fill[blue!80!black] (52.71,-12.67) circle[radius=0.5mm];
+      \draw[blue!80!black, line width=0.35pt] (45.90,-7.65) -| (53.55,-31.32); \fill[blue!80!black] (53.55,-31.32) circle[radius=0.5mm];
+      \draw[blue!80!black, line width=0.35pt] (45.90,-7.65) -| (63.47,-31.32); \fill[blue!80!black] (63.47,-31.32) circle[radius=0.5mm];
+      \draw[blue!80!black, line width=0.35pt] (45.90,-7.65) -| (73.87,-31.32); \fill[blue!80!black] (73.87,-31.32) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (120.49,-65.02); \fill[violet!90!black] (120.49,-65.02) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (92.40,-65.50); \fill[violet!90!black] (92.40,-65.50) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (63.35,-66.10); \fill[violet!90!black] (63.35,-66.10) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (53.55,-66.46); \fill[violet!90!black] (53.55,-66.46) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (37.65,-64.55); \fill[violet!90!black] (37.65,-64.55) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (38.13,-51.40); \fill[violet!90!black] (38.13,-51.40) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (66.34,-13.98); \fill[violet!90!black] (66.34,-13.98) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (75.90,-13.98); \fill[violet!90!black] (75.90,-13.98) circle[radius=0.5mm];
+      \draw[violet!90!black, line width=0.35pt] (68.13,-68.61) -| (87.38,-21.75); \fill[violet!90!black] (87.38,-21.75) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (94.07,-10.76); \fill[red!75!black] (94.07,-10.76) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (99.81,-7.65); \fill[red!75!black] (99.81,-7.65) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (109.73,-11.24); \fill[red!75!black] (109.73,-11.24) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (112.72,-10.88); \fill[red!75!black] (112.72,-10.88) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (144.15,-11.47); \fill[red!75!black] (144.15,-11.47) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (147.62,-18.77); \fill[red!75!black] (147.62,-18.77) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (157.78,-37.41); \fill[red!75!black] (157.78,-37.41) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (177.98,-38.49); \fill[red!75!black] (177.98,-38.49) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (177.98,-25.22); \fill[red!75!black] (177.98,-25.22) circle[radius=0.5mm];
+      \draw[red!75!black, line width=0.35pt] (149.17,-7.65) -| (161.01,-9.44); \fill[red!75!black] (161.01,-9.44) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (163.28,-65.74); \fill[teal!80!black] (163.28,-65.74) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (136.02,-75.30); \fill[teal!80!black] (136.02,-75.30) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (136.02,-81.28); \fill[teal!80!black] (136.02,-81.28) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (114.75,-94.31); \fill[teal!80!black] (114.75,-94.31) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (109.13,-94.31); \fill[teal!80!black] (109.13,-94.31) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (103.51,-94.31); \fill[teal!80!black] (103.51,-94.31) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (97.78,-94.31); \fill[teal!80!black] (97.78,-94.31) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (98.13,-81.76); \fill[teal!80!black] (98.13,-81.76) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (108.53,-73.87); \fill[teal!80!black] (108.53,-73.87) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (116.18,-73.87); \fill[teal!80!black] (116.18,-73.87) circle[radius=0.5mm];
+      \draw[teal!80!black, line width=0.35pt] (138.42,-86.66) -| (177.14,-87.26); \fill[teal!80!black] (177.14,-87.26) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (92.40,-93.83); \fill[brown!90!black] (92.40,-93.83) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (86.18,-93.71); \fill[brown!90!black] (86.18,-93.71) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (79.97,-93.47); \fill[brown!90!black] (79.97,-93.47) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (73.51,-93.23); \fill[brown!90!black] (73.51,-93.23) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (60.48,-93.71); \fill[brown!90!black] (60.48,-93.71) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (54.74,-83.07); \fill[brown!90!black] (54.74,-83.07) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (61.80,-74.59); \fill[brown!90!black] (61.80,-74.59) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (67.89,-73.99); \fill[brown!90!black] (67.89,-73.99) circle[radius=0.5mm];
+      \draw[brown!90!black, line width=0.35pt] (73.15,-71.72) -| (76.98,-74.71); \fill[brown!90!black] (76.98,-74.71) circle[radius=0.5mm];
 
-      % Tên các bộ phận
-      \node[font=\small\bfseries, text=gray!75!black] at (52, 102) {BỘ PHẬN MÁY CÔNG CỤ};
-      \node[font=\small\bfseries, text=gray!75!black] at (157, 102) {LẮP RÁP \& HÀN HƠI};
-      \node[font=\small\bfseries, text=gray!75!black] at (45, 8) {BỘ PHẬN ĐÚC ĐỒNG};
-      \node[font=\small\bfseries, text=gray!75!black] at (132, 8) {SỬA CHỮA ĐIỆN};
-      \node[font=\scriptsize\bfseries, text=gray!75!black, align=center] at (192.5, 8) {BUỒNG\\NẠP ĐIỆN};
-
-      % Tủ TPP sát tường Bắc
-      \draw[line width=1.0pt, ->, red!75!black] (95, 126) -- (95, 111);
-      \node[above, font=\scriptsize\bfseries, text=red!75!black] at (95, 126) {Từ TBAPX B2 ($95\text{ m}$)};
-      \filldraw[fill=red!25, draw=red!75!black, line width=0.9pt] (86, 105) rectangle (104, 111);
-      \node[font=\scriptsize\bfseries, text=red!75!black] at (95, 108) {TPP};
-
-      % 5 TĐL + TCS
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.8pt] (18, 78) rectangle (34, 86);
-      \node[font=\scriptsize\bfseries, text=blue!75!black] at (26, 82) {TĐL1};
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.8pt] (54, 54) rectangle (70, 62);
-      \node[font=\scriptsize\bfseries, text=blue!75!black] at (62, 58) {TĐL2};
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.8pt] (164, 78) rectangle (180, 86);
-      \node[font=\scriptsize\bfseries, text=blue!75!black] at (172, 82) {TĐL3};
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.8pt] (142, 24) rectangle (158, 32);
-      \node[font=\scriptsize\bfseries, text=blue!75!black] at (150, 28) {TĐL4};
-      \filldraw[fill=blue!20, draw=blue!75!black, line width=0.8pt] (36, 24) rectangle (52, 32);
-      \node[font=\scriptsize\bfseries, text=blue!75!black] at (44, 28) {TĐL5};
-      \filldraw[fill=green!20, draw=green!55!black, line width=0.8pt] (108, 92) rectangle (124, 100);
-      \node[font=\scriptsize\bfseries, text=green!45!black] at (116, 96) {TCS};
-
-      % Tuyến cáp từ TPP đi các tủ
-      \draw[blue!75!black, line width=1.1pt] (86, 108) -- (26, 108) -- (26, 86);
-      \node[above, font=\tiny, text=blue!75!black] at (55, 108) {TPP--TĐL1 ($20\text{ m}$, $3\times 16+10$)};
-
-      \draw[blue!75!black, line width=1.1pt] (90, 105) -- (90, 58) -- (70, 58);
-      \node[below, font=\tiny, text=blue!75!black] at (80, 58) {TĐL2 ($16\text{ m}$)};
-
-      \draw[blue!75!black, line width=1.1pt] (104, 108) -- (172, 108) -- (172, 86);
-      \node[above, font=\tiny, text=blue!75!black] at (140, 108) {TPP--TĐL3 ($34\text{ m}$, $3\times 25+16$)};
-
-      \draw[blue!75!black, line width=1.1pt] (96, 105) -- (96, 28) -- (142, 28);
-      \node[above, font=\tiny, text=blue!75!black] at (120, 28) {TĐL4 ($38\text{ m}$, $3\times 10+6$)};
-
-      \draw[blue!75!black, line width=1.1pt] (93, 105) -- (93, 28) -- (52, 28);
-      \node[above, font=\tiny, text=blue!75!black] at (72, 28) {TĐL5 ($14\text{ m}$, $3\times 35+16$)};
-
-      \draw[green!55!black, densely dashed, line width=1.1pt] (100, 105) -- (100, 96) -- (108, 96);
-      \node[right, font=\tiny, text=green!45!black] at (124, 96) {TCS ($18\text{ m}$)};
-
-      % Chấm minh họa hệ thống nối đất vòng ngoài
-      \draw[orange!80!black, densely dotted, line width=1.2pt] (-6, -6) rectangle (216, 118);
-      \foreach \cx/\cy in {-6/-6, 50/-6, 105/-6, 160/-6, 216/-6, 216/56, 216/118, 160/118, 105/118, 50/118, -6/118, -6/56} {
-         \filldraw[fill=orange!80!black, draw=black] (\cx, \cy) circle[radius=1.8mm];
-      }
-      \node[below, font=\scriptsize\bfseries, text=orange!70!black] at (105, -8) {Mạch vòng nối đất: 12 cọc L$63\times 63\times 6$ ($l=2{,}5\text{ m}$), thép dẹt $40\times 4\text{ mm}$ ($55\text{ m}$), $R_{\text{ht}} = 3{,}13\ \Omega \le 4\ \Omega$};
+      % Cáp từ TPP đến các tủ
+      \draw[black, line width=0.9pt] (89.05,-6.93) -- (45.90,-6.93);
+      \draw[green!50!black, line width=0.9pt] (89.05,-7.65) -- (81.52,-7.65);
+      \draw[black, line width=0.9pt] (89.05,-6.93) -- (149.17,-6.93);
+      \draw[black, line width=0.9pt] (82.71,-7.65) -- (82.71,-68.61) -- (68.13,-68.61);
+      \draw[black, line width=0.9pt] (83.31,-7.65) -- (83.31,-71.72) -- (73.15,-71.72);
+      \draw[black, line width=0.9pt] (89.05,-7.65) -- (116.54,-7.65) -- (116.54,-56.18) -- (129.09,-56.18) -- (129.09,-86.66) -- (138.42,-86.66);
+      \node[fill=red!15, draw=red!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (89.05,-7.65) {TPP};
+      \node[fill=blue!15, draw=blue!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (45.90,-7.65) {TĐL1};
+      \node[fill=blue!15, draw=blue!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (68.13,-68.61) {TĐL2};
+      \node[fill=blue!15, draw=blue!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (149.17,-7.65) {TĐL3};
+      \node[fill=blue!15, draw=blue!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (138.42,-86.66) {TĐL4};
+      \node[fill=blue!15, draw=blue!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (73.15,-71.72) {TĐL5};
+      \node[fill=green!15, draw=green!70!black, line width=0.6pt, inner sep=1.1pt, font=\fontsize{5pt}{5.4pt}\selectfont\bfseries] at (81.52,-7.65) {TCS};
+      \draw[line width=0.9pt, ->, red!75!black] (89.05,3.35) -- (89.05,-5.74);
+      \node[right, font=\tiny\bfseries, text=red!75!black] at (89.89,1.67) {Từ TBAPX B2 (95 m)};
    \end{scope}
+   \node[anchor=north west, font=\tiny, align=left, text width=192mm] at (27, 26) {
+      \textbf{Ghi chú:} Nét đậm: cáp TPP--tủ; nét mảnh: dây tủ--thiết bị, mỗi chấm là một trong 45 thiết bị (số ID trên mặt bằng, cỡ dây ở Bảng 3.3 của thuyết minh).
+      Chiều dài cáp: TĐL1 18 m, TĐL2 30 m, TĐL3 23 m, TĐL4 45 m, TĐL5 29 m, TCS 6 m. Tỉ lệ mặt bằng khoảng $1/325$ (suy từ diện tích $1477\text{ m}^2$).
+      Nối đất: mạch vòng ngoài nhà, cách tường 1 m, 20 cọc L$63\times 63\times 6$ ($l = 2{,}5\text{ m}$), 184 m thép dẹt $40\times 4\text{ mm}$, $R_{\text{ht}} = 3{,}54\ \Omega \le 4\ \Omega$.
+   };
 
    % =========================================================
    % BÊN PHẢI: TỔNG HỢP SỐ LIỆU & THIẾT BỊ PXSCCK
@@ -148,46 +158,46 @@
       \begin{tabular}{|l|c|c|c|c|}
          \hline
          \textbf{Tủ} & \textbf{$I_{\text{tt}}$ (A)} & \textbf{Aptomat} & \textbf{Cáp Cu/PVC} & \textbf{$\Delta U_{\Sigma}$ (\%)} \\ \hline
-         TPP & 233,86 & NSX400F 300A & $3\times 95+50$ & 2,01 \\ \hline
-         TĐL1 & 50,58 & NSX100F 80A & $3\times 16+10$ & 2,36 \\ \hline
-         TĐL2 & 53,47 & NSX100F 80A & $3\times 16+10$ & 2,30 \\ \hline
-         TĐL3 & 29,57$^*$ & NSX100F 100A & $3\times 25+16$ & 2,24 \\ \hline
-         TĐL4 & 36,31 & NSX100F 63A & $3\times 10+6$ & 2,96 \\ \hline
-         TĐL5 & 78,37$^*$ & NSX160F 125A & $3\times 35+16$ & 2,24 \\ \hline
-         TCS & 33,67 & iC60N 50A & $3\times 10+6$ & 2,51 \\ \hline
+         TPP & 251,12 & NS400H 300A & $3\times 120+70$ & 1,82 \\ \hline
+         TĐL1 & 50,58 & NS100L 80A & $4\times 16$ & 2,14 \\ \hline
+         TĐL2 & 53,47 & NS100L 80A & $4\times 16$ & 2,38 \\ \hline
+         TĐL3 & 50,34$^*$ & NS160L 125A & $4\times 50$ & 1,98 \\ \hline
+         TĐL4 & 36,31 & NS100L 63A & $4\times 16$ & 2,54 \\ \hline
+         TĐL5 & 78,37$^*$ & NS160L 125A & $4\times 35$ & 2,29 \\ \hline
+         TCS & 33,67 & C60L 50A & $4\times 16$ & 1,93 \\ \hline
       \end{tabular}
    };
 
    \node[anchor=north west, font=\scriptsize] at (231, 192) {
       \begin{tabular}{|l|c|c|c|c|}
          \hline
-         \textbf{Điểm NM} & \textbf{$I_N^{(3)}$ (kA)} & \textbf{$I_{\text{cu}}$ (kA)} & \textbf{$I_N^{(1)}$ (kA)} & \textbf{$k_{\text{nh}}$} \\ \hline
-         TPP & 9,10 & 36 & 3,76 & 1,25 \\ \hline
-         TĐL1 & 4,99 & 36 & 1,93 & 2,41 \\ \hline
-         TĐL2 & 5,51 & 36 & 2,14 & 2,68 \\ \hline
-         TĐL3 & 4,79 & 36 & 1,86 & 1,86 \\ \hline
-         TĐL4 & 2,53 & 36 & 0,94 & 1,49 \\ \hline
-         TĐL5 & 7,22 & 36 & 2,74 & 2,19 \\ \hline
-         TCS & 4,16 & 6 & 1,56 & 3,12 \\ \hline
+         \textbf{Điểm NM} & \textbf{$I_N^{(3)}$ (kA)} & \textbf{$I_{\text{cu,min}}$ (kA)} & \textbf{$I_N^{(1)}$ (kA)} & \textbf{$k_{\text{nh}}$} \\ \hline
+         TPP & 10,25 & 20 & 4,83 & 1,61 \\ \hline
+         TĐL1 & 5,69 & 10 & 2,64 & 3,31 \\ \hline
+         TĐL2 & 4,30 & 10 & 2,02 & 2,52 \\ \hline
+         TĐL3 & 7,56 & 10 & 3,53 & 2,82 \\ \hline
+         TĐL4 & 3,27 & 10 & 1,55 & 2,46 \\ \hline
+         TĐL5 & 6,40 & 10 & 2,98 & 2,39 \\ \hline
+         TCS & 8,20 & 10 & 3,81 & 7,61 \\ \hline
       \end{tabular}
    };
 
    \node[anchor=north west, font=\scriptsize, align=left] at (231, 134) {
       \textbf{Thiết bị chính toàn phân xưởng:}\\
-      -- Thanh góp đồng TPP: M$25\times 3\text{ mm}^2$ (1 bộ).\\
-      -- Thanh góp đồng TĐL1--TĐL5, TCS: M$15\times 3\text{ mm}^2$ (6 bộ).\\
-      -- Aptomat nhánh ra 45 thiết bị: iC60N (6--50 A), NSX (63--125 A).\\
-      -- Dây dẫn nhánh: Cu/PVC $4\times 1{,}5 \div 4\times 10$, $3\times 16+10$,\\
-      \quad $3\times 25+16$ và $2\times 35\text{ mm}^2$ (máy hàn điểm 1 pha ID~66).\\
-      -- Nối đất an toàn: 12 cọc thép góc L$63\times 63\times 6$, $l=2{,}5\text{ m}$;\\
-      \quad 55 m thép dẹt $40\times 4\text{ mm}$; $R_{\text{ht}} = 3{,}13\ \Omega \le 4\ \Omega$.\\[4pt]
+      -- Thanh góp đồng TPP: M$30\times 4\text{ mm}^2$ (1 bộ).\\
+      -- Thanh góp đồng TĐL1--TĐL5, TCS: M$25\times 3\text{ mm}^2$ (6 bộ).\\
+      -- Aptomat nhánh ra 45 thiết bị: C60H (6--63 A), NS160H (125 A), $I_{\text{cu}} = 10\text{ kA}$.\\
+      -- Dây dẫn nhánh: Cu/PVC $4\times 2{,}5 \div 4\times 35$\\
+      \quad và $2\times 35\text{ mm}^2$ (máy hàn điểm 1 pha ID~66).\\
+      -- Nối đất an toàn: 20 cọc thép góc L$63\times 63\times 6$, $l=2{,}5\text{ m}$;\\
+      \quad 184 m thép dẹt $40\times 4\text{ mm}$; $R_{\text{ht}} = 3{,}54\ \Omega \le 4\ \Omega$.\\[4pt]
       \textit{(*) Lưu ý:} TĐL3 có cẩu trục ID~19 ($I_{\text{đm}} = 73{,}54\text{ A}$);\\
       TĐL5 có máy hàn điểm 1 pha ID~66 ($I_{\text{đm}} = 109{,}65\text{ A}$).
    };
 
    % Ghi chú tỉ lệ mặt bằng gốc
    \draw[dashed, gray!50!black] (231, 52) rectangle (408, 72);
-   \node[font=\scriptsize, align=center] at (319.5, 62) {Bản vẽ bố trí 70 thiết bị chi tiết gốc\\đính kèm trong thuyết minh: \textbf{Hình 1.2} (\texttt{figures/so\_do\_phan\_xuong.pdf}).};
+   \node[font=\scriptsize, align=center] at (319.5, 62) {Tên và thông số 70 thiết bị trên mặt bằng:\\\textbf{Bảng 1.2} và \textbf{Hình 1.2} của thuyết minh.};
 
    % --- KHUNG TÊN CHUẨN ĐHBK HÀ NỘI ---
    \draw[line width=0.9pt, fill=white] (228.5, 6.5) rectangle (413.5, 42.5);
