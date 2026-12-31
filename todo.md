@@ -51,11 +51,11 @@ Theo hướng dẫn, phần Mở đầu cần giới thiệu về nhà máy và 
 
 - `[x]` **1. Chọn tiết diện đường dây trên không (ĐDK) từ nguồn về TPPTT:** Chọn lộ kép **AC-50**, dài $L = 11\text{ km}$, đã kiểm tra độ bền cơ, vầng quang, phát nóng sự cố ($194{,}0\text{ A} > 82{,}51\text{ A}$) và sụt áp ($\Delta U_{\text{bt}} = 1{,}65\%$, $\Delta U_{\text{sc}} = 3{,}30\%$) (**Mục 2.3.1**, **Bảng 2.13**).
 - `[x]` **2. Chọn máy cắt điện:** Chọn đồng bộ **15 máy cắt SF$_6$ 36GI-E16** (Schneider, $36\text{ kV}$ -- $1250\text{ A}$ -- $16\text{ kA}$) tại TPPTT (**Bảng 2.7**, kiểm tra ngắn mạch ở **Bảng 2.18**).
-- `[x]` **3. Chọn các tuyến cáp từ TPPTT đến các TBAPX:** 6 tuyến lộ kép **Cu/XLPE $3\times 35\text{ mm}^2$** ($20/35\text{ kV}$), kiểm tra phát nóng, sụt áp (**Bảng 2.6**) và ổn định nhiệt ngắn mạch ($F_{\text{ôđn}} = 10{,}75\text{ mm}^2 < 35\text{ mm}^2$, **Mục 2.3.4**).
-- `[x]` **4. Chọn dao cách ly và cầu chì cao áp đặt tại các TBAPX:** Dùng đồng bộ **DCL РВЗ-1/35/400** và **cầu chì ПК-35** ($10 \div 40\text{ A}$ tùy công suất MBA), kèm chống sét van **3EG5** (**Bảng 2.20**).
+- `[x]` **3. Chọn các tuyến cáp từ TPPTT đến các TBAPX:** 6 tuyến lộ kép **Cu/XLPE $3\times 50\text{ mm}^2$** ($20/35\text{ kV}$), kiểm tra phát nóng, sụt áp (**Bảng 2.6**) và ổn định nhiệt ngắn mạch ($F_{\text{ôđn}} = 10{,}75\text{ mm}^2 < 50\text{ mm}^2$, **Mục 2.3.4**).
+- `[x]` **4. Chọn dao cách ly và cầu chì cao áp đặt tại các TBAPX** (và 18 bộ dao cách ly tại TPPTT, **Mục 2.3.5**)**:** Dùng đồng bộ **DCL РВЗ-1/35/400** và **cầu chì ПК-35** ($10 \div 40\text{ A}$ tùy công suất MBA), kèm chống sét van **3EG5** (**Bảng 2.20**).
 - `[x]` **5. Tính toán ngắn mạch để kiểm tra thiết bị đã chọn:**
   - Tại thanh cái TPPTT ($N_1$): $I_{N1} = 2{,}533\text{ kA}$, $i_{\text{xk},N1} = 6{,}448\text{ kA}$ (**Bảng 2.16**).
-  - Tại thanh cái cao áp 6 TBAPX ($N_{21} \div N_{26}$): $I_{N2} = 2{,}490 \div 2{,}522\text{ kA}$ (**Bảng 2.16**).
+  - Tại thanh cái cao áp 6 TBAPX ($N_{21} \div N_{26}$): $I_{N2} = 2{,}498 \div 2{,}524\text{ kA}$ (**Bảng 2.16**).
   - Tại thanh cái hạ áp 6 TBAPX ($N_{31} \div N_{36}$): đã kiểm tra aptomat Clipsal loại S, thanh góp $0{,}4\text{ kV}$ và aptomat các lộ ra (**Bảng 2.17**, **Bảng 2.20** đến **Bảng 2.23**).
   - Đã kiểm tra thêm BI 4ME16, BU НОМ-35, thanh góp M$25\times 3$ và sứ ОФ-35-375 (**Mục 2.3.5**, **Bảng 2.19**).
 

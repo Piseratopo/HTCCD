@@ -36,6 +36,11 @@
       \draw[fill=white] (#1,#2-1.4) circle[radius=0.65mm];
       \draw[line width=0.7pt] (#1,#2-1.4) -- (#1+2.0,#2+1.0);
    }
+   \newcommand{\clhSym}[2]{% dao cách ly đặt ngang
+      \draw[fill=white] (#1-1.4,#2) circle[radius=0.65mm];
+      \draw[fill=white] (#1+1.4,#2) circle[radius=0.65mm];
+      \draw[line width=0.7pt] (#1-1.4,#2) -- (#1+1.0,#2+2.0);
+   }
    \newcommand{\ccSym}[2]{%
       \filldraw[fill=white, draw=black, line width=0.65pt] (#1-1.3,#2-2.8) rectangle (#1+1.3,#2+2.8);
       \draw[line width=0.55pt] (#1,#2-2.8) -- (#1,#2+2.8);
@@ -71,10 +76,12 @@
       \csvSym{\sx}{243}{3EG5}
       \clSym{\sx}{232}
       \node[left, font=\scriptsize] at (\sx-2.2, 232) {РВЗ-1/35/400};
-      \biSym{\sx}{221}
-      \node[left, font=\scriptsize] at (\sx-2.2, 221) {4ME16 ($100/5\text{ A}$)};
-      \mcSym{\sx}{209}
-      \node[left, font=\scriptsize] at (\sx-2.6, 209) {36GI-E16};
+      \biSym{\sx}{222}
+      \node[left, font=\scriptsize] at (\sx-2.2, 222) {4ME16 ($100/5\text{ A}$)};
+      \mcSym{\sx}{211.5}
+      \node[left, font=\scriptsize] at (\sx-2.6, 211.5) {36GI-E16};
+      \clSym{\sx}{204.8}
+      \node[left, font=\scriptsize] at (\sx-2.2, 204.8) {РВЗ-1/35/400};
    }
 
    % --- Khung bao TPPTT 35 kV ---
@@ -88,6 +95,8 @@
    \node[above, font=\small\bfseries, text=blue!75!black] at (371, 202.2) {TG2 -- M$25\times 3$ ($35\text{ kV}$)};
    \draw[line width=0.9pt] (203, 200) -- (232, 200);
    \mcSym{217.5}{200}
+   \clhSym{209}{200}
+   \clhSym{226}{200}
    \node[above, font=\footnotesize\bfseries] at (217.5, 203.2) {MC$_{\text{PĐ}}$};
    \node[below, font=\scriptsize, text=red!70!black] at (217.5, 197.0) {36GI-E16 (ATS)};
 
@@ -117,13 +126,15 @@
 
       % Lộ xuất tuyến từ TG1
       \draw[line width=0.65pt] (\ta, 200) -- (\ta, \ya) -- (\xa, \ya) -- (\xa, 114);
-      \mcSym{\ta}{189}
+      \clSym{\ta}{195.3}
+      \mcSym{\ta}{188}
       \biSym{\ta}{179}
-      \node[above, font=\fontsize{5pt}{5.5pt}\selectfont, fill=white, inner sep=0.6pt] at (\xa+2, \ya+0.8) {\len\ m};
+      \node[right, font=\fontsize{5pt}{5.5pt}\selectfont, inner sep=0.6pt] at (\xa+0.8, 141.6) {\len\ m};
 
       % Lộ xuất tuyến từ TG2
       \draw[line width=0.65pt] (\tb, 200) -- (\tb, \yb) -- (\xb, \yb) -- (\xb, 114);
-      \mcSym{\tb}{189}
+      \clSym{\tb}{195.3}
+      \mcSym{\tb}{188}
       \biSym{\tb}{179}
 
       % Khung bao TBAPX
@@ -139,6 +150,15 @@
          \draw[line width=0.7pt] (\px, 92.5) -- (\px, 81);
          \atmSym{\px}{86.5}
       }
+      % Chống sét van trước mỗi MBA (nhánh rẽ về phía giữa trạm)
+      \foreach \px/\hs in {\xa/1, \xb/-1} {
+         \draw[line width=0.5pt] (\px, 132.3) -- (\px+\hs*6, 132.3) -- (\px+\hs*6, 130.6);
+         \draw[fill=white, line width=0.5pt] (\px+\hs*6-1.1, 130.6) rectangle (\px+\hs*6+1.1, 127.2);
+         \draw[line width=0.5pt] (\px+\hs*6, 127.2) -- (\px+\hs*6, 125.9);
+         \draw[line width=0.5pt] (\px+\hs*6-1.5, 125.9) -- (\px+\hs*6+1.5, 125.9);
+         \draw[line width=0.45pt] (\px+\hs*6-0.9, 125.2) -- (\px+\hs*6+0.9, 125.2);
+      }
+      \node[font=\fontsize{5.5pt}{6pt}\selectfont, text=gray!75!black] at (\cx, 128.9) {3EG5};
       \node[font=\fontsize{5.5pt}{6pt}\selectfont, text=gray!75!black] at (\cx, 120) {РВЗ-1};
       \node[font=\fontsize{5.5pt}{6pt}\selectfont, text=gray!75!black] at (\cx, 113) {ПК-35 (\fuse)};
 
@@ -170,8 +190,8 @@
       \textbf{DANH MỤC THIẾT BỊ CHÍNH MẠNG CAO ÁP $35\text{ kV}$:}\\
       -- ĐDK nguồn về TPPTT: Lộ kép AC-50, $L = 11\text{ km}$ ($R_{\text{đd}} = 7{,}15\ \Omega$, $X_{\text{đd}} = 4{,}345\ \Omega$/1 mạch).\\
       -- TPPTT $35\text{ kV}$: 15 MC 36GI-E16 ($36\text{ kV}$, $1250\text{ A}$, $I_c=16\text{ kA}$), BI 4ME16 ($100/5$ \& $50/5\text{ A}$),\\
-      \quad BU НОМ-35 (6 máy), CSV 3EG5 (2 bộ), DCL РВЗ-1/35/400, TG M$25\times 3$, sứ ОФ-35-375.\\
-      -- Cáp ngầm trung áp: 12 lộ Cu/XLPE $3\times 35\text{ mm}^2$ ($20/35\text{ kV}$); kiểm tra ổn định nhiệt đạt ($F_{\text{ôđn}} = 10{,}75\text{ mm}^2$).\\
+      \quad BU НОМ-35 (6 máy), CSV 3EG5 (2 bộ), DCL РВЗ-1/35/400 (18 bộ), TG M$25\times 3$, sứ ОФ-35-375.\\
+      -- Cáp ngầm trung áp: 12 lộ Cu/XLPE $3\times 50\text{ mm}^2$ ($20/35\text{ kV}$); kiểm tra ổn định nhiệt đạt ($F_{\text{ôđn}} = 10{,}75\text{ mm}^2$).\\
       -- TBAPX B1--B6: 12 MBA dầu Đông Anh, 12 bộ (CSV 3EG5 + DCL РВЗ-1 + CC ПК-35), 18 ATM Clipsal S;\\
       \quad TG $0{,}4\text{ kV}$: B1 M$120\times 8$, B2 2M$80\times 10$, B3 M$60\times 8$, B4 M$80\times 6$, B5 M$60\times 8$, B6 M$50\times 6$ (mm$^2$); ATM$_{\text{PĐ}}$ bình thường mở, có ATS.\\
       -- Lộ hạ áp: PX5 NS400L-300 A, $3\times 120+70$; PX9 NS630H-420 A, $3\times 185+70$; PX8 NS400H-400 A, $3\times 185+70$.\\
